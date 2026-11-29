@@ -1,6 +1,6 @@
 # Hamburger SV, Season 29 Log (Division 2)
 
-_Running record for the end-of-season review and match-engine notes. Newest entries at the top of each section. Last updated: 29 Nov 2026._
+_Running record for the end-of-season review and match-engine notes. Newest entries at the top of each section. Last updated: 29 Nov 2026 (after MD3)._
 
 ---
 
@@ -8,10 +8,10 @@ _Running record for the end-of-season review and match-engine notes. Newest entr
 
 | | |
 | --- | --- |
-| League position | 19th, 0 pts (P2 W0 D0 L2, GF 3 GA 5) |
+| League position | 20th (bottom), 0 pts (P3 W0 D0 L3, GF 4 GA 8) |
 | Preview prediction | 8th |
 | Main formation (S28) | 4-2-3-1 B (24 of 38 starts) |
-| S29 formation so far | 4-2-4 (2 of 2), 0 points |
+| S29 formation so far | 4-2-4 (2), 4-3-3 A (1): 0 points. Switching to 4-2-3-1 B for MD4 |
 | Best XI (optimised 4-2-3-1 B) | 88.3 |
 | Squad rule | Don't sell a rising youngster unless an 88+ under 25 comes back |
 
@@ -93,6 +93,8 @@ Average age of the four Udinese arrivals vs the four who left: 26.8 vs 34.0.
 
 | MD | Date | Fixture | Score | HSV formation (XI) | Opp formation (XI) | HSV scorers | Opp scorers | Pos |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| 4 | | Internazionale v HSV | | 4-2-3-1 B (planned) | | | | |
+| 3 | 29 Nov | HSV v SC Internacional | 1-3 L | 4-3-3 A (88.2) | 4-2-3-1 B (89.5) | Onuachu 70' | Szoboszlai 1', Igor Thiago 2 | 20th |
 | 2 | 26 Nov | HSV v West Ham | 1-2 L | 4-2-4 (88.3) | 4-2-3-1 B (89.2) | Calodat 5' | L. Henrique 25', Lo Celso 59' | 19th |
 | 1 | 22 Nov | Flamengo v HSV | 3-2 L | 4-2-4 (88.6) | 4-2-3-1 B (89.4) | Rodon 32', Smit 85' | | |
 
@@ -108,7 +110,10 @@ _None played yet._
 
 | Player | Notes |
 | --- | --- |
-| Kelleher | 9 on debut v West Ham |
+| Kelleher | 9 on debut v West Ham; 9 again v Internacional despite conceding 3 |
+| Onuachu | 9 and the goal v Internacional |
+| Ekitiké | 8 v Internacional |
+| Defence v Internacional | Gomes, Campos, Drăgușin all 5; Rodon 6 |
 | Greenwood | 8 v West Ham |
 | Calodat | Scored after 5 minutes on debut |
 | Simpson-Pusey | +2 rating update (now 82) |
@@ -121,12 +126,16 @@ _Season totals (apps, goals, assists, MOTM, average) to be pulled from the club-
 ## 5. Tactics
 
 * MD1 and MD2: 4-2-4. Planned before signing three central midfielders (Gallagher, Schlager, Meïté), so now under review.
+* MD3: 4-3-3 A with Schlager, Jauregizar and Gallagher as a midfield three; Onuachu, Greenwood, Ekitiké up front.
+* MD4 (Inter away, top of the table): back to 4-2-3-1 B.
 * Model says the optimised 4-2-3-1 B is our best XI at 88.3.
 
 ---
 
 ## 6. Match-engine notes
 
+* **Every opponent so far has played 4-2-3-1 B, and every one has fielded the stronger XI** (+0.8, +0.9, +1.3). HSV 0 from 3 in two different shapes, so the XI gap explains as much as the formation.
+* **Goalkeeper heroics don't save you:** Kelleher has two 9s and HSV lost both games. The back four averaged 5.25 v Internacional.
 * **4-2-4 v 4-2-3-1 B: 0 from 2.** Both opponents fielded higher-rated XIs (+0.8 and +0.9), so the formation isn't proven guilty yet. Worth comparing the XI gap against results across the division.
 * **S28 lesson:** frequent formation changes cost points. Pick one shape and stick with it.
 * **Preview weights (fitted):** GK 0.117, DEF 0.81, MID 0.81, ATT 0.65, Depth 0.09. Midfield and depth are our weak lines in the model; the Udinese and Santos deals targeted midfield.
@@ -146,3 +155,14 @@ _Season totals (apps, goals, assists, MOTM, average) to be pulled from the club-
 > Both defeats came in 4-2-4 against 4-2-3-1 B. With three new central midfielders, I might have to admit the 4-2-4 experiment is over before it started.
 >
 > Thanks to Giuseppe, Paolo and everyone else who made offers. To Milan and Leverkusen: Herrington and Greenwood are still not for sale.
+
+### Update 2 (29 Nov)
+
+> Three games, three defeats, bottom of the table. Rock bottom, as they say.
+>
+> Internacional beat us 3-1. Szoboszlai scored in the first minute, which saved us the bother of hoping. Onuachu pulled one back and Kelleher got another 9, which is becoming his way of saying "don't blame me".
+>
+> I've tried 4-2-4. I've tried 4-3-3. Next up is Inter away, top of the league.
+>
+> So naturally I'm going back to 4-2-3-1 B, the formation I should never have left. If it goes wrong there, at least it'll go wrong in a familiar way.
+
