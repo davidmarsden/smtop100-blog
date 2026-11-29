@@ -1,0 +1,148 @@
+# Hamburger SV, Season 29 Log (Division 2)
+
+_Running record for the end-of-season review and match-engine notes. Newest entries at the top of each section. Last updated: 29 Nov 2026._
+
+---
+
+## 1. Snapshot
+
+| | |
+| --- | --- |
+| League position | 19th, 0 pts (P2 W0 D0 L2, GF 3 GA 5) |
+| Preview prediction | 8th |
+| Main formation (S28) | 4-2-3-1 B (24 of 38 starts) |
+| S29 formation so far | 4-2-4 (2 of 2), 0 points |
+| Best XI (optimised 4-2-3-1 B) | 88.3 |
+| Squad rule | Don't sell a rising youngster unless an 88+ under 25 comes back |
+
+---
+
+## 2. Transfers
+
+### Completed: in
+
+| Date | Player | Age | Pos | Rtg | From | Paid |
+| --- | --- | --- | --- | --- | --- | --- |
+| 26 Nov | Omar Campos | 24 | LB | 85 | Cruz Azul | £1.4m + Almirón |
+| 25 Nov | Kader Meïté | | | | Santos | Semedo + Gayà (Santos got £10m + 2 players in the record) |
+| 24–25 Nov | Caoimhín Kelleher | | GK | | Udinese | Part of 4-for-4 swap |
+| 24–25 Nov | Conor Gallagher | | M | | Udinese | Part of 4-for-4 swap |
+| 24–25 Nov | Xaver Schlager | | M | | Udinese | Part of 4-for-4 swap |
+| 24–25 Nov | Radu Drăgușin | | D | | Udinese | Part of 4-for-4 swap |
+| 22 Nov | Luis Calodat | | | 85 | (external) | £3.8m |
+| 19 Nov | J. Peralta | 21 | F | 80 | Cúcuta | £2m |
+
+Udinese swap pairing in the record: Kelleher ← Martínez + Marušić; Orbán → Drăgușin + Gallagher; Casemiro → Schlager.
+
+### Completed: out
+
+| Date | Player | Age | Rtg | To | Received |
+| --- | --- | --- | --- | --- | --- |
+| 26 Nov | Miguel Almirón | 32 | 87 | Cruz Azul | Part of Campos deal |
+| 25 Nov | Nélson Semedo | 33 | 89 | Santos | Meïté deal |
+| 25 Nov | José Gayà | 31 | 89 | Santos | Meïté deal |
+| 24–25 Nov | Emiliano Martínez | | | Udinese | 4-for-4 |
+| 24–25 Nov | Casemiro | | | Udinese | 4-for-4 (371 apps, captain) |
+| 24–25 Nov | Willi Orbán | | | Udinese | 4-for-4 |
+| 24–25 Nov | Adam Marušić | 34 | 89 | Udinese | 4-for-4 |
+| 18 Nov | M. Terceros | | | Passo Fundo | £2.856m |
+| 18 Nov | Juan Cuadrado | | | Búhos ULVR | £0.612m |
+
+Average age of the four Udinese arrivals vs the four who left: 26.8 vs 34.0.
+
+### Offers, counters, rejections, withdrawals
+
+| Club (manager) | Wanted | Offered | Outcome |
+| --- | --- | --- | --- |
+| Udinese (Giuseppe Trovato) | Martínez, Casemiro, Orbán, Marušić | Asked for Gatti, Gallagher, Schlager, López, Akgün, Mateus Mané, Cardona, Bos | **Accepted** Kelleher, Gallagher, Schlager, Drăgușin. Akgün kept by Udinese; Mané already gone; López skipped (ACL) |
+| Santos (Paolo Everland) | Orbán, then Semedo + Gayà | Meïté + cash, then Meïté for both | Orbán refused. **Accepted** Meïté for Semedo + Gayà (preferred over Spalt + Kukonki: higher TM value, likely European return) |
+| Dynamo Moskva | Semedo | | Superseded by Santos deal |
+| Real Madrid (Jamie Alldridge) | Casemiro + Marušić | Alysson Edward | Overtaken by Udinese deal; Alysson still of interest |
+| Málaga (JWD) | Martínez | | Asked for Ezzalzouli (hard no); Miguel Gutiérrez ("let me have a think"). Didn't want oldies |
+| Celtic (Hugo Costa) | Casemiro | £2.758m + Fati + Hutchinson | Rejected |
+| Leverkusen (Marco G) | Greenwood | | Rejected (Greenwood in strong real-world form) |
+| Milan (Kevin Trapp) | Herrington | £10m + Ilić + Miley | Rejected (youth rule) |
+| Köln (Brar) | Gadou / Emi | | Dead in the water |
+| Espanyol (Glen Mullan) | Emi | Sánchez, then + Leroux | First withdrawn (Sánchez on loan at Como as backup); second rejected |
+| Wolfsburg | Orbán | Two offers | Rejected (Steur would have been better) |
+| Shakhtar | Jaidon Anthony | | Not pursued |
+| Sevilla / others | Calum Archer | Bidding war | Lost; Archer (24, 85) at Sevilla |
+| Barcelona (Adam) | Interest notifications | | No offer yet |
+
+### Open targets / needs
+
+* Left wing.
+* Alysson Edward (Real Madrid), possible Tadić-based offer.
+* Defence flagged as weak after MD2.
+
+---
+
+## 3. Results
+
+### Pre-season friendlies
+
+| Opponent | Score |
+| --- | --- |
+| Newcastle (H) | 3-3 D |
+| Fiorentina (A) | 4-1 W |
+| Zenit (A) | 3-4 L |
+| Benfica (H) | 2-2 D |
+| Cruzeiro (A) | 5-0 W |
+
+### League
+
+| MD | Date | Fixture | Score | HSV formation (XI) | Opp formation (XI) | HSV scorers | Opp scorers | Pos |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| 2 | 26 Nov | HSV v West Ham | 1-2 L | 4-2-4 (88.3) | 4-2-3-1 B (89.2) | Calodat 5' | L. Henrique 25', Lo Celso 59' | 19th |
+| 1 | 22 Nov | Flamengo v HSV | 3-2 L | 4-2-4 (88.6) | 4-2-3-1 B (89.4) | Rodon 32', Smit 85' | | |
+
+MD1 was with the old squad, before the Udinese and Santos deals.
+
+### Cups
+
+_None played yet._
+
+---
+
+## 4. Player performances
+
+| Player | Notes |
+| --- | --- |
+| Kelleher | 9 on debut v West Ham |
+| Greenwood | 8 v West Ham |
+| Calodat | Scored after 5 minutes on debut |
+| Simpson-Pusey | +2 rating update (now 82) |
+| Assomo | +10 rating update |
+
+_Season totals (apps, goals, assists, MOTM, average) to be pulled from the club-season table at the end of each block._
+
+---
+
+## 5. Tactics
+
+* MD1 and MD2: 4-2-4. Planned before signing three central midfielders (Gallagher, Schlager, Meïté), so now under review.
+* Model says the optimised 4-2-3-1 B is our best XI at 88.3.
+
+---
+
+## 6. Match-engine notes
+
+* **4-2-4 v 4-2-3-1 B: 0 from 2.** Both opponents fielded higher-rated XIs (+0.8 and +0.9), so the formation isn't proven guilty yet. Worth comparing the XI gap against results across the division.
+* **S28 lesson:** frequent formation changes cost points. Pick one shape and stick with it.
+* **Preview weights (fitted):** GK 0.117, DEF 0.81, MID 0.81, ATT 0.65, Depth 0.09. Midfield and depth are our weak lines in the model; the Udinese and Santos deals targeted midfield.
+
+---
+
+## 7. Top 100 Chat drafts
+
+### Update 1 (29 Nov)
+
+> Hamburg update. Two games, two defeats, 19th. Not the start I promised.
+>
+> The squad has been turned over since MD1: Martínez, Casemiro, Orbán and Marušić to Udinese for Kelleher, Gallagher, Schlager and Drăgușin. Average age down from 34 to 26.8. Semedo and Gayà to Santos for Kader Meïté. Omar Campos in from Cruz Azul.
+>
+> Kelleher got a 9 on debut and Calodat scored after five minutes, but West Ham still won 2-1.
+>
+> Both defeats came in 4-2-4 against 4-2-3-1 B. With three new central midfielders, I might have to admit the 4-2-4 experiment is over before it started.
+>
+> Thanks to Giuseppe, Paolo and everyone else who made offers. To Milan and Leverkusen: Herrington and Greenwood are still not for sale.
