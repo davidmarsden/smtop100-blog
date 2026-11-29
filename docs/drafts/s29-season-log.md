@@ -24,12 +24,12 @@ _Running record for the end-of-season review and match-engine notes. Newest entr
 | Date | Player | Age | Pos | Rtg | From | Paid |
 | --- | --- | --- | --- | --- | --- | --- |
 | 26 Nov | Omar Campos | 24 | LB | 85 | Cruz Azul | £1.4m + Almirón |
-| 25 Nov | Kader Meïté | | | | Santos | Semedo + Gayà (Santos got £10m + 2 players in the record) |
-| 24–25 Nov | Caoimhín Kelleher | | GK | | Udinese | Part of 4-for-4 swap |
-| 24–25 Nov | Conor Gallagher | | M | | Udinese | Part of 4-for-4 swap |
-| 24–25 Nov | Xaver Schlager | | M | | Udinese | Part of 4-for-4 swap |
-| 24–25 Nov | Radu Drăgușin | | D | | Udinese | Part of 4-for-4 swap |
-| 22 Nov | Luis Calodat | | | 85 | (external) | £3.8m |
+| 25 Nov | Kader Meïté | 19 | F(C) | 80 | Santos | Semedo + Gayà |
+| 24–25 Nov | Caoimhín Kelleher | 28 | GK | 89 | Udinese | Part of 4-for-4 swap |
+| 24–25 Nov | Conor Gallagher | 26 | DM/M/AM | 89 | Udinese | Part of 4-for-4 swap |
+| 24–25 Nov | Xaver Schlager | 29 | DM/M/AM | 89 | Udinese | Part of 4-for-4 swap |
+| 24–25 Nov | Radu Drăgușin | 24 | D(RC) | 87 | Udinese | Part of 4-for-4 swap |
+| 22 Nov | Luis Calodat | 24 | D/DM/M(L)/AM(RL) | 85 | (external) | £3.8m |
 | 19 Nov | J. Peralta | 21 | F | 80 | Cúcuta | £2m |
 
 Udinese swap pairing in the record: Kelleher ← Martínez + Marušić; Orbán → Drăgușin + Gallagher; Casemiro → Schlager.
@@ -41,11 +41,11 @@ Udinese swap pairing in the record: Kelleher ← Martínez + Marušić; Orbán �
 | 26 Nov | Miguel Almirón | 32 | 87 | Cruz Azul | Part of Campos deal |
 | 25 Nov | Nélson Semedo | 33 | 89 | Santos | Meïté deal |
 | 25 Nov | José Gayà | 31 | 89 | Santos | Meïté deal |
-| 24–25 Nov | Emiliano Martínez | | | Udinese | 4-for-4 |
-| 24–25 Nov | Casemiro | | | Udinese | 4-for-4 (371 apps, captain) |
-| 24–25 Nov | Willi Orbán | | | Udinese | 4-for-4 |
+| 24–25 Nov | Emiliano Martínez | 34 | 93 | Udinese | 4-for-4 |
+| 24–25 Nov | Casemiro | 34 | 90 | Udinese | 4-for-4 (371 apps, captain) |
+| 24–25 Nov | Willi Orbán | 34 | 90 | Udinese | 4-for-4 |
 | 24–25 Nov | Adam Marušić | 34 | 89 | Udinese | 4-for-4 |
-| 18 Nov | M. Terceros | | | Passo Fundo | £2.856m |
+| 18 Nov | M. Terceros | 22 | 78 | Passo Fundo | £2.856m |
 | 18 Nov | Juan Cuadrado | | | Búhos ULVR | £0.612m |
 
 Average age of the four Udinese arrivals vs the four who left: 26.8 vs 34.0.
