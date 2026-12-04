@@ -1,6 +1,6 @@
 # Hamburger SV, Season 29 Log (Division 2)
 
-_Running record for the end-of-season review and match-engine notes. Newest entries at the top of each section. Last updated: 29 Nov 2026 (after MD3)._
+_Running record for the end-of-season review and match-engine notes. Newest entries at the top of each section. Last updated: 4 Dec 2026 (after MD4)._
 
 ---
 
@@ -8,10 +8,10 @@ _Running record for the end-of-season review and match-engine notes. Newest entr
 
 | | |
 | --- | --- |
-| League position | 20th (bottom), 0 pts (P3 W0 D0 L3, GF 4 GA 8) |
+| League position | 19th, 1 pt (P4 W0 D1 L3, GF 6 GA 10). Zenit below on GD |
 | Preview prediction | 8th |
 | Main formation (S28) | 4-2-3-1 B (24 of 38 starts) |
-| S29 formation so far | 4-2-4 (2), 4-3-3 A (1): 0 points. Switching to 4-2-3-1 B for MD4 |
+| S29 formation so far | 4-2-4 (2): 0 pts; 4-3-3 A (1): 0 pts; 4-2-3-1 B (1): 1 pt |
 | Best XI (optimised 4-2-3-1 B) | 88.3 |
 | Squad rule | Don't sell a rising youngster unless an 88+ under 25 comes back |
 
@@ -93,7 +93,7 @@ Average age of the four Udinese arrivals vs the four who left: 26.8 vs 34.0.
 
 | MD | Date | Fixture | Score | HSV formation (XI) | Opp formation (XI) | HSV scorers | Opp scorers | Pos |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| 4 | | Internazionale v HSV | | 4-2-3-1 B (planned) | | | | |
+| 4 | 3 Dec | Internazionale v HSV | 2-2 D | 4-2-3-1 B (87.8) | 4-2-3-1 B (90.3) | Greenwood 29', Marcandalli 78' | Thuram 2 | 19th |
 | 3 | 29 Nov | HSV v SC Internacional | 1-3 L | 4-3-3 A (88.2) | 4-2-3-1 B (89.5) | Onuachu 70' | Szoboszlai 1', Igor Thiago 2 | 20th |
 | 2 | 26 Nov | HSV v West Ham | 1-2 L | 4-2-4 (88.3) | 4-2-3-1 B (89.2) | Calodat 5' | L. Henrique 25', Lo Celso 59' | 19th |
 | 1 | 22 Nov | Flamengo v HSV | 3-2 L | 4-2-4 (88.6) | 4-2-3-1 B (89.4) | Rodon 32', Smit 85' | | |
@@ -111,7 +111,10 @@ _None played yet._
 | Player | Notes |
 | --- | --- |
 | Kelleher | 9 on debut v West Ham; 9 again v Internacional despite conceding 3 |
-| Onuachu | 9 and the goal v Internacional |
+| Greenwood | 9 and a goal at Inter |
+| Marcandalli | 7 and the equaliser at Inter (rating now 86) |
+| Onuachu | 9 and the goal v Internacional; 8 at Inter |
+| Kelleher | 5 at Inter, first poor game |
 | Ekitiké | 8 v Internacional |
 | Defence v Internacional | Gomes, Campos, Drăgușin all 5; Rodon 6 |
 | Greenwood | 8 v West Ham |
@@ -127,14 +130,15 @@ _Season totals (apps, goals, assists, MOTM, average) to be pulled from the club-
 
 * MD1 and MD2: 4-2-4. Planned before signing three central midfielders (Gallagher, Schlager, Meïté), so now under review.
 * MD3: 4-3-3 A with Schlager, Jauregizar and Gallagher as a midfield three; Onuachu, Greenwood, Ekitiké up front.
-* MD4 (Inter away, top of the table): back to 4-2-3-1 B.
+* MD4 (Inter away, top of the table): back to 4-2-3-1 B. Back four Calodat, Drăgușin, Rodon, Marcandalli; Schlager and Gallagher holding; Carrascal, Tadić, Greenwood behind Onuachu. Ekitiké and Jauregizar off the bench (both 7). First point.
 * Model says the optimised 4-2-3-1 B is our best XI at 88.3.
 
 ---
 
 ## 6. Match-engine notes
 
-* **Every opponent so far has played 4-2-3-1 B, and every one has fielded the stronger XI** (+0.8, +0.9, +1.3). HSV 0 from 3 in two different shapes, so the XI gap explains as much as the formation.
+* **Every opponent so far has played 4-2-3-1 B, and every one has fielded the stronger XI** (+0.8, +0.9, +1.3, +2.5). The biggest gap came in our only point, at Inter in a 4-2-3-1 B mirror. One result, but it points the same way as S28: our own default shape matters more than the XI gap.
+* Gibbs-White, of Lost XI fame, started for Inter against us (7).
 * **Goalkeeper heroics don't save you:** Kelleher has two 9s and HSV lost both games. The back four averaged 5.25 v Internacional.
 * **4-2-4 v 4-2-3-1 B: 0 from 2.** Both opponents fielded higher-rated XIs (+0.8 and +0.9), so the formation isn't proven guilty yet. Worth comparing the XI gap against results across the division.
 * **S28 lesson:** frequent formation changes cost points. Pick one shape and stick with it.
@@ -165,4 +169,14 @@ _Season totals (apps, goals, assists, MOTM, average) to be pulled from the club-
 > I've tried 4-2-4. I've tried 4-3-3. Next up is Inter away, top of the league.
 >
 > So naturally I'm going back to 4-2-3-1 B, the formation I should never have left. If it goes wrong there, at least it'll go wrong in a familiar way.
+
+### Update 3 (4 Dec)
+
+> We have a point. Frame it.
+>
+> 2-2 at Inter, who were top of the league, and we led twice. Greenwood scored, Marcandalli scored, and Thuram scored both of theirs, which seemed a little unnecessary.
+>
+> The difference? I went back to 4-2-3-1 B. Four games, three formations, and the only point came in the one I should have used from the start. I'll try to remember that for more than a week this time.
+>
+> Morgan Gibbs-White played for Inter, naturally. The Lost XI never leaves you alone.
 
