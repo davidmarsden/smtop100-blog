@@ -68,6 +68,8 @@ Average age of the four Udinese arrivals vs the four who left: 26.8 vs 34.0.
 | Shakhtar | Jaidon Anthony | | Not pursued |
 | Sevilla / others | Calum Archer | Bidding war | Lost; Archer (24, 85) at Sevilla |
 | Barcelona (Adam) | Interest notifications | | No offer yet |
+| Espanyol (Glen Mullan) | Ekitiké (24, 91) | Interest notification, 3 Dec | Open. Ask: Nusa (21, 90, LW) at minimum |
+| Chelsea (James Mckenzie) | (selling) | Messi, Gabriel, Mac Allister, Leão, Dimarco available, 3 Dec | Open. Leão fits the LW need |
 
 ### Open targets / needs
 
