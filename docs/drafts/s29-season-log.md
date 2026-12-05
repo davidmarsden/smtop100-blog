@@ -13,7 +13,7 @@ _Running record for the end-of-season review and match-engine notes. Newest entr
 | Main formation (S28) | 4-2-3-1 B (24 of 38 starts) |
 | S29 formation so far | 4-2-4 (2): 0 pts; 4-3-3 A (1): 0 pts; 4-2-3-1 B (1): 1 pt |
 | Best XI (optimised 4-2-3-1 B) | 88.3 |
-| Squad rule | Don't sell a rising youngster unless an 88+ under 25 comes back |
+| Squad rule | Don't sell a rising youngster unless an 88+ under 25 comes back, or for a big, worthwhile upgrade |
 
 ---
 
@@ -68,7 +68,7 @@ Average age of the four Udinese arrivals vs the four who left: 26.8 vs 34.0.
 | Shakhtar | Jaidon Anthony | | Not pursued |
 | Sevilla / others | Calum Archer | Bidding war | Lost; Archer (24, 85) at Sevilla |
 | Barcelona (Adam) | Interest notifications | | No offer yet |
-| Espanyol (Glen Mullan) | Ekitiké (24, 91) | Interest notification, 3 Dec | Open. Ask: Nusa (21, 90, LW) at minimum |
+| Espanyol (Glen Mullan) | Ekitiké (24, 91) | Interest notification, 3 Dec | Open. Needs two or more players back, e.g. Nusa (21, 90) + Yoro or Hato (88) |
 | Chelsea (James Mckenzie) | (selling) | Messi, Gabriel, Mac Allister, Leão, Dimarco available, 3 Dec | Open. Leão fits the LW need |
 
 ### Open targets / needs
