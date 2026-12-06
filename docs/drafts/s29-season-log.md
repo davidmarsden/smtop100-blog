@@ -1,6 +1,6 @@
 # Hamburger SV, Season 29 Log (Division 2)
 
-_Running record for the end-of-season review and match-engine notes. Newest entries at the top of each section. Last updated: 4 Dec 2026 (after MD4)._
+_Running record for the end-of-season review and match-engine notes. Newest entries at the top of each section. Last updated: 6 Dec 2026 (after MD5)._
 
 ---
 
@@ -8,10 +8,10 @@ _Running record for the end-of-season review and match-engine notes. Newest entr
 
 | | |
 | --- | --- |
-| League position | 19th, 1 pt (P4 W0 D1 L3, GF 6 GA 10). Zenit below on GD |
+| League position | 16th, 4 pts (P5 W1 D1 L3, GF 9 GA 10). Out of the bottom four |
 | Preview prediction | 8th |
 | Main formation (S28) | 4-2-3-1 B (24 of 38 starts) |
-| S29 formation so far | 4-2-4 (2): 0 pts; 4-3-3 A (1): 0 pts; 4-2-3-1 B (1): 1 pt |
+| S29 formation so far | 4-2-4 (2): 0 pts; 4-3-3 A (1): 0 pts; 4-2-3-1 B (2): 4 pts |
 | Best XI (optimised 4-2-3-1 B) | 88.3 |
 | Squad rule | Don't sell a rising youngster unless an 88+ under 25 comes back, or for a big, worthwhile upgrade |
 
@@ -95,6 +95,7 @@ Average age of the four Udinese arrivals vs the four who left: 26.8 vs 34.0.
 
 | MD | Date | Fixture | Score | HSV formation (XI) | Opp formation (XI) | HSV scorers | Opp scorers | Pos |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| 5 | 6 Dec | HSV v Sevilla | 3-0 W | 4-2-3-1 B (88.4) | 4-4-1-1 (87.6) | Calodat 79', Tadić 2 | | 16th |
 | 4 | 3 Dec | Internazionale v HSV | 2-2 D | 4-2-3-1 B (87.8) | 4-2-3-1 B (90.3) | Greenwood 29', Marcandalli 78' | Thuram 2 | 19th |
 | 3 | 29 Nov | HSV v SC Internacional | 1-3 L | 4-3-3 A (88.2) | 4-2-3-1 B (89.5) | Onuachu 70' | Szoboszlai 1', Igor Thiago 2 | 20th |
 | 2 | 26 Nov | HSV v West Ham | 1-2 L | 4-2-4 (88.3) | 4-2-3-1 B (89.2) | Calodat 5' | L. Henrique 25', Lo Celso 59' | 19th |
@@ -113,7 +114,11 @@ _None played yet._
 | Player | Notes |
 | --- | --- |
 | Kelleher | 9 on debut v West Ham; 9 again v Internacional despite conceding 3 |
-| Greenwood | 9 and a goal at Inter |
+| Tadić | 9 and two goals v Sevilla, at 38 |
+| Calodat | 7 and the opener v Sevilla; second goal in five games from left-back |
+| Jauregizar | 8 v Sevilla, starting at AM in place of Carrascal |
+| Greenwood | 8 v Sevilla; 9 and a goal at Inter |
+| Kelleher | 7 and first clean sheet v Sevilla |
 | Marcandalli | 7 and the equaliser at Inter (rating now 86) |
 | Onuachu | 9 and the goal v Internacional; 8 at Inter |
 | Kelleher | 5 at Inter, first poor game |
@@ -132,6 +137,7 @@ _Season totals (apps, goals, assists, MOTM, average) to be pulled from the club-
 
 * MD1 and MD2: 4-2-4. Planned before signing three central midfielders (Gallagher, Schlager, Meïté), so now under review.
 * MD3: 4-3-3 A with Schlager, Jauregizar and Gallagher as a midfield three; Onuachu, Greenwood, Ekitiké up front.
+* MD5 v Sevilla: 4-2-3-1 B again, same back four and holding pair. Jauregizar in for Carrascal at AM, Ekitiké back up front for Onuachu. First win and first clean sheet.
 * MD4 (Inter away, top of the table): back to 4-2-3-1 B. Back four Calodat, Drăgușin, Rodon, Marcandalli; Schlager and Gallagher holding; Carrascal, Tadić, Greenwood behind Onuachu. Ekitiké and Jauregizar off the bench (both 7). First point.
 * Model says the optimised 4-2-3-1 B is our best XI at 88.3.
 
@@ -140,6 +146,8 @@ _Season totals (apps, goals, assists, MOTM, average) to be pulled from the club-
 ## 6. Match-engine notes
 
 * **Every opponent so far has played 4-2-3-1 B, and every one has fielded the stronger XI** (+0.8, +0.9, +1.3, +2.5). The biggest gap came in our only point, at Inter in a 4-2-3-1 B mirror. One result, but it points the same way as S28: our own default shape matters more than the XI gap.
+* **First game with the stronger XI (+0.8), first win.** In 4-2-3-1 B: W1 D1 (4 pts). In anything else: L3. Sevilla were the first opponent not to play 4-2-3-1 B (4-4-1-1).
+* Calum Archer, who we lost in the summer bidding war, started for Sevilla (6).
 * Gibbs-White, of Lost XI fame, started for Inter against us (7).
 * **Goalkeeper heroics don't save you:** Kelleher has two 9s and HSV lost both games. The back four averaged 5.25 v Internacional.
 * **4-2-4 v 4-2-3-1 B: 0 from 2.** Both opponents fielded higher-rated XIs (+0.8 and +0.9), so the formation isn't proven guilty yet. Worth comparing the XI gap against results across the division.
@@ -181,4 +189,14 @@ _Season totals (apps, goals, assists, MOTM, average) to be pulled from the club-
 > The difference? I went back to 4-2-3-1 B. Four games, three formations, and the only point came in the one I should have used from the start. I'll try to remember that for more than a week this time.
 >
 > Morgan Gibbs-White played for Inter, naturally. The Lost XI never leaves you alone.
+
+### Update 4 (6 Dec)
+
+> A win! Three points, a clean sheet and out of the bottom four. I'd almost forgotten how this works.
+>
+> 3-0 against Sevilla. Calodat opened the scoring, then Dušan Tadić, aged 38, scored twice and got a 9. Retirement can wait.
+>
+> Two games in 4-2-3-1 B, four points. Three games in anything else, none. Even I can see the pattern now.
+>
+> Calum Archer, the one I lost in the summer bidding war, played for Sevilla. Sometimes the ones that got away come back and lose 3-0.
 
