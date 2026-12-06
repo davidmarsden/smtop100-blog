@@ -177,7 +177,8 @@ The limit is intended to prevent player hoarding and protect competitive balance
 Going over 50, even briefly, means:
 
 - a transfer ban, during which the only permitted deals are cash sales to clubs outside Top 100;
-- the signing that took the squad over 50 is sold for cash to a club outside Top 100 once that player's own transfer ban ends, and the club may not bid for them again.
+- the squad must be brought back to 50 or fewer straight away, by selling other players for cash to clubs outside Top 100. Don't wait for the signing that took the squad over 50: it is usually frozen by its own transfer ban, so it can't be the sale that does this;
+- the signing that took the squad over 50 is also sold for cash to a club outside Top 100 once that player's own transfer ban ends, and the club may not bid for them again.
 
 The length of the ban rises with each offence:
 
@@ -305,6 +306,8 @@ Minor clarifications, corrections and administrative procedures may be updated w
 When a substantive rule changes, the effective date should be clear. Historical decisions should be preserved rather than silently rewritten so that an older dispute can be judged against the rule that applied at the time.
 
 ### Change record
+
+**6 December 2026 — Back to 50 straight away.** Section 4.1 says that a club over the squad limit must get back to 50 or fewer straight away by selling other players for cash to clubs outside Top 100, without waiting for the signing that took it over 50, which is sold as well once its own transfer ban ends. This was already how the administrators applied the rule.
 
 **22 November 2026 — World Club Cup.** Section 6 sets out the World Club Cup from Season 29: a mandatory league stage for every club, then Cup and Shield knockouts over two legs; the home manager sends the friendly request; unplayed matches count as forfeits; and level knockout ties are decided on away goals and then by Fictional Extra Time, as in the Youth Cup.
 
