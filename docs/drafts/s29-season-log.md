@@ -105,7 +105,11 @@ MD1 was with the old squad, before the Udinese and Santos deals.
 
 ### Cups
 
-_None played yet._
+| Round | Date | Fixture | Score | HSV formation (XI) | Opp formation (XI) | HSV scorers | Opp scorers |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| Top 100 Cup | Tue 8 Dec | Napoli v HSV | | | 4-2-3-1 B (expected) | | |
+
+Napoli: top of D3 (12 pts from 5), top-11 rating 89.5, veteran-heavy (Gnabry, Isco 91; Núñez, Bentancur 90). 4-2-3-1 B in all five recent games.
 
 ---
 
