@@ -66,7 +66,7 @@ Average age of the four Udinese arrivals vs the four who left: 26.8 vs 34.0.
 | Espanyol (Glen Mullan) | Emi | Sánchez, then + Leroux | First withdrawn (Sánchez on loan at Como as backup); second rejected |
 | Wolfsburg | Orbán | Two offers | Rejected (Steur would have been better) |
 | Shakhtar | Jaidon Anthony | | Not pursued |
-| Sevilla / others | Calum Archer | Bidding war | Lost; Archer (24, 85) at Sevilla |
+| Sevilla / others | Cameron Archer | Bidding war | Lost; Archer (24, 85) at Sevilla |
 | Barcelona (Adam) | Interest notifications | | No offer yet |
 | Espanyol (Glen Mullan) | Ekitiké (24, 91) | Interest notification, 3 Dec | Open. Needs two or more players back, e.g. Nusa (21, 90) + Yoro or Hato (88) |
 | Chelsea (James Mckenzie) | (selling) | Messi, Gabriel, Mac Allister, Leão, Dimarco available, 3 Dec | Open. Leão fits the LW need |
@@ -147,7 +147,7 @@ _Season totals (apps, goals, assists, MOTM, average) to be pulled from the club-
 
 * **Every opponent so far has played 4-2-3-1 B, and every one has fielded the stronger XI** (+0.8, +0.9, +1.3, +2.5). The biggest gap came in our only point, at Inter in a 4-2-3-1 B mirror. One result, but it points the same way as S28: our own default shape matters more than the XI gap.
 * **First game with the stronger XI (+0.8), first win.** In 4-2-3-1 B: W1 D1 (4 pts). In anything else: L3. Sevilla were the first opponent not to play 4-2-3-1 B (4-4-1-1).
-* Calum Archer, who we lost in the summer bidding war, started for Sevilla (6).
+* Cameron Archer, who we lost in the summer bidding war, started for Sevilla (6).
 * Gibbs-White, of Lost XI fame, started for Inter against us (7).
 * **Goalkeeper heroics don't save you:** Kelleher has two 9s and HSV lost both games. The back four averaged 5.25 v Internacional.
 * **4-2-4 v 4-2-3-1 B: 0 from 2.** Both opponents fielded higher-rated XIs (+0.8 and +0.9), so the formation isn't proven guilty yet. Worth comparing the XI gap against results across the division.
@@ -198,5 +198,5 @@ _Season totals (apps, goals, assists, MOTM, average) to be pulled from the club-
 >
 > Two games in 4-2-3-1 B, four points. Three games in anything else, none. Even I can see the pattern now.
 >
-> Calum Archer, the one I lost in the summer bidding war, played for Sevilla. Sometimes the ones that got away come back and lose 3-0.
+> Cameron Archer, the one I lost in the summer bidding war, played for Sevilla. Sometimes the ones that got away come back and lose 3-0.
 
