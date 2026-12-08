@@ -224,7 +224,7 @@ _Season totals (apps, goals, assists, MOTM, average) to be pulled from the club-
 
 > Into the next round of the Top 100 Cup. Napoli 3 Hamburg 4, and I enjoyed every minute of it, eventually.
 >
-> Both sides rotated. Prosper Obah, on his first start, scored twice. Joane Gadou, 19, scored too. Schlager came off the bench and scored. That's four different scorers from a team I picked mainly to keep everyone else fresh for Saturday.
+> Both sides rotated. Prosper Obah, on his first start, scored twice. Joane Gadou, 19, scored too. Schlager came off the bench and scored. That's three different scorers and four goals from a team I picked mainly to keep everyone else fresh for Saturday.
 >
 > Two wins in a row. I'm not getting carried away. I'm just mentioning it.
 
