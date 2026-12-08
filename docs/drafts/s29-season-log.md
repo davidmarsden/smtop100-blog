@@ -1,6 +1,6 @@
 # Hamburger SV, Season 29 Log (Division 2)
 
-_Running record for the end-of-season review and match-engine notes. Newest entries at the top of each section. Last updated: 8 Dec 2026 (after MD5; Vušković signing)._
+_Running record for the end-of-season review and match-engine notes. Newest entries at the top of each section. Last updated: 8 Dec 2026 (after Top 100 Cup v Napoli)._
 
 ---
 
@@ -108,7 +108,7 @@ MD1 was with the old squad, before the Udinese and Santos deals.
 
 | Round | Date | Fixture | Score | HSV formation (XI) | Opp formation (XI) | HSV scorers | Opp scorers |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| Top 100 Cup | Tue 8 Dec | Napoli v HSV | | | 4-2-3-1 B (expected) | | |
+| Top 100 Cup | 8 Dec | Napoli v HSV | 4-3 W | 4-2-3-1 B (85.0, rotated) | 4-2-3-1 B (85.9, rotated) | Schlager 55', Gadou 86', Obah 2 | Ortiz 46', Luković 2 |
 
 Napoli: top of D3 (12 pts from 5), top-11 rating 89.5, veteran-heavy (Gnabry, Isco 91; Núñez, Bentancur 90). 4-2-3-1 B in all five recent games.
 
@@ -119,7 +119,10 @@ Napoli: top of D3 (12 pts from 5), top-11 rating 89.5, veteran-heavy (Gnabry, Is
 | Player | Notes |
 | --- | --- |
 | Kelleher | 9 on debut v West Ham; 9 again v Internacional despite conceding 3 |
-| Tadić | 9 and two goals v Sevilla, at 38 |
+| Obah | 7 and two goals at Napoli (cup), first start |
+| Gadou | 7 and a goal at Napoli (cup) |
+| El-Abdellaoui, Onuachu | 8 each at Napoli (cup) |
+| Tadić | 9 v Sevilla with two goals; 9 again off the bench at Napoli |
 | Calodat | 7 and the opener v Sevilla; second goal in five games from left-back |
 | Jauregizar | 8 v Sevilla, starting at AM in place of Carrascal |
 | Greenwood | 8 v Sevilla; 9 and a goal at Inter |
@@ -142,6 +145,7 @@ _Season totals (apps, goals, assists, MOTM, average) to be pulled from the club-
 
 * MD1 and MD2: 4-2-4. Planned before signing three central midfielders (Gallagher, Schlager, Meïté), so now under review.
 * MD3: 4-3-3 A with Schlager, Jauregizar and Gallagher as a midfield three; Onuachu, Greenwood, Ekitiké up front.
+* Cup at Napoli: both sides rotated. Kelleher kept his place in goal. Rotated XI: Gomes, Gadou, Simpson-Pusey, Campos; Smit, Bidon; Obah, Carrascal, El-Abdellaoui; Onuachu. Schlager, Greenwood, Tadić, Ekitiké and Rodon off the bench.
 * MD5 v Sevilla: 4-2-3-1 B again, same back four and holding pair. Jauregizar in for Carrascal at AM, Ekitiké back up front for Onuachu. First win and first clean sheet.
 * MD4 (Inter away, top of the table): back to 4-2-3-1 B. Back four Calodat, Drăgușin, Rodon, Marcandalli; Schlager and Gallagher holding; Carrascal, Tadić, Greenwood behind Onuachu. Ekitiké and Jauregizar off the bench (both 7). First point.
 * Model says the optimised 4-2-3-1 B is our best XI at 88.3.
@@ -151,6 +155,7 @@ _Season totals (apps, goals, assists, MOTM, average) to be pulled from the club-
 ## 6. Match-engine notes
 
 * **Every opponent so far has played 4-2-3-1 B, and every one has fielded the stronger XI** (+0.8, +0.9, +1.3, +2.5). The biggest gap came in our only point, at Inter in a 4-2-3-1 B mirror. One result, but it points the same way as S28: our own default shape matters more than the XI gap.
+* **Cup at Napoli: won with the weaker XI (85.0 v 85.9), in a 4-2-3-1 B mirror.** Both 4-2-3-1 B mirrors so far (Inter, Napoli) have ended W1 D1 despite our XI being rated lower. Bench quality may matter: our five subs (avg 89.4) were stronger than our starters.
 * **First game with the stronger XI (+0.8), first win.** In 4-2-3-1 B: W1 D1 (4 pts). In anything else: L3. Sevilla were the first opponent not to play 4-2-3-1 B (4-4-1-1).
 * Cameron Archer, who we lost in the summer bidding war, started for Sevilla (6).
 * Gibbs-White, of Lost XI fame, started for Inter against us (7).
@@ -214,3 +219,12 @@ _Season totals (apps, goals, assists, MOTM, average) to be pulled from the club-
 > He's cover, not a cure. The defence still needs a proper upgrade, and I'm still looking for a left winger, if anyone has one going cheap and slightly used.
 >
 > Next up is Napoli away in the Top 100 Cup. They're top of D3 and full of veterans, which is how this squad looked a month ago.
+
+### Update 6 (8 Dec)
+
+> Into the next round of the Top 100 Cup. Napoli 3 Hamburg 4, and I enjoyed every minute of it, eventually.
+>
+> Both sides rotated. Prosper Obah, on his first start, scored twice. Joane Gadou, 19, scored too. Schlager came off the bench and scored. That's four different scorers from a team I picked mainly to keep everyone else fresh for Saturday.
+>
+> Two wins in a row. I'm not getting carried away. I'm just mentioning it.
+
