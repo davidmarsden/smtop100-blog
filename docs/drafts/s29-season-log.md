@@ -1,6 +1,6 @@
 # Hamburger SV, Season 29 Log (Division 2)
 
-_Running record for the end-of-season review and match-engine notes. Newest entries at the top of each section. Last updated: 6 Dec 2026 (after MD5)._
+_Running record for the end-of-season review and match-engine notes. Newest entries at the top of each section. Last updated: 8 Dec 2026 (after MD5; Vušković signing)._
 
 ---
 
@@ -23,6 +23,7 @@ _Running record for the end-of-season review and match-engine notes. Newest entr
 
 | Date | Player | Age | Pos | Rtg | From | Paid |
 | --- | --- | --- | --- | --- | --- | --- |
+| 6 Dec | M. Vušković | 25 | D/DM(C) | 80 | Free agent | £0.7m |
 | 26 Nov | Omar Campos | 24 | LB | 85 | Cruz Azul | £1.4m + Almirón |
 | 25 Nov | Kader Meïté | 19 | F(C) | 80 | Santos | Semedo + Gayà |
 | 24–25 Nov | Caoimhín Kelleher | 28 | GK | 89 | Udinese | Part of 4-for-4 swap |
@@ -75,7 +76,7 @@ Average age of the four Udinese arrivals vs the four who left: 26.8 vs 34.0.
 
 * Left wing.
 * Alysson Edward (Real Madrid), possible Tadić-based offer.
-* Defence flagged as weak after MD2.
+* Defence flagged as weak after MD2. Vušković (80, -2 rating update) added as cheap central-defensive cover, not a starter.
 
 ---
 
@@ -204,3 +205,12 @@ _Season totals (apps, goals, assists, MOTM, average) to be pulled from the club-
 >
 > Cameron Archer, the one I lost in the summer bidding war, played for Sevilla. Sometimes the ones that got away come back and lose 3-0.
 
+### Update 5 (8 Dec)
+
+> No games since Sevilla, so for two whole days we've been unbeaten. I'm treating that as momentum.
+>
+> I have been busy, though. Vušković has joined from free agency for £700k. He's 25, plays centre-back or holding midfield, and is rated 80, having just dropped two points. I prefer to call that buying low.
+>
+> He's cover, not a cure. The defence still needs a proper upgrade, and I'm still looking for a left winger, if anyone has one going cheap and slightly used.
+>
+> Next up is Napoli away in the Top 100 Cup. They're top of D3 and full of veterans, which is how this squad looked a month ago.
