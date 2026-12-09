@@ -1,6 +1,6 @@
 # Hamburger SV, Season 29 Log (Division 2)
 
-_Running record for the end-of-season review and match-engine notes. Newest entries at the top of each section. Last updated: 8 Dec 2026 (after Top 100 Cup v Napoli)._
+_Running record for the end-of-season review and match-engine notes. Newest entries at the top of each section. Last updated: 9 Dec 2026 (Baker-Whiting sale; no new matches)._
 
 ---
 
@@ -9,6 +9,7 @@ _Running record for the end-of-season review and match-engine notes. Newest entr
 | | |
 | --- | --- |
 | League position | 16th, 4 pts (P5 W1 D1 L3, GF 9 GA 10). Out of the bottom four |
+| Table (9 Dec) | Top: Wolfsburg 12, Milan 10, Monaco 10. Bottom: Man City 4, Sevilla 3, Zenit 1 |
 | Preview prediction | 8th |
 | Main formation (S28) | 4-2-3-1 B (24 of 38 starts) |
 | S29 formation so far | 4-2-4 (2): 0 pts; 4-3-3 A (1): 0 pts; 4-2-3-1 B (2): 4 pts |
@@ -39,6 +40,7 @@ Udinese swap pairing in the record: Kelleher ← Martínez + Marušić; Orbán �
 
 | Date | Player | Age | Rtg | To | Received |
 | --- | --- | --- | --- | --- | --- |
+| 8 Dec | R. Baker-Whiting | 21 | 77 | Nashville SC | £2.4m (bought from Nashville for £0.8m on 7 Nov: £1.6m profit) |
 | 26 Nov | Miguel Almirón | 32 | 87 | Cruz Azul | Part of Campos deal |
 | 25 Nov | Nélson Semedo | 33 | 89 | Santos | Meïté deal |
 | 25 Nov | José Gayà | 31 | 89 | Santos | Meïté deal |
@@ -228,3 +230,12 @@ _Season totals (apps, goals, assists, MOTM, average) to be pulled from the club-
 >
 > Two wins in a row. I'm not getting carried away. I'm just mentioning it.
 
+### Update 7 (9 Dec)
+
+> A quiet day, so I've done some business. Rasmus Baker-Whiting has gone back to Nashville for £2.4m. I bought him from Nashville a month ago for £800k.
+>
+> So that's a 200% profit on a player who never quite made the team, sold back to the club I bought him from. I'm not sure who's having who on here, but I'll take it.
+>
+> The money goes towards a left winger and a defender who can actually defend. Offers still welcome, ideally ones that don't involve me selling my teenagers.
+>
+> Back to the league next. Still 16th, still two wins in a row, still not getting carried away.
