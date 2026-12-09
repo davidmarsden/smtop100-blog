@@ -232,7 +232,7 @@ _Season totals (apps, goals, assists, MOTM, average) to be pulled from the club-
 
 ### Update 7 (9 Dec)
 
-> A quiet day, so I've done some business. Rasmus Baker-Whiting has gone back to Nashville for £2.4m. I bought him from Nashville a month ago for £800k.
+> A quiet day, so I've done some business. Baker-Whiting has gone back to Nashville for £2.4m. I bought him from Nashville a month ago for £800k.
 >
 > So that's a 200% profit on a player who never quite made the team, sold back to the club I bought him from. I'm not sure who's having who on here, but I'll take it.
 >
