@@ -1,6 +1,6 @@
 # Hamburger SV, Season 29 Log (Division 2)
 
-_Running record for the end-of-season review and match-engine notes. Newest entries at the top of each section. Last updated: 9 Dec 2026 (Baker-Whiting sale; no new matches)._
+_Running record for the end-of-season review and match-engine notes. Newest entries at the top of each section. Last updated: 10 Dec 2026 (World Club Cup loss to Dynamo Moskva)._
 
 ---
 
@@ -110,7 +110,10 @@ MD1 was with the old squad, before the Udinese and Santos deals.
 
 | Round | Date | Fixture | Score | HSV formation (XI) | Opp formation (XI) | HSV scorers | Opp scorers |
 | --- | --- | --- | --- | --- | --- | --- | --- |
+| World Club Cup | 9 Dec | HSV v Dynamo Moskva | 0-2 L | 4-2-3-1 B (88.4) | 4-2-3-1 B (88.5) | – | Sangaré 14', Ouattara 76' |
 | Top 100 Cup | 8 Dec | Napoli v HSV | 4-3 W | 4-2-3-1 B (85.0, rotated) | 4-2-3-1 B (85.9, rotated) | Schlager 55', Gadou 86', Obah 2 | Ortiz 46', Luković 2 |
+
+Dynamo Moskva: keeper Diouf (87) rated 9, best on the pitch. No subs either side. Our best: Ekitiké, Tadić 8; Greenwood, Jauregizar 7. Kelleher 5.
 
 Napoli: top of D3 (12 pts from 5), top-11 rating 89.5, veteran-heavy (Gnabry, Isco 91; Núñez, Bentancur 90). 4-2-3-1 B in all five recent games.
 
@@ -147,6 +150,7 @@ _Season totals (apps, goals, assists, MOTM, average) to be pulled from the club-
 
 * MD1 and MD2: 4-2-4. Planned before signing three central midfielders (Gallagher, Schlager, Meïté), so now under review.
 * MD3: 4-3-3 A with Schlager, Jauregizar and Gallagher as a midfield three; Onuachu, Greenwood, Ekitiké up front.
+* WCC v Dynamo Moskva: full-strength 4-2-3-1 B. Kelleher; Calodat, Rodon, Marcandalli, Drăgușin (RB); Schlager, Gallagher holding; Jauregizar, Tadić, Greenwood behind Ekitiké. Our instructions were all-out (Attacking, Fast, Adventurous, high line, hard tackling, tight marking, counter, shoot on sight); Dynamo's were Normal and Disciplined.
 * Cup at Napoli: both sides rotated. Kelleher kept his place in goal. Rotated XI: Gomes, Gadou, Simpson-Pusey, Campos; Smit, Bidon; Obah, Carrascal, El-Abdellaoui; Onuachu. Schlager, Greenwood, Tadić, Ekitiké and Rodon off the bench.
 * MD5 v Sevilla: 4-2-3-1 B again, same back four and holding pair. Jauregizar in for Carrascal at AM, Ekitiké back up front for Onuachu. First win and first clean sheet.
 * MD4 (Inter away, top of the table): back to 4-2-3-1 B. Back four Calodat, Drăgușin, Rodon, Marcandalli; Schlager and Gallagher holding; Carrascal, Tadić, Greenwood behind Onuachu. Ekitiké and Jauregizar off the bench (both 7). First point.
@@ -157,6 +161,7 @@ _Season totals (apps, goals, assists, MOTM, average) to be pulled from the club-
 ## 6. Match-engine notes
 
 * **Every opponent so far has played 4-2-3-1 B, and every one has fielded the stronger XI** (+0.8, +0.9, +1.3, +2.5). The biggest gap came in our only point, at Inter in a 4-2-3-1 B mirror. One result, but it points the same way as S28: our own default shape matters more than the XI gap.
+* **WCC v Dynamo: lost a near-even 4-2-3-1 B mirror (88.4 v 88.5) 0-2.** First defeat in that shape. Their keeper rated 9; we went all-out attacking with a high line against a disciplined, normal-mentality side and conceded from deep (14') and late (76'). One game, but worth testing Normal mentality and line against equal XIs.
 * **Cup at Napoli: won with the weaker XI (85.0 v 85.9), in a 4-2-3-1 B mirror.** Both 4-2-3-1 B mirrors so far (Inter, Napoli) have ended W1 D1 despite our XI being rated lower. Bench quality may matter: our five subs (avg 89.4) were stronger than our starters.
 * **First game with the stronger XI (+0.8), first win.** In 4-2-3-1 B: W1 D1 (4 pts). In anything else: L3. Sevilla were the first opponent not to play 4-2-3-1 B (4-4-1-1).
 * Cameron Archer, who we lost in the summer bidding war, started for Sevilla (6).
