@@ -244,3 +244,13 @@ _Season totals (apps, goals, assists, MOTM, average) to be pulled from the club-
 > The money goes towards a left winger and a defender who can actually defend. Offers still welcome, ideally ones that don't involve me selling my teenagers.
 >
 > Back to the league next. Still 16th, still two wins in a row, still not getting carried away.
+
+### Update 8 (10 Dec)
+
+> So much for not getting carried away. Dynamo Moskva came to Hamburg in the World Club Cup and won 2-0.
+>
+> On paper it was as even as it gets: same formation, near-identical XIs. The difference was that they turned up organised, while I sent mine out on full attack with a high line, hard tackling and instructions to shoot on sight. Ekitiké and Tadić did exactly that. Diouf saved the lot and got a 9 for his trouble.
+>
+> They scored from deep early on and again late while we were chasing it. Lesson noted: against an equal side, maybe don't leave the back door open and the lights on.
+>
+> Back to the league, slightly calmer.
