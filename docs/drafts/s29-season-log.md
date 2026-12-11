@@ -1,6 +1,6 @@
 # Hamburger SV, Season 29 Log (Division 2)
 
-_Running record for the end-of-season review and match-engine notes. Newest entries at the top of each section. Last updated: 10 Dec 2026 (World Club Cup loss to Dynamo Moskva)._
+_Running record for the end-of-season review and match-engine notes. Newest entries at the top of each section. Last updated: 11 Dec 2026 (MD6 loss at Stoke)._
 
 ---
 
@@ -8,11 +8,11 @@ _Running record for the end-of-season review and match-engine notes. Newest entr
 
 | | |
 | --- | --- |
-| League position | 16th, 4 pts (P5 W1 D1 L3, GF 9 GA 10). Out of the bottom four |
-| Table (9 Dec) | Top: Wolfsburg 12, Milan 10, Monaco 10. Bottom: Man City 4, Sevilla 3, Zenit 1 |
+| League position | 17th, 4 pts (P6 W1 D1 L4, GF 9 GA 12). Back in the bottom four |
+| Table (10 Dec) | Top: Wolfsburg 15, Milan 13, Flamengo 13. Bottom: Sampdoria 4, Sevilla 3, Zenit 1 |
 | Preview prediction | 8th |
 | Main formation (S28) | 4-2-3-1 B (24 of 38 starts) |
-| S29 formation so far | 4-2-4 (2): 0 pts; 4-3-3 A (1): 0 pts; 4-2-3-1 B (2): 4 pts |
+| S29 formation so far | 4-2-4 (2): 0 pts; 4-3-3 A (1): 0 pts; 4-2-3-1 B (3): 4 pts |
 | Best XI (optimised 4-2-3-1 B) | 88.3 |
 | Squad rule | Don't sell a rising youngster unless an 88+ under 25 comes back, or for a big, worthwhile upgrade |
 
@@ -98,6 +98,7 @@ Average age of the four Udinese arrivals vs the four who left: 26.8 vs 34.0.
 
 | MD | Date | Fixture | Score | HSV formation (XI) | Opp formation (XI) | HSV scorers | Opp scorers | Pos |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| 6 | 10 Dec | Stoke City v HSV | 0-2 L | 4-2-3-1 B (88.4) | 4-2-3-1 B (90.1) | – | Toney 4', Sabitzer 27' | 17th |
 | 5 | 6 Dec | HSV v Sevilla | 3-0 W | 4-2-3-1 B (88.4) | 4-4-1-1 (87.6) | Calodat 79', Tadić 2 | | 16th |
 | 4 | 3 Dec | Internazionale v HSV | 2-2 D | 4-2-3-1 B (87.8) | 4-2-3-1 B (90.3) | Greenwood 29', Marcandalli 78' | Thuram 2 | 19th |
 | 3 | 29 Nov | HSV v SC Internacional | 1-3 L | 4-3-3 A (88.2) | 4-2-3-1 B (89.5) | Onuachu 70' | Szoboszlai 1', Igor Thiago 2 | 20th |
@@ -123,6 +124,8 @@ Napoli: top of D3 (12 pts from 5), top-11 rating 89.5, veteran-heavy (Gnabry, Is
 
 | Player | Notes |
 | --- | --- |
+| Drăgușin | 5 at Stoke, the only poor rating; rest of the XI 6–7, nobody above 7 |
+| Opponents at Stoke | Toney 9 and a goal; keeper Remiro 8 with a clean sheet |
 | Kelleher | 9 on debut v West Ham; 9 again v Internacional despite conceding 3 |
 | Obah | 7 and two goals at Napoli (cup), first start |
 | Gadou | 7 and a goal at Napoli (cup) |
@@ -148,6 +151,7 @@ _Season totals (apps, goals, assists, MOTM, average) to be pulled from the club-
 
 ## 5. Tactics
 
+* MD6 at Stoke (6th): same XI and same all-out instructions as the WCC game (Attacking, high line, hard tackling, shoot on sight). No subs again. Stoke were also Attacking and in 4-2-3-1 B, but with a normal line; they made three changes at 60'.
 * MD1 and MD2: 4-2-4. Planned before signing three central midfielders (Gallagher, Schlager, Meïté), so now under review.
 * MD3: 4-3-3 A with Schlager, Jauregizar and Gallagher as a midfield three; Onuachu, Greenwood, Ekitiké up front.
 * WCC v Dynamo Moskva: full-strength 4-2-3-1 B. Kelleher; Calodat, Rodon, Marcandalli, Drăgușin (RB); Schlager, Gallagher holding; Jauregizar, Tadić, Greenwood behind Ekitiké. Our instructions were all-out (Attacking, Fast, Adventurous, high line, hard tackling, tight marking, counter, shoot on sight); Dynamo's were Normal and Disciplined.
@@ -160,6 +164,8 @@ _Season totals (apps, goals, assists, MOTM, average) to be pulled from the club-
 
 ## 6. Match-engine notes
 
+* **Stoke: outshot them on target 5-2 and lost 0-2.** Both their efforts on target went in (4', 27'); their keeper rated 8. Their XI was +1.7. Two straight 0-2 defeats with the same XI and the same all-out, high-line set-up, both against 4-2-3-1 B. The Normal-mentality test is now overdue.
+* **XI gap v result, league:** opponent stronger in 5 of 6 (D1 L4); HSV stronger once (W1). In 4-2-3-1 B: W1 D1 L1, so the shape alone isn't the answer.
 * **Every opponent so far has played 4-2-3-1 B, and every one has fielded the stronger XI** (+0.8, +0.9, +1.3, +2.5). The biggest gap came in our only point, at Inter in a 4-2-3-1 B mirror. One result, but it points the same way as S28: our own default shape matters more than the XI gap.
 * **Friendlies (incl. WCC) cost no fitness.** Confirmed in the data: Dynamo starters were back at 100 condition the next day, while the Napoli cup starters were still 90–97. Free to field the strongest XI in WCC games.
 * **WCC v Dynamo: lost a near-even 4-2-3-1 B mirror (88.4 v 88.5) 0-2.** First defeat in that shape. Their keeper rated 9; we went all-out attacking with a high line against a disciplined, normal-mentality side and conceded from deep (14') and late (76'). One game, but worth testing Normal mentality and line against equal XIs.
@@ -255,3 +261,13 @@ _Season totals (apps, goals, assists, MOTM, average) to be pulled from the club-
 > They scored from deep early on and again late while we were chasing it. Lesson noted: against an equal side, maybe don't leave the back door open and the lights on.
 >
 > Back to the league, slightly calmer.
+
+### Update 9 (11 Dec)
+
+> Stoke 2 Hamburg 0, and we're back in the bottom four. Calmer lasted one game.
+>
+> We had more shots on target than they did. They had two and scored both. Toney got one and a 9; their keeper got an 8 for stopping everything else. Football's an easy game when the other lot do the finishing.
+>
+> In fairness to the players, I sent out the same team with the same everything-forward instructions that lost to Dynamo, then acted surprised when it lost again. That's two 0-2s in two days.
+>
+> Next game, I'm trying something radical: telling them to defend occasionally.
