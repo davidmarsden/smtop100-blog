@@ -271,3 +271,13 @@ _Season totals (apps, goals, assists, MOTM, average) to be pulled from the club-
 > In fairness to the players, I sent out the same team with the same everything-forward instructions that lost to Dynamo, then acted surprised when it lost again. That's two 0-2s in two days.
 >
 > Next game, I'm trying something radical: telling them to defend occasionally.
+
+### Update 10 (12 Dec)
+
+> Three defeats in four days, and this time I can't even blame the first team. The kids lost 3-0 to Athletic Club in the Youth Cup.
+>
+> Athletic's youth side is frighteningly good: two 87s, an 86 who's just turned 18, and a winger who got a 9. Our outfield held its own on paper. In goal we had Oliver Whatmuff, rated 70 and with a rise due next week, which is roughly when we'll need it.
+>
+> Bidon got an 8 and can hold his head up. The rest of us, me included, can look at our shoes.
+>
+> On the bright side, the youth team at least made it a theme. We've conceded early in all three games, so the defending lessons now run from the academy upwards.
