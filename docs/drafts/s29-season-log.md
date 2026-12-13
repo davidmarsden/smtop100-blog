@@ -1,6 +1,6 @@
 # Hamburger SV, Season 29 Log (Division 2)
 
-_Running record for the end-of-season review and match-engine notes. Newest entries at the top of each section. Last updated: 11 Dec 2026 (MD6 loss at Stoke)._
+_Running record for the end-of-season review and match-engine notes. Newest entries at the top of each section. Last updated: 13 Dec 2026 (Youth Cup loss to Athletic Club; no new league games or transfers)._
 
 ---
 
@@ -111,8 +111,11 @@ MD1 was with the old squad, before the Udinese and Santos deals.
 
 | Round | Date | Fixture | Score | HSV formation (XI) | Opp formation (XI) | HSV scorers | Opp scorers |
 | --- | --- | --- | --- | --- | --- | --- | --- |
+| Youth Cup | 12 Dec | HSV v Athletic Club | 0-3 L | 4-2-3-1 B (81.0) | 4-2-3-1 B (82.8) | – | Dibling 7', Ahanor 61', Onyeka 77' |
 | World Club Cup (friendly) | 9 Dec | HSV v Dynamo Moskva | 0-2 L | 4-2-3-1 B (88.4) | 4-2-3-1 B (88.5) | – | Sangaré 14', Ouattara 76' |
 | Top 100 Cup | 8 Dec | Napoli v HSV | 4-3 W | 4-2-3-1 B (85.0, rotated) | 4-2-3-1 B (85.9, rotated) | Schlager 55', Gadou 86', Obah 2 | Ortiz 46', Luković 2 |
+
+Athletic Club (Youth Cup): Dibling 9; Ahanor, Onyeka and keeper Charles 8. No subs used by either side. Our best: Bidon 8. Whatmuff (GK, 70), Idrissi and Herrington 5.
 
 Dynamo Moskva: keeper Diouf (87) rated 9, best on the pitch. No subs either side. Our best: Ekitiké, Tadić 8; Greenwood, Jauregizar 7. Kelleher 5.
 
@@ -124,6 +127,8 @@ Napoli: top of D3 (12 pts from 5), top-11 rating 89.5, veteran-heavy (Gnabry, Is
 
 | Player | Notes |
 | --- | --- |
+| Bidon | 8 in the Youth Cup v Athletic, the only HSV player above 6 |
+| Whatmuff, Idrissi, Herrington | 5 each in the Youth Cup v Athletic |
 | Drăgușin | 5 at Stoke, the only poor rating; rest of the XI 6–7, nobody above 7 |
 | Opponents at Stoke | Toney 9 and a goal; keeper Remiro 8 with a clean sheet |
 | Kelleher | 9 on debut v West Ham; 9 again v Internacional despite conceding 3 |
@@ -151,6 +156,7 @@ _Season totals (apps, goals, assists, MOTM, average) to be pulled from the club-
 
 ## 5. Tactics
 
+* Youth Cup v Athletic Club: youth XI in 4-2-3-1 B. Whatmuff; Gadou, Idrissi, Herrington, Simpson-Pusey; Smit, Martínez, Bidon; El-Abdellaoui, Gonçalves; Meïté. First-teamers (Drăgușin, Gomes, Schlager, Gallagher, Carrascal, Obah, Onuachu) on the bench, unused.
 * MD6 at Stoke (6th): same XI and same all-out instructions as the WCC game (Attacking, high line, hard tackling, shoot on sight). No subs again. Stoke were also Attacking and in 4-2-3-1 B, but with a normal line; they made three changes at 60'.
 * MD1 and MD2: 4-2-4. Planned before signing three central midfielders (Gallagher, Schlager, Meïté), so now under review.
 * MD3: 4-3-3 A with Schlager, Jauregizar and Gallagher as a midfield three; Onuachu, Greenwood, Ekitiké up front.
@@ -164,6 +170,8 @@ _Season totals (apps, goals, assists, MOTM, average) to be pulled from the club-
 
 ## 6. Match-engine notes
 
+* **Conceded inside the first quarter-hour in three straight games** (Dynamo 14', Stoke 4', Athletic 7'), across first-team and youth XIs. Lost all three without scoring.
+* **Youth Cup v Athletic: weaker XI (81.0 v 82.8), 4-2-3-1 B mirror, lost 0-3.** The gap was mostly in goal (Whatmuff 70 v Charles 77); outfield averages were close (82.1 v 83.4).
 * **Stoke: outshot them on target 5-2 and lost 0-2.** Both their efforts on target went in (4', 27'); their keeper rated 8. Their XI was +1.7. Two straight 0-2 defeats with the same XI and the same all-out, high-line set-up, both against 4-2-3-1 B. The Normal-mentality test is now overdue.
 * **XI gap v result, league:** opponent stronger in 5 of 6 (D1 L4); HSV stronger once (W1). In 4-2-3-1 B: W1 D1 L1, so the shape alone isn't the answer.
 * **Every opponent so far has played 4-2-3-1 B, and every one has fielded the stronger XI** (+0.8, +0.9, +1.3, +2.5). The biggest gap came in our only point, at Inter in a 4-2-3-1 B mirror. One result, but it points the same way as S28: our own default shape matters more than the XI gap.
