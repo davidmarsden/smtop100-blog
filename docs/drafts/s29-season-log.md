@@ -1,6 +1,6 @@
 # Hamburger SV, Season 29 Log (Division 2)
 
-_Running record for the end-of-season review and match-engine notes. Newest entries at the top of each section. Last updated: 13 Dec 2026 (Youth Cup loss to Athletic Club; no new league games or transfers)._
+_Running record for the end-of-season review and match-engine notes. Newest entries at the top of each section. Last updated: 13 Dec 2026 (MD7: 4-0 v Monaco; Youth Cup loss to Athletic Club)._
 
 ---
 
@@ -8,11 +8,11 @@ _Running record for the end-of-season review and match-engine notes. Newest entr
 
 | | |
 | --- | --- |
-| League position | 17th, 4 pts (P6 W1 D1 L4, GF 9 GA 12). Back in the bottom four |
-| Table (10 Dec) | Top: Wolfsburg 15, Milan 13, Flamengo 13. Bottom: Sampdoria 4, Sevilla 3, Zenit 1 |
+| League position | 14th, 7 pts (P7 W2 D1 L4, GF 13 GA 12). Out of the bottom four |
+| Table (13 Dec) | Top: Wolfsburg 18, Milan 16, Inter 15. Bottom: West Ham 6, Real Madrid 6, Sevilla 6, Zenit 1 |
 | Preview prediction | 8th |
 | Main formation (S28) | 4-2-3-1 B (24 of 38 starts) |
-| S29 formation so far | 4-2-4 (2): 0 pts; 4-3-3 A (1): 0 pts; 4-2-3-1 B (3): 4 pts |
+| S29 formation so far | 4-2-4 (2): 0 pts; 4-3-3 A (1): 0 pts; 4-2-3-1 B (5): 7 pts |
 | Best XI (optimised 4-2-3-1 B) | 88.3 |
 | Squad rule | Don't sell a rising youngster unless an 88+ under 25 comes back, or for a big, worthwhile upgrade |
 
@@ -98,6 +98,7 @@ Average age of the four Udinese arrivals vs the four who left: 26.8 vs 34.0.
 
 | MD | Date | Fixture | Score | HSV formation (XI) | Opp formation (XI) | HSV scorers | Opp scorers | Pos |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| 7 | 13 Dec | HSV v AS Monaco | 4-0 W | 4-2-3-1 B (88.4) | 4-2-3-1 B (88.8) | Gallagher 4', Jauregizar 26', Tadić 41', Drăgușin 74' | | 14th |
 | 6 | 10 Dec | Stoke City v HSV | 0-2 L | 4-2-3-1 B (88.4) | 4-2-3-1 B (90.1) | – | Toney 4', Sabitzer 27' | 17th |
 | 5 | 6 Dec | HSV v Sevilla | 3-0 W | 4-2-3-1 B (88.4) | 4-4-1-1 (87.6) | Calodat 79', Tadić 2 | | 16th |
 | 4 | 3 Dec | Internazionale v HSV | 2-2 D | 4-2-3-1 B (87.8) | 4-2-3-1 B (90.3) | Greenwood 29', Marcandalli 78' | Thuram 2 | 19th |
@@ -156,6 +157,7 @@ _Season totals (apps, goals, assists, MOTM, average) to be pulled from the club-
 
 ## 5. Tactics
 
+* MD7 v Monaco: same XI and shape, but forwards changed from Shoot on sight to Mixed and wide play from Early crosses to Mixed, after three games without a goal. Still Attacking, Fast, Adventurous, high line, hard tackling. First subs used: Gadou, Campos, Smit, Carrascal (7), Onuachu (7).
 * Youth Cup v Athletic Club: youth XI in 4-2-3-1 B. Whatmuff; Gadou, Idrissi, Herrington, Simpson-Pusey; Smit, Martínez, Bidon; El-Abdellaoui, Gonçalves; Meïté. First-teamers (Drăgușin, Gomes, Schlager, Gallagher, Carrascal, Obah, Onuachu) on the bench, unused.
 * MD6 at Stoke (6th): same XI and same all-out instructions as the WCC game (Attacking, high line, hard tackling, shoot on sight). No subs again. Stoke were also Attacking and in 4-2-3-1 B, but with a normal line; they made three changes at 60'.
 * MD1 and MD2: 4-2-4. Planned before signing three central midfielders (Gallagher, Schlager, Meïté), so now under review.
@@ -170,6 +172,8 @@ _Season totals (apps, goals, assists, MOTM, average) to be pulled from the club-
 
 ## 6. Match-engine notes
 
+* **MD7 v Monaco: 4-0 with a slightly weaker XI (88.4 v 88.8), after switching forwards and wide play to Mixed.** Scored first (4') for the first time in five games; Tadić 9, Greenwood and Jauregizar 8. One game, but the finishing instructions, not the defensive set-up, were the change that coincided with the goals returning.
+* **4-0s don't keep you up (S28, D1–D4):** 29 of 80 teams won a game 4-0 against a same-division side; 5 of those 29 (17%) went down, against 20% overall. Includes cup ties between same-division clubs; snapshot coverage may be incomplete.
 * **Conceded inside the first quarter-hour in three straight games** (Dynamo 14', Stoke 4', Athletic 7'), across first-team and youth XIs. Lost all three without scoring.
 * **Youth Cup v Athletic: weaker XI (81.0 v 82.8), 4-2-3-1 B mirror, lost 0-3.** The gap was mostly in goal (Whatmuff 70 v Charles 77); outfield averages were close (82.1 v 83.4).
 * **Stoke: outshot them on target 5-2 and lost 0-2.** Both their efforts on target went in (4', 27'); their keeper rated 8. Their XI was +1.7. Two straight 0-2 defeats with the same XI and the same all-out, high-line set-up, both against 4-2-3-1 B. The Normal-mentality test is now overdue.
@@ -289,3 +293,13 @@ _Season totals (apps, goals, assists, MOTM, average) to be pulled from the club-
 > Bidon got an 8 and can hold his head up. The rest of us, me included, can look at our shoes.
 >
 > On the bright side, the youth team at least made it a theme. We've conceded early in all three games, so the defending lessons now run from the academy upwards.
+
+### Update 11 (13 Dec)
+
+> Hamburg 4 Monaco 0. Four goals, four different scorers, and a clean sheet. I'd forgotten what this felt like.
+>
+> After three games without a goal, I made one change: I stopped telling the forwards to shoot on sight and the wingers to cross at the first chance. It turns out that if you let footballers decide when to shoot, they sometimes pick a good moment.
+>
+> Gallagher scored after four minutes, Jauregizar and Tadić made it three by half-time, and Drăgușin added a fourth for good measure. Tadić got a 9 at 38. I'm not sure what we're feeding him, but I'm ordering more.
+>
+> Up to 14th. I looked it up: last season, a 4-0 win didn't stop 17% of the teams that managed one from going down. So I'm enjoying it, but not booking anything.
