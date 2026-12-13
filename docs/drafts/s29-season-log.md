@@ -302,4 +302,4 @@ _Season totals (apps, goals, assists, MOTM, average) to be pulled from the club-
 >
 > Gallagher scored after four minutes, Jauregizar and Tadić made it three by half-time, and Drăgușin added a fourth for good measure. Tadić got a 9 at 38. I'm not sure what we're feeding him, but I'm ordering more.
 >
-> Up to 14th. I looked it up: last season, a 4-0 win didn't stop 17% of the teams that managed one from going down. So I'm enjoying it, but not booking anything.
+> Up to 14th. I looked it up: last season, five teams won a game 4-0 and still went down, Manchester United among them in this very division. So I'm enjoying it, but not booking anything.
