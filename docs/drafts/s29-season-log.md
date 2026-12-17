@@ -1,6 +1,6 @@
 # Hamburger SV, Season 29 Log (Division 2)
 
-_Running record for the end-of-season review and match-engine notes. Newest entries at the top of each section. Last updated: 17 Dec 2026 (3-2 friendly win at Anderlecht; no league round since MD7)._
+_Running record for the end-of-season review and match-engine notes. Newest entries at the top of each section. Last updated: 17 Dec 2026 (WCC MD2: 3-2 win at Anderlecht; no league round since MD7)._
 
 ---
 
@@ -112,12 +112,12 @@ MD1 was with the old squad, before the Udinese and Santos deals.
 
 | Round | Date | Fixture | Score | HSV formation (XI) | Opp formation (XI) | HSV scorers | Opp scorers |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| Friendly | 16 Dec | Anderlecht v HSV | 2-3 W | 4-2-3-1 B (88.5) | 4-1-3-2 (88.4) | Greenwood 49', Schlager 67', 87' (both free kicks) | Jović 18', Fabinho 53' |
+| World Club Cup MD2 (friendly) | 16 Dec | Anderlecht v HSV | 2-3 W | 4-2-3-1 B (88.5) | 4-1-3-2 (88.4) | Greenwood 49', Schlager 67', 87' (both free kicks) | Jović 18', Fabinho 53' |
 | Youth Cup | 12 Dec | HSV v Athletic Club | 0-3 L | 4-2-3-1 B (81.0) | 4-2-3-1 B (82.8) | – | Dibling 7', Ahanor 61', Onyeka 77' |
 | World Club Cup (friendly) | 9 Dec | HSV v Dynamo Moskva | 0-2 L | 4-2-3-1 B (88.4) | 4-2-3-1 B (88.5) | – | Sangaré 14', Ouattara 76' |
 | Top 100 Cup | 8 Dec | Napoli v HSV | 4-3 W | 4-2-3-1 B (85.0, rotated) | 4-2-3-1 B (85.9, rotated) | Schlager 55', Gadou 86', Obah 2 | Ortiz 46', Luković 2 |
 
-Anderlecht (friendly, 9th in D2): Kübler sent off on 44' with Anderlecht 1-0 up; all three of our goals came against ten men. Shots 18-15, on target 9-4, possession 57%. Jović 9 and their man of the match. Our best: Ekitiké 9, Greenwood 8. Calodat 5.
+Anderlecht (WCC MD2; 9th in D2): Kübler sent off on 44' with Anderlecht 1-0 up; all three of our goals came against ten men. Shots 18-15, on target 9-4, possession 57%. Jović 9 and their man of the match. Our best: Ekitiké 9, Greenwood 8. Calodat 5.
 
 Athletic Club (Youth Cup): Dibling 9; Ahanor, Onyeka and keeper Charles 8. No subs used by either side. Our best: Bidon 8. Whatmuff (GK, 70), Idrissi and Herrington 5.
 
@@ -131,10 +131,10 @@ Napoli: top of D3 (12 pts from 5), top-11 rating 89.5, veteran-heavy (Gnabry, Is
 
 | Player | Notes |
 | --- | --- |
-| Schlager | 7 and two free-kick goals at Anderlecht (friendly), including an 87' winner |
-| Ekitiké | 9 at Anderlecht (friendly), set up Greenwood's goal |
-| Greenwood | 8 and a goal at Anderlecht (friendly) |
-| Calodat | 5 at Anderlecht (friendly), subbed on 75' |
+| Schlager | 7 and two free-kick goals at Anderlecht (WCC), including an 87' winner |
+| Ekitiké | 9 at Anderlecht (WCC), set up Greenwood's goal |
+| Greenwood | 8 and a goal at Anderlecht (WCC) |
+| Calodat | 5 at Anderlecht (WCC), subbed on 75' |
 | Rating updates (by 16 Dec) | Whatmuff 70 → 76 (the rise arrived four days after the Youth Cup); Herrington 81 → 83; Kelleher 89 → 90 |
 | Bidon | 8 in the Youth Cup v Athletic, the only HSV player above 6 |
 | Whatmuff, Idrissi, Herrington | 5 each in the Youth Cup v Athletic |
@@ -165,7 +165,7 @@ _Season totals (apps, goals, assists, MOTM, average) to be pulled from the club-
 
 ## 5. Tactics
 
-* Friendly at Anderlecht: unchanged XI and instructions from Monaco (Mixed forwards and wide play). Five subs at 75': Campos, Gadou, Bidon, Onuachu (7), Carrascal. Anderlecht played 4-1-3-2, Defensive mentality, high line, sweeper keeper.
+* WCC MD2 at Anderlecht: unchanged XI and instructions from Monaco (Mixed forwards and wide play). Five subs at 75': Campos, Gadou, Bidon, Onuachu (7), Carrascal. Anderlecht played 4-1-3-2, Defensive mentality, high line, sweeper keeper.
 * MD7 v Monaco: same XI and shape, but forwards changed from Shoot on sight to Mixed and wide play from Early crosses to Mixed, after three games without a goal. Still Attacking, Fast, Adventurous, high line, hard tackling. First subs used: Gadou, Campos, Smit, Carrascal (7), Onuachu (7).
 * Youth Cup v Athletic Club: youth XI in 4-2-3-1 B. Whatmuff; Gadou, Idrissi, Herrington, Simpson-Pusey; Smit, Martínez, Bidon; El-Abdellaoui, Gonçalves; Meïté. First-teamers (Drăgușin, Gomes, Schlager, Gallagher, Carrascal, Obah, Onuachu) on the bench, unused.
 * MD6 at Stoke (6th): same XI and same all-out instructions as the WCC game (Attacking, high line, hard tackling, shoot on sight). No subs again. Stoke were also Attacking and in 4-2-3-1 B, but with a normal line; they made three changes at 60'.
@@ -181,7 +181,7 @@ _Season totals (apps, goals, assists, MOTM, average) to be pulled from the club-
 
 ## 6. Match-engine notes
 
-* **Anderlecht (friendly): near-even XIs (88.5 v 88.4), came from 1-0 down to win 3-2.** Distorted by their 44' red card: every HSV goal came against ten men. Two games with Mixed forwards: seven goals; the three before on Shoot on sight: none. Still a small sample, and one of the two was a friendly.
+* **WCC MD2 at Anderlecht: near-even XIs (88.5 v 88.4), came from 1-0 down to win 3-2.** Distorted by their 44' red card: every HSV goal came against ten men. Two games with Mixed forwards: seven goals; the three before on Shoot on sight: none. Still a small sample, and one of the two was a WCC friendly.
 * **MD7 v Monaco: 4-0 with a slightly weaker XI (88.4 v 88.8), after switching forwards and wide play to Mixed.** Scored first (4') for the first time in five games; Tadić 9, Greenwood and Jauregizar 8. One game, but the finishing instructions, not the defensive set-up, were the change that coincided with the goals returning.
 * **4-0s don't keep you up (S28, D1–D4):** 29 of 80 teams won a game 4-0 against a same-division side; 5 of those 29 (17%) went down, against 20% overall. Includes cup ties between same-division clubs; snapshot coverage may be incomplete.
 * **Conceded inside the first quarter-hour in three straight games** (Dynamo 14', Stoke 4', Athletic 7'), across first-team and youth XIs. Lost all three without scoring.
@@ -316,7 +316,7 @@ _Season totals (apps, goals, assists, MOTM, average) to be pulled from the club-
 
 ### Update 12 (17 Dec)
 
-> Anderlecht 2 Hamburg 3. Only a friendly, but a win is a win and I'm not in a position to be fussy.
+> Anderlecht 2 Hamburg 3 in the World Club Cup. Only a friendly, but a win is a win and I'm not in a position to be fussy.
 >
 > We were 1-0 down when Kübler got himself sent off just before half-time. I'd love to claim a tactical masterstroke, but the masterstroke was mainly Anderlecht having ten men.
 >
