@@ -109,7 +109,7 @@ Average age of the four Udinese arrivals vs the four who left: 26.8 vs 34.0.
 
 MD1 was with the old squad, before the Udinese and Santos deals.
 
-Cruzeiro (MD8; 5th after the win): the side we beat 5-0 in a pre-season friendly. Shots 14-12, on target 6-5, possession 53%. Lewandowski 9, Kudus 9 (a goal and two assists), Pulisic 8. Our best: Tadić 9, Ekitiké 8. No HSV player below 6.
+Cruzeiro (MD8; 5th after the win). We won 5-0 there in a pre-season friendly (21 Nov), but against a second string: their XI averaged 80.0 to our 87.5, with none of the MD8 starters, and only Højlund and Alleyne in both squads. Shots 14-12, on target 6-5, possession 53%. Lewandowski 9, Kudus 9 (a goal and two assists), Pulisic 8. Our best: Tadić 9, Ekitiké 8. No HSV player below 6.
 
 ### Cups
 
@@ -341,4 +341,4 @@ _Season totals (apps, goals, assists, MOTM, average) to be pulled from the club-
 >
 > Tadić got another 9. He's 38 and still the most reliable thing at the club, including me.
 >
-> For the record, we beat Cruzeiro 5-0 in pre-season. They've clearly been working on things. I should try that.
+> For the record, we beat Cruzeiro 5-0 in pre-season. I've since checked who played for them that day, and it turns out none of these lot did. I'll be removing that one from the trophy cabinet.
