@@ -1,6 +1,6 @@
 # Hamburger SV, Season 29 Log (Division 2)
 
-_Running record for the end-of-season review and match-engine notes. Newest entries at the top of each section. Last updated: 17 Dec 2026 (WCC MD2: 3-2 win at Anderlecht; no league round since MD7)._
+_Running record for the end-of-season review and match-engine notes. Newest entries at the top of each section. Last updated: 18 Dec 2026 (MD8: 3-2 defeat at Cruzeiro; back down to 17th)._
 
 ---
 
@@ -8,11 +8,11 @@ _Running record for the end-of-season review and match-engine notes. Newest entr
 
 | | |
 | --- | --- |
-| League position | 14th, 7 pts (P7 W2 D1 L4, GF 13 GA 12). Out of the bottom four |
-| Table (13 Dec) | Top: Wolfsburg 18, Milan 16, Inter 15. Bottom: West Ham 6, Real Madrid 6, Sevilla 6, Zenit 1 |
+| League position | 17th, 7 pts (P8 W2 D1 L5, GF 15 GA 15). Back in the bottom four, level on points with 18th |
+| Table (17 Dec) | Top: Wolfsburg 21, Inter 18, Milan 16. Bottom: Sampdoria 7, Sevilla 6, Zenit 1 |
 | Preview prediction | 8th |
 | Main formation (S28) | 4-2-3-1 B (24 of 38 starts) |
-| S29 formation so far | 4-2-4 (2): 0 pts; 4-3-3 A (1): 0 pts; 4-2-3-1 B (5): 7 pts |
+| S29 formation so far | 4-2-4 (2): 0 pts; 4-3-3 A (1): 0 pts; 4-2-3-1 B (6): 7 pts |
 | Best XI (optimised 4-2-3-1 B) | 88.3 |
 | Squad rule | Don't sell a rising youngster unless an 88+ under 25 comes back, or for a big, worthwhile upgrade |
 
@@ -98,6 +98,7 @@ Average age of the four Udinese arrivals vs the four who left: 26.8 vs 34.0.
 
 | MD | Date | Fixture | Score | HSV formation (XI) | Opp formation (XI) | HSV scorers | Opp scorers | Pos |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| 8 | 17 Dec | Cruzeiro EC v HSV | 3-2 L | 4-2-3-1 B (88.5) | 4-2-3-1 B (90.3) | Calodat 2', Ekitiké 69' | Lewandowski 5', Pulisic 16', Kudus 86' | 17th |
 | 7 | 13 Dec | HSV v AS Monaco | 4-0 W | 4-2-3-1 B (88.4) | 4-2-3-1 B (88.8) | Gallagher 4', Jauregizar 26', Tadić 41', Drăgușin 74' | | 14th |
 | 6 | 10 Dec | Stoke City v HSV | 0-2 L | 4-2-3-1 B (88.4) | 4-2-3-1 B (90.1) | – | Toney 4', Sabitzer 27' | 17th |
 | 5 | 6 Dec | HSV v Sevilla | 3-0 W | 4-2-3-1 B (88.4) | 4-4-1-1 (87.6) | Calodat 79', Tadić 2 | | 16th |
@@ -107,6 +108,8 @@ Average age of the four Udinese arrivals vs the four who left: 26.8 vs 34.0.
 | 1 | 22 Nov | Flamengo v HSV | 3-2 L | 4-2-4 (88.6) | 4-2-3-1 B (89.4) | Rodon 32', Smit 85' | | |
 
 MD1 was with the old squad, before the Udinese and Santos deals.
+
+Cruzeiro (MD8; 5th after the win): the side we beat 5-0 in a pre-season friendly. Shots 14-12, on target 6-5, possession 53%. Lewandowski 9, Kudus 9 (a goal and two assists), Pulisic 8. Our best: Tadić 9, Ekitiké 8. No HSV player below 6.
 
 ### Cups
 
@@ -131,6 +134,10 @@ Napoli: top of D3 (12 pts from 5), top-11 rating 89.5, veteran-heavy (Gnabry, Is
 
 | Player | Notes |
 | --- | --- |
+| Tadić | 9 at Cruzeiro without scoring; his fourth 9 of the season (Sevilla, Napoli, Monaco, Cruzeiro) at 38 |
+| Ekitiké | 8 and a goal at Cruzeiro |
+| Calodat | Scored after 2 minutes at Cruzeiro (6); third goal of the season from left-back |
+| Opponents at Cruzeiro | Lewandowski (93) and Kudus 9; Pulisic 8 |
 | Schlager | 7 and two free-kick goals at Anderlecht (WCC), including an 87' winner |
 | Ekitiké | 9 at Anderlecht (WCC), set up Greenwood's goal |
 | Greenwood | 8 and a goal at Anderlecht (WCC) |
@@ -165,6 +172,7 @@ _Season totals (apps, goals, assists, MOTM, average) to be pulled from the club-
 
 ## 5. Tactics
 
+* MD8 at Cruzeiro: same XI as Anderlecht and Monaco, same instructions (Attacking, Fast, Direct, pressing all over, high line, hard tackling; forwards and wide play Mixed). Same five subs at 75' with the score 2-2: Campos, Gadou, Bidon, Onuachu, Carrascal for Calodat, Marcandalli, Gallagher, Ekitiké, Jauregizar. Cruzeiro: 4-2-3-1 B, Attacking but Slow tempo, pressing in their own half, normal line, sweeper keeper.
 * WCC MD2 at Anderlecht: unchanged XI and instructions from Monaco (Mixed forwards and wide play). Five subs at 75': Campos, Gadou, Bidon, Onuachu (7), Carrascal. Anderlecht played 4-1-3-2, Defensive mentality, high line, sweeper keeper.
 * MD7 v Monaco: same XI and shape, but forwards changed from Shoot on sight to Mixed and wide play from Early crosses to Mixed, after three games without a goal. Still Attacking, Fast, Adventurous, high line, hard tackling. First subs used: Gadou, Campos, Smit, Carrascal (7), Onuachu (7).
 * Youth Cup v Athletic Club: youth XI in 4-2-3-1 B. Whatmuff; Gadou, Idrissi, Herrington, Simpson-Pusey; Smit, Martínez, Bidon; El-Abdellaoui, Gonçalves; Meïté. First-teamers (Drăgușin, Gomes, Schlager, Gallagher, Carrascal, Obah, Onuachu) on the bench, unused.
@@ -181,13 +189,14 @@ _Season totals (apps, goals, assists, MOTM, average) to be pulled from the club-
 
 ## 6. Match-engine notes
 
+* **MD8 at Cruzeiro: weaker XI (88.5 v 90.3), 4-2-3-1 B mirror, lost 3-2.** Outshot them 14-12 (on target 6-5) and still lost, as at Stoke. Conceded twice inside 16 minutes again, after scoring first. The winner came 11 minutes after our five-man change at 75': the bench we brought on (avg 86.2) was weaker than the starters it replaced (avg 87.8). One game, but worth not making all five changes at once when level.
 * **WCC MD2 at Anderlecht: near-even XIs (88.5 v 88.4), came from 1-0 down to win 3-2.** Distorted by their 44' red card: every HSV goal came against ten men. Two games with Mixed forwards: seven goals; the three before on Shoot on sight: none. Still a small sample, and one of the two was a WCC friendly.
 * **MD7 v Monaco: 4-0 with a slightly weaker XI (88.4 v 88.8), after switching forwards and wide play to Mixed.** Scored first (4') for the first time in five games; Tadić 9, Greenwood and Jauregizar 8. One game, but the finishing instructions, not the defensive set-up, were the change that coincided with the goals returning.
 * **4-0s don't keep you up (S28, D1–D4):** 29 of 80 teams won a game 4-0 against a same-division side; 5 of those 29 (17%) went down, against 20% overall. Includes cup ties between same-division clubs; snapshot coverage may be incomplete.
 * **Conceded inside the first quarter-hour in three straight games** (Dynamo 14', Stoke 4', Athletic 7'), across first-team and youth XIs. Lost all three without scoring.
 * **Youth Cup v Athletic: weaker XI (81.0 v 82.8), 4-2-3-1 B mirror, lost 0-3.** The gap was mostly in goal (Whatmuff 70 v Charles 77); outfield averages were close (82.1 v 83.4).
 * **Stoke: outshot them on target 5-2 and lost 0-2.** Both their efforts on target went in (4', 27'); their keeper rated 8. Their XI was +1.7. Two straight 0-2 defeats with the same XI and the same all-out, high-line set-up, both against 4-2-3-1 B. The Normal-mentality test is now overdue.
-* **XI gap v result, league:** opponent stronger in 5 of 6 (D1 L4); HSV stronger once (W1). In 4-2-3-1 B: W1 D1 L1, so the shape alone isn't the answer.
+* **XI gap v result, league (to MD8):** opponent stronger in 7 of 8 (W1 D1 L5); HSV stronger once (W1). In 4-2-3-1 B: W2 D1 L2, so the shape alone isn't the answer. Both 4-2-3-1 B defeats came against the biggest XI gaps (+1.7 Stoke, +1.8 Cruzeiro); the Inter draw (+2.5) is the exception.
 * **Every opponent so far has played 4-2-3-1 B, and every one has fielded the stronger XI** (+0.8, +0.9, +1.3, +2.5). The biggest gap came in our only point, at Inter in a 4-2-3-1 B mirror. One result, but it points the same way as S28: our own default shape matters more than the XI gap.
 * **Friendlies (incl. WCC) cost no fitness.** Confirmed in the data: Dynamo starters were back at 100 condition the next day, while the Napoli cup starters were still 90–97. Free to field the strongest XI in WCC games.
 * **WCC v Dynamo: lost a near-even 4-2-3-1 B mirror (88.4 v 88.5) 0-2.** First defeat in that shape. Their keeper rated 9; we went all-out attacking with a high line against a disciplined, normal-mentality side and conceded from deep (14') and late (76'). One game, but worth testing Normal mentality and line against equal XIs.
@@ -323,3 +332,13 @@ _Season totals (apps, goals, assists, MOTM, average) to be pulled from the club-
 > Greenwood equalised, Fabinho put them back in front, and then Xaver Schlager scored two free kicks, the second with three minutes left. Their keeper didn't move for that one. I don't blame him; I didn't either.
 >
 > Ekitiké got a 9 without scoring, which is the kind of thing he does now. Back to the league next, where nobody gets sent off for our benefit.
+
+### Update 13 (18 Dec)
+
+> Cruzeiro 3 Hamburg 2, and we're back in the bottom four. The good feeling lasted roughly as long as Calodat's opener, which came after two minutes.
+>
+> By the 16th minute Lewandowski and Pulisic had turned it round. Ekitiké equalised, and for a while I thought we'd nick a point. Then I made five substitutions at once, and Kudus scored four minutes from time. I've since been told that's called "overthinking it".
+>
+> Tadić got another 9. He's 38 and still the most reliable thing at the club, including me.
+>
+> For the record, we beat Cruzeiro 5-0 in pre-season. They've clearly been working on things. I should try that.
