@@ -1,6 +1,6 @@
 # Hamburger SV, Season 29 Log (Division 2)
 
-_Running record for the end-of-season review and match-engine notes. Newest entries at the top of each section. Last updated: 20 Dec 2026 (youth friendly win at Olympiacos; Peralta sale back to Cúcuta agreed; still 17th)._
+_Running record for the end-of-season review and match-engine notes. Newest entries at the top of each section. Last updated: 20 Dec 2026 (MD9: 4-2 v Sampdoria, up to 14th; youth friendly win at Olympiacos; Peralta sale back to Cúcuta agreed)._
 
 ---
 
@@ -8,11 +8,11 @@ _Running record for the end-of-season review and match-engine notes. Newest entr
 
 | | |
 | --- | --- |
-| League position | 17th, 7 pts (P8 W2 D1 L5, GF 15 GA 15). Back in the bottom four, level on points with 18th |
-| Table (19 Dec, unchanged since MD8) | Top: Wolfsburg 21, Inter 18, Milan 16. Bottom: Sampdoria 7, Sevilla 6, Zenit 1 |
+| League position | 14th, 10 pts (P9 W3 D1 L5, GF 19 GA 17). One point above the bottom four |
+| Table (20 Dec) | Top: Wolfsburg 24, Inter 21, Milan 19. Bottom: Real Madrid 9, Sevilla 9, Sampdoria 7, Zenit 2 |
 | Preview prediction | 8th |
 | Main formation (S28) | 4-2-3-1 B (24 of 38 starts) |
-| S29 formation so far | 4-2-4 (2): 0 pts; 4-3-3 A (1): 0 pts; 4-2-3-1 B (6): 7 pts |
+| S29 formation so far | 4-2-4 (2): 0 pts; 4-3-3 A (1): 0 pts; 4-2-3-1 B (7): 10 pts |
 | Best XI (optimised 4-2-3-1 B) | 88.3 |
 | Squad rule | Don't sell a rising youngster unless an 88+ under 25 comes back, or for a big, worthwhile upgrade |
 
@@ -100,6 +100,7 @@ Average age of the four Udinese arrivals vs the four who left: 26.8 vs 34.0.
 
 | MD | Date | Fixture | Score | HSV formation (XI) | Opp formation (XI) | HSV scorers | Opp scorers | Pos |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| 9 | 20 Dec | HSV v Sampdoria | 4-2 W | 4-2-3-1 B (88.5) | 4-2-3-1 B (88.8) | Jauregizar 25', Schlager (pen, equaliser for 2-2), Ekitiké 71', Gallagher 78' | Aebischer 29', Alexsandro 62' | 14th |
 | 8 | 17 Dec | Cruzeiro EC v HSV | 3-2 L | 4-2-3-1 B (88.5) | 4-2-3-1 B (90.3) | Calodat 2', Ekitiké 69' | Lewandowski 5', Pulisic 16', Kudus 86' | 17th |
 | 7 | 13 Dec | HSV v AS Monaco | 4-0 W | 4-2-3-1 B (88.4) | 4-2-3-1 B (88.8) | Gallagher 4', Jauregizar 26', Tadić 41', Drăgușin 74' | | 14th |
 | 6 | 10 Dec | Stoke City v HSV | 0-2 L | 4-2-3-1 B (88.4) | 4-2-3-1 B (90.1) | – | Toney 4', Sabitzer 27' | 17th |
@@ -198,6 +199,8 @@ _Season totals (apps, goals, assists, MOTM, average) to be pulled from the club-
 
 ## 6. Match-engine notes
 
+* **Penalties have no minute in the match data and are listed after every other event**, so the event order can't place them. Schlager's pen v Sampdoria was the 2-2 equaliser (per the manager), not the fourth goal.
+* **MD9 v Sampdoria: 4-2 from 1-2 down, with the slightly weaker XI (88.5 v 88.8).** Ekitiké 10, the first of the season. Thuram sent off at 83' with the game already won. Since forwards and wide play went to Mixed: 2+ goals in all four league games (12 in total).
 * **Youth friendly at Olympiacos: same XI that lost 0-3 to Athletic, now the stronger side (81.7 v 80.0), won 1-0.** The only change in the XI's rating was Whatmuff's rise (70 → 76); he made three saves. Against Athletic the gap was mostly in goal (70 v 77); here it was down to one point (76 v 77). Ended the run of conceding inside 15 minutes. Two youth games: stronger XI won both, in a 4-2-3-1 B mirror each time.
 * **MD8 at Cruzeiro: weaker XI (88.5 v 90.3), 4-2-3-1 B mirror, lost 3-2.** Outshot them 14-12 (on target 6-5) and still lost, as at Stoke. Conceded twice inside 16 minutes again, after scoring first. The winner came 11 minutes after our five-man change at 75': the bench we brought on (avg 86.2) was weaker than the starters it replaced (avg 87.8). One game, but worth not making all five changes at once when level.
 * **WCC MD2 at Anderlecht: near-even XIs (88.5 v 88.4), came from 1-0 down to win 3-2.** Distorted by their 44' red card: every HSV goal came against ten men. Two games with Mixed forwards: seven goals; the three before on Shoot on sight: none. Still a small sample, and one of the two was a WCC friendly.
