@@ -1,6 +1,6 @@
 # Hamburger SV, Season 29 Log (Division 2)
 
-_Running record for the end-of-season review and match-engine notes. Newest entries at the top of each section. Last updated: 18 Dec 2026 (MD8: 3-2 defeat at Cruzeiro; back down to 17th)._
+_Running record for the end-of-season review and match-engine notes. Newest entries at the top of each section. Last updated: 20 Dec 2026 (youth friendly win at Olympiacos; Peralta sale back to Cúcuta agreed; still 17th)._
 
 ---
 
@@ -9,7 +9,7 @@ _Running record for the end-of-season review and match-engine notes. Newest entr
 | | |
 | --- | --- |
 | League position | 17th, 7 pts (P8 W2 D1 L5, GF 15 GA 15). Back in the bottom four, level on points with 18th |
-| Table (17 Dec) | Top: Wolfsburg 21, Inter 18, Milan 16. Bottom: Sampdoria 7, Sevilla 6, Zenit 1 |
+| Table (19 Dec, unchanged since MD8) | Top: Wolfsburg 21, Inter 18, Milan 16. Bottom: Sampdoria 7, Sevilla 6, Zenit 1 |
 | Preview prediction | 8th |
 | Main formation (S28) | 4-2-3-1 B (24 of 38 starts) |
 | S29 formation so far | 4-2-4 (2): 0 pts; 4-3-3 A (1): 0 pts; 4-2-3-1 B (6): 7 pts |
@@ -73,6 +73,8 @@ Average age of the four Udinese arrivals vs the four who left: 26.8 vs 34.0.
 | Barcelona (Adam) | Interest notifications | | No offer yet |
 | Espanyol (Glen Mullan) | Ekitiké (24, 91) | Interest notification, 3 Dec | Open. Needs two or more players back, e.g. Nusa (21, 90) + Yoro or Hato (88) |
 | Chelsea (James Mckenzie) | (selling) | Messi, Gabriel, Mac Allister, Leão, Dimarco available, 3 Dec | Open. Leão fits the LW need |
+| Cúcuta Deportivo | J. Peralta (21, F(C), 80) | £2.02m | Agreed 19 Dec, not yet completed (status ABd). Bought from Cúcuta for £2m on 19 Nov; no appearances. Second player sold back to the club he came from (after Baker-Whiting) |
+| Free agent | G. Buil (16, M/AM(C), 65) | £1m bid, 19 Dec | Pending. Two other clubs bid the same £1m |
 
 ### Open targets / needs
 
@@ -115,10 +117,13 @@ Cruzeiro (MD8; 5th after the win). We won 5-0 there in a pre-season friendly (21
 
 | Round | Date | Fixture | Score | HSV formation (XI) | Opp formation (XI) | HSV scorers | Opp scorers |
 | --- | --- | --- | --- | --- | --- | --- | --- |
+| Friendly (youth XIs) | 19 Dec | Olympiacos v HSV | 0-1 W | 4-2-3-1 B (81.7) | 4-2-3-1 B (80.0) | Meïté 47' | |
 | World Club Cup MD2 (friendly) | 16 Dec | Anderlecht v HSV | 2-3 W | 4-2-3-1 B (88.5) | 4-1-3-2 (88.4) | Greenwood 49', Schlager 67', 87' (both free kicks) | Jović 18', Fabinho 53' |
 | Youth Cup | 12 Dec | HSV v Athletic Club | 0-3 L | 4-2-3-1 B (81.0) | 4-2-3-1 B (82.8) | – | Dibling 7', Ahanor 61', Onyeka 77' |
 | World Club Cup (friendly) | 9 Dec | HSV v Dynamo Moskva | 0-2 L | 4-2-3-1 B (88.4) | 4-2-3-1 B (88.5) | – | Sangaré 14', Ouattara 76' |
 | Top 100 Cup | 8 Dec | Napoli v HSV | 4-3 W | 4-2-3-1 B (85.0, rotated) | 4-2-3-1 B (85.9, rotated) | Schlager 55', Gadou 86', Obah 2 | Ortiz 46', Luković 2 |
+
+Olympiacos (friendly): both sides fielded youth XIs (theirs all 19–21). Shots 15-12, on target 8-3, possession 59%. Meïté 9 and man of the match; Gonçalves (assist) and Bidon 8. Whatmuff 6 with three saves. Most of their XI rated 5. No HSV subs.
 
 Anderlecht (WCC MD2; 9th in D2): Kübler sent off on 44' with Anderlecht 1-0 up; all three of our goals came against ten men. Shots 18-15, on target 9-4, possession 57%. Jović 9 and their man of the match. Our best: Ekitiké 9, Greenwood 8. Calodat 5.
 
@@ -134,6 +139,9 @@ Napoli: top of D3 (12 pts from 5), top-11 rating 89.5, veteran-heavy (Gnabry, Is
 
 | Player | Notes |
 | --- | --- |
+| Meïté | 9, man of the match and the winner (47') in the youth friendly at Olympiacos |
+| Gonçalves, Bidon | 8 each at Olympiacos; Gonçalves set up the goal. Bidon's second 8 in two youth games |
+| Whatmuff | 6 and a clean sheet at Olympiacos, first game since his 70 → 76 rise |
 | Tadić | 9 at Cruzeiro without scoring; his fourth 9 of the season (Sevilla, Napoli, Monaco, Cruzeiro) at 38 |
 | Ekitiké | 8 and a goal at Cruzeiro |
 | Calodat | Scored after 2 minutes at Cruzeiro (6); third goal of the season from left-back |
@@ -142,7 +150,7 @@ Napoli: top of D3 (12 pts from 5), top-11 rating 89.5, veteran-heavy (Gnabry, Is
 | Ekitiké | 9 at Anderlecht (WCC), set up Greenwood's goal |
 | Greenwood | 8 and a goal at Anderlecht (WCC) |
 | Calodat | 5 at Anderlecht (WCC), subbed on 75' |
-| Rating updates (by 16 Dec) | Whatmuff 70 → 76 (the rise arrived four days after the Youth Cup); Herrington 81 → 83; Kelleher 89 → 90 |
+| Rating updates (by 16 Dec) | Whatmuff 70 → 76 (the rise arrived four days after the Youth Cup); Herrington 81 → 83; Kelleher 89 → 90; Quintero (17) 70 → 76 (13 Dec); S. Martínez (19) 76 → 80 (7 Dec) |
 | Bidon | 8 in the Youth Cup v Athletic, the only HSV player above 6 |
 | Whatmuff, Idrissi, Herrington | 5 each in the Youth Cup v Athletic |
 | Drăgușin | 5 at Stoke, the only poor rating; rest of the XI 6–7, nobody above 7 |
@@ -172,6 +180,7 @@ _Season totals (apps, goals, assists, MOTM, average) to be pulled from the club-
 
 ## 5. Tactics
 
+* Friendly at Olympiacos: the identical youth XI to the Athletic Youth Cup game (Whatmuff; Gadou, Idrissi, Herrington, Simpson-Pusey; Smit, Martínez, Bidon; El-Abdellaoui, Gonçalves; Meïté), with first-team instructions (Attacking, Fast, Direct, pressing all over, high line, hard tackling, Mixed). Drăgușin, Campos, B. Gomes, Schlager, Jauregizar, Carrascal, Onuachu on the bench, unused. Olympiacos started Normal, Disciplined, normal line; at 60' switched to Attacking, high line and sweeper keeper, with two subs.
 * MD8 at Cruzeiro: same XI as Anderlecht and Monaco, same instructions (Attacking, Fast, Direct, pressing all over, high line, hard tackling; forwards and wide play Mixed). Same five subs at 75' with the score 2-2: Campos, Gadou, Bidon, Onuachu, Carrascal for Calodat, Marcandalli, Gallagher, Ekitiké, Jauregizar. Cruzeiro: 4-2-3-1 B, Attacking but Slow tempo, pressing in their own half, normal line, sweeper keeper.
 * WCC MD2 at Anderlecht: unchanged XI and instructions from Monaco (Mixed forwards and wide play). Five subs at 75': Campos, Gadou, Bidon, Onuachu (7), Carrascal. Anderlecht played 4-1-3-2, Defensive mentality, high line, sweeper keeper.
 * MD7 v Monaco: same XI and shape, but forwards changed from Shoot on sight to Mixed and wide play from Early crosses to Mixed, after three games without a goal. Still Attacking, Fast, Adventurous, high line, hard tackling. First subs used: Gadou, Campos, Smit, Carrascal (7), Onuachu (7).
@@ -189,6 +198,7 @@ _Season totals (apps, goals, assists, MOTM, average) to be pulled from the club-
 
 ## 6. Match-engine notes
 
+* **Youth friendly at Olympiacos: same XI that lost 0-3 to Athletic, now the stronger side (81.7 v 80.0), won 1-0.** The only change in the XI's rating was Whatmuff's rise (70 → 76); he made three saves. Against Athletic the gap was mostly in goal (70 v 77); here it was down to one point (76 v 77). Ended the run of conceding inside 15 minutes. Two youth games: stronger XI won both, in a 4-2-3-1 B mirror each time.
 * **MD8 at Cruzeiro: weaker XI (88.5 v 90.3), 4-2-3-1 B mirror, lost 3-2.** Outshot them 14-12 (on target 6-5) and still lost, as at Stoke. Conceded twice inside 16 minutes again, after scoring first. The winner came 11 minutes after our five-man change at 75': the bench we brought on (avg 86.2) was weaker than the starters it replaced (avg 87.8). One game, but worth not making all five changes at once when level.
 * **WCC MD2 at Anderlecht: near-even XIs (88.5 v 88.4), came from 1-0 down to win 3-2.** Distorted by their 44' red card: every HSV goal came against ten men. Two games with Mixed forwards: seven goals; the three before on Shoot on sight: none. Still a small sample, and one of the two was a WCC friendly.
 * **MD7 v Monaco: 4-0 with a slightly weaker XI (88.4 v 88.8), after switching forwards and wide play to Mixed.** Scored first (4') for the first time in five games; Tadić 9, Greenwood and Jauregizar 8. One game, but the finishing instructions, not the defensive set-up, were the change that coincided with the goals returning.
@@ -342,3 +352,15 @@ _Season totals (apps, goals, assists, MOTM, average) to be pulled from the club-
 > Tadić got another 9. He's 38 and still the most reliable thing at the club, including me.
 >
 > For the record, we beat Cruzeiro 5-0 in pre-season. I've since checked who played for them that day, and it turns out none of these lot did. I'll be removing that one from the trophy cabinet.
+
+### Update 14 (20 Dec)
+
+> A clean sheet, courtesy of the kids. Our youth side won 1-0 at Olympiacos in a friendly, with exactly the same XI that lost 3-0 to Athletic a week ago.
+>
+> The difference was Oliver Whatmuff, who has gone up six points since then and spent the evening proving it.
+>
+> Kader Meïté scored straight after half-time and got a 9. He's 19, so before anyone asks: the youth rule applies.
+>
+> Business-wise, I've agreed to send Peralta back to Cúcuta for £20k more than I paid a month ago. He never played a minute. That's two players returned to the club I bought them from. I'm starting to think of it as a returns policy.
+>
+> I've also bid for a 16-year-old free agent. Watch this space, or don't.
