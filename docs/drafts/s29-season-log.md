@@ -1,6 +1,6 @@
 # Hamburger SV, Season 29 Log (Division 2)
 
-_Running record for the end-of-season review and match-engine notes. Newest entries at the top of each section. Last updated: 20 Dec 2026 (MD9: 4-2 v Sampdoria, up to 14th; youth friendly win at Olympiacos; Peralta sale back to Cúcuta agreed)._
+_Running record for the end-of-season review and match-engine notes. Newest entries at the top of each section. Last updated: 21 Dec 2026 (no new matches; Peralta sale back to Cúcuta completed; lost the Buil bidding to Espanyol)._
 
 ---
 
@@ -40,6 +40,7 @@ Udinese swap pairing in the record: Kelleher ← Martínez + Marušić; Orbán �
 
 | Date | Player | Age | Rtg | To | Received |
 | --- | --- | --- | --- | --- | --- |
+| 19 Dec | J. Peralta | 21 | 80 | Cúcuta Deportivo | £2.02m (bought from Cúcuta for £2m on 19 Nov; no appearances) |
 | 8 Dec | R. Baker-Whiting | 21 | 77 | Nashville SC | £2.4m (bought from Nashville for £0.8m on 7 Nov: £1.6m profit) |
 | 26 Nov | Miguel Almirón | 32 | 87 | Cruz Azul | Part of Campos deal |
 | 25 Nov | Nélson Semedo | 33 | 89 | Santos | Meïté deal |
@@ -73,8 +74,8 @@ Average age of the four Udinese arrivals vs the four who left: 26.8 vs 34.0.
 | Barcelona (Adam) | Interest notifications | | No offer yet |
 | Espanyol (Glen Mullan) | Ekitiké (24, 91) | Interest notification, 3 Dec | Open. Needs two or more players back, e.g. Nusa (21, 90) + Yoro or Hato (88) |
 | Chelsea (James Mckenzie) | (selling) | Messi, Gabriel, Mac Allister, Leão, Dimarco available, 3 Dec | Open. Leão fits the LW need |
-| Cúcuta Deportivo | J. Peralta (21, F(C), 80) | £2.02m | Agreed 19 Dec, not yet completed (status ABd). Bought from Cúcuta for £2m on 19 Nov; no appearances. Second player sold back to the club he came from (after Baker-Whiting) |
-| Free agent | G. Buil (16, M/AM(C), 65) | £1m bid, 19 Dec | Pending. Two other clubs bid the same £1m |
+| Cúcuta Deportivo | J. Peralta (21, F(C), 80) | £2.02m | **Completed** (19 Dec). Second player sold back to the club he came from (after Baker-Whiting) |
+| Free agent | G. Buil (16, M/AM(C), 65) | £1m bid, 19 Dec | **Lost.** Three identical £1m bids (HSV, Espanyol, Hoffenheim); Espanyol (Glen Mullan) got him |
 
 ### Open targets / needs
 
@@ -367,3 +368,13 @@ _Season totals (apps, goals, assists, MOTM, average) to be pulled from the club-
 > Business-wise, I've agreed to send Peralta back to Cúcuta for £20k more than I paid a month ago. He never played a minute. That's two players returned to the club I bought them from. I'm starting to think of it as a returns policy.
 >
 > I've also bid for a 16-year-old free agent. Watch this space, or don't.
+
+### Update 15 (21 Dec)
+
+> No football today, so a transfer round-up, such as it is.
+>
+> Peralta's return to Cúcuta has gone through. He arrives, he doesn't play, he goes home with a small profit attached. I'm told some clubs call this a loan system. I call it a business model.
+>
+> I also lost out on a 16-year-old free agent. Three clubs bid exactly the same £1m, and Glen at Espanyol got him. I don't know how the tie-break works, but I suspect it involves not being me.
+>
+> Still 14th, still a point clear of the bottom four. Back to the actual football next, where at least the scores tell you who won.
