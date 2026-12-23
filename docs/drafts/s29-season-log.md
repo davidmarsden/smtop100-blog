@@ -119,7 +119,7 @@ Cruzeiro (MD8; 5th after the win). We won 5-0 there in a pre-season friendly (21
 
 | Round | Date | Fixture | Score | HSV formation (XI) | Opp formation (XI) | HSV scorers | Opp scorers |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| World Club Cup (friendly) | 23 Dec | HSV v Levante | 1-2 L | 4-2-3-1 B (88.6) | 4-2-3-1 B (91.9) | Drăgușin 55' | Vlahović 2 pens |
+| World Club Cup (friendly) | 23 Dec | HSV v Levante | 1-2 L | 4-2-3-1 B (88.6) | 4-2-3-1 B (91.9) | Drăgușin 55' | Vlahović 2 |
 | Top 100 Cup | 22 Dec | HSV v Real Madrid | 2-2, lost on pens | 4-2-3-1 B (84.5, rotated) | 4-2-3-1 B (86.3) | Carrascal 14', Herrington 31' | Sangante 55', Macedo 72' (ex-HSV) |
 | Friendly (youth XIs) | 19 Dec | Olympiacos v HSV | 0-1 W | 4-2-3-1 B (81.7) | 4-2-3-1 B (80.0) | Meïté 47' | |
 | World Club Cup MD2 (friendly) | 16 Dec | Anderlecht v HSV | 2-3 W | 4-2-3-1 B (88.5) | 4-1-3-2 (88.4) | Greenwood 49', Schlager 67', 87' (both free kicks) | Jović 18', Fabinho 53' |
@@ -127,7 +127,7 @@ Cruzeiro (MD8; 5th after the win). We won 5-0 there in a pre-season friendly (21
 | World Club Cup (friendly) | 9 Dec | HSV v Dynamo Moskva | 0-2 L | 4-2-3-1 B (88.4) | 4-2-3-1 B (88.5) | – | Sangaré 14', Ouattara 76' |
 | Top 100 Cup | 8 Dec | Napoli v HSV | 4-3 W | 4-2-3-1 B (85.0, rotated) | 4-2-3-1 B (85.9, rotated) | Schlager 55', Gadou 86', Obah 2 | Ortiz 46', Luković 2 |
 
-Levante (WCC; 5th in D1): their XI averaged 91.9 (Dembélé 95; De Jong, Guimarães 93). Vlahović 9, both goals penalties (no minutes recorded). Shots 13-12, on target 4-7, possession 46%. Our best: Marcandalli, Greenwood, Ekitiké, Tadić 7. Calodat 5. Van Bommel didn't play.
+Levante (WCC; 5th in D1): their XI averaged 91.9 (Dembélé 95; De Jong, Guimarães 93). Vlahović 9 and scored both (open play, per the manager; the data has no minutes for either). Shots 13-12, on target 4-7, possession 46%. Our best: Marcandalli, Greenwood, Ekitiké, Tadić 7. Calodat 5. Van Bommel didn't play.
 
 Real Madrid (Top 100 Cup): 2-0 up after 31'; Real switched to Attacking and came back. Shots 18-15, on target 8-5, possession 54%. Smit and Carrascal 9, Obah 8; Ronaldo 8 for them.
 
@@ -206,7 +206,7 @@ _Season totals (apps, goals, assists, MOTM, average) to be pulled from the club-
 
 ## 6. Match-engine notes
 
-* **Penalties have no minute in the match data and are listed after every other event**, so the event order can't place them. Schlager's pen v Sampdoria was the 2-2 equaliser (per the manager), not the fourth goal.
+* **Some goals have no minute in the match data and are listed after every other event**, so the event order can't place them. Penalties are one case (Schlager's pen v Sampdoria was the 2-2 equaliser, per the manager), but not the only one: both Vlahović goals for Levante had no minute and weren't penalties. A missing minute doesn't mean a penalty.
 * **MD9 v Sampdoria: 4-2 from 1-2 down, with the slightly weaker XI (88.5 v 88.8).** Ekitiké 10, the first of the season. Thuram sent off at 83' with the game already won. Since forwards and wide play went to Mixed: 2+ goals in all three league games (10 in total).
 * **Youth friendly at Olympiacos: same XI that lost 0-3 to Athletic, now the stronger side (81.7 v 80.0), won 1-0.** The only change in the XI's rating was Whatmuff's rise (70 → 76); he made three saves. Against Athletic the gap was mostly in goal (70 v 77); here it was down to one point (76 v 77). Ended the run of conceding inside 15 minutes. Two youth games: stronger XI won both, in a 4-2-3-1 B mirror each time.
 * **MD8 at Cruzeiro: weaker XI (88.5 v 90.3), 4-2-3-1 B mirror, lost 3-2.** Outshot them 14-12 (on target 6-5) and still lost, as at Stoke. Conceded twice inside 16 minutes again, after scoring first. The winner came 11 minutes after our five-man change at 75': the bench we brought on (avg 86.2) was weaker than the starters it replaced (avg 87.8). One game, but worth not making all five changes at once when level.
@@ -394,3 +394,14 @@ _Season totals (apps, goals, assists, MOTM, average) to be pulled from the club-
 > We had more shots, more on target and more of the ball. Real had Ronaldo. Turns out that's the stat that counts.
 >
 > The silver lining: their stars spent last night chasing the game, and we play them again tomorrow in the league. Ours had their feet up for an hour. Revenge is a dish best served on Christmas Eve.
+
+### Update 17 (23 Dec)
+
+> World Club Cup update: HSV 1-2 Levante.
+>
+> Levante's starting XI averaged 92. Dembélé is 95. I've been told this is a friendly. Nobody told Levante.
+>
+> Drăgușin equalised in the second half, and for a while we looked like we might nick something. Then Vlahović decided he'd score both of theirs himself, because why share?
+>
+> No fitness cost, no harm done, and a useful reminder of the gap between us and the top of D1. Real Madrid away tonight, where the gap is the other way round. Probably.
+
