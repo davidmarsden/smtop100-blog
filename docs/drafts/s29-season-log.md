@@ -119,11 +119,17 @@ Cruzeiro (MD8; 5th after the win). We won 5-0 there in a pre-season friendly (21
 
 | Round | Date | Fixture | Score | HSV formation (XI) | Opp formation (XI) | HSV scorers | Opp scorers |
 | --- | --- | --- | --- | --- | --- | --- | --- |
+| World Club Cup (friendly) | 23 Dec | HSV v Levante | 1-2 L | 4-2-3-1 B (88.6) | 4-2-3-1 B (91.9) | Drăgușin 55' | Vlahović 2 pens |
+| Top 100 Cup | 22 Dec | HSV v Real Madrid | 2-2, lost on pens | 4-2-3-1 B (84.5, rotated) | 4-2-3-1 B (86.3) | Carrascal 14', Herrington 31' | Sangante 55', Macedo 72' (ex-HSV) |
 | Friendly (youth XIs) | 19 Dec | Olympiacos v HSV | 0-1 W | 4-2-3-1 B (81.7) | 4-2-3-1 B (80.0) | Meïté 47' | |
 | World Club Cup MD2 (friendly) | 16 Dec | Anderlecht v HSV | 2-3 W | 4-2-3-1 B (88.5) | 4-1-3-2 (88.4) | Greenwood 49', Schlager 67', 87' (both free kicks) | Jović 18', Fabinho 53' |
 | Youth Cup | 12 Dec | HSV v Athletic Club | 0-3 L | 4-2-3-1 B (81.0) | 4-2-3-1 B (82.8) | – | Dibling 7', Ahanor 61', Onyeka 77' |
 | World Club Cup (friendly) | 9 Dec | HSV v Dynamo Moskva | 0-2 L | 4-2-3-1 B (88.4) | 4-2-3-1 B (88.5) | – | Sangaré 14', Ouattara 76' |
 | Top 100 Cup | 8 Dec | Napoli v HSV | 4-3 W | 4-2-3-1 B (85.0, rotated) | 4-2-3-1 B (85.9, rotated) | Schlager 55', Gadou 86', Obah 2 | Ortiz 46', Luković 2 |
+
+Levante (WCC; 5th in D1): their XI averaged 91.9 (Dembélé 95; De Jong, Guimarães 93). Vlahović 9, both goals penalties (no minutes recorded). Shots 13-12, on target 4-7, possession 46%. Our best: Marcandalli, Greenwood, Ekitiké, Tadić 7. Calodat 5. Van Bommel didn't play.
+
+Real Madrid (Top 100 Cup): 2-0 up after 31'; Real switched to Attacking and came back. Shots 18-15, on target 8-5, possession 54%. Smit and Carrascal 9, Obah 8; Ronaldo 8 for them.
 
 Olympiacos (friendly): both sides fielded youth XIs (theirs all 19–21). Shots 15-12, on target 8-3, possession 59%. Meïté 9 and man of the match; Gonçalves (assist) and Bidon 8. Whatmuff 6 with three saves. Most of their XI rated 5. No HSV subs.
 
