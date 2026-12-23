@@ -378,3 +378,13 @@ _Season totals (apps, goals, assists, MOTM, average) to be pulled from the club-
 > I also lost out on a 16-year-old free agent. Three clubs bid exactly the same £1m, and Glen at Espanyol got him. I don't know how the tie-break works, but I suspect it involves not being me.
 >
 > Still 14th, still a point clear of the bottom four. Back to the actual football next, where at least the scores tell you who won.
+
+### Update 16 (23 Dec)
+
+> Out of the Top 100 Cup, and in the most Hamburg way possible.
+>
+> I rotated, Real Madrid didn't, and for half an hour it looked genius. Carrascal and Herrington put us 2-0 up, and Smit was running the game. Then Sangante pulled one back, Real went full attack, and a substitute called Macedo equalised. Penalties, and you can guess the rest.
+>
+> We had more shots, more on target and more of the ball. Real had Ronaldo. Turns out that's the stat that counts.
+>
+> The silver lining: their stars spent last night chasing the game, and we play them again tomorrow in the league. Ours had their feet up for an hour. Revenge is a dish best served on Christmas Eve.
