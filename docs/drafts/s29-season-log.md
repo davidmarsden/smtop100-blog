@@ -383,7 +383,7 @@ _Season totals (apps, goals, assists, MOTM, average) to be pulled from the club-
 
 > Out of the Top 100 Cup, and in the most Hamburg way possible.
 >
-> I rotated, Real Madrid didn't, and for half an hour it looked genius. Carrascal and Herrington put us 2-0 up, and Smit was running the game. Then Sangante pulled one back, Real went full attack, and a substitute called Macedo equalised. Penalties, and you can guess the rest.
+> I rotated, Real Madrid didn't, and for half an hour it looked genius. Carrascal and Herrington put us 2-0 up, and Smit was running the game. Then Sangante pulled one back, Real went full attack, and on came Kevin Macedo, formerly of this parish, to equalise. Of course it was him. Penalties, and you can guess the rest.
 >
 > We had more shots, more on target and more of the ball. Real had Ronaldo. Turns out that's the stat that counts.
 >
