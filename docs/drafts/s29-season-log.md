@@ -429,3 +429,15 @@ _Season totals (apps, goals, assists, MOTM, average) to be pulled from the club-
 > The best present was already in the house. Huguinho, 19, has gone up nine points to 82, without me doing anything at all. There may be a lesson there.
 >
 > Real Madrid next, in the league this time. No penalties, which already improves our chances.
+
+### Update 18 (24 Dec)
+
+> Real Madrid 2-0 HSV. Merry Christmas.
+>
+> Three games in three days against Real and Levante: a cup exit on penalties, a friendly defeat, and now this.
+>
+> Tonight we had 17 shots to their 12, 9 on target to their 4, and more of the ball. Real parked the bus, Gündoğan scored just before half-time, and Tarrega added a second at the end while we were throwing everyone forward. Our finishing took Christmas off early.
+>
+> Five away league games, no wins. Good news: I won't be playing Real away again this season. Bad news: there are still plenty of other away grounds.
+>
+> 16th, level on points with the two teams below us. Youth Cup next, where at least the kids can't do any worse.
