@@ -103,7 +103,7 @@ Average age of the four Udinese arrivals vs the four who left: 26.8 vs 34.0.
 
 | MD | Date | Fixture | Score | HSV formation (XI) | Opp formation (XI) | HSV scorers | Opp scorers | Pos |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| 10 | 24 Dec | Real Madrid v HSV | 2-0 L | 4-2-3-1 B (88.6) | 4-2-3-1 B (88.7) | – | Gündoğan 42', Tarrega 88' | 16th |
+| 10 | 24 Dec | Real Madrid v HSV | 2-0 L | 4-2-3-1 B (88.5) | 4-2-3-1 B (86.5, incl. Mena 65) | – | Gündoğan 42', Tarrega 88' | 16th |
 | 9 | 20 Dec | HSV v Sampdoria | 4-2 W | 4-2-3-1 B (88.5) | 4-2-3-1 B (88.8) | Jauregizar 25', Schlager (pen, equaliser for 2-2), Ekitiké 71', Gallagher 78' | Aebischer 29', Alexsandro 62' | 14th |
 | 8 | 17 Dec | Cruzeiro EC v HSV | 3-2 L | 4-2-3-1 B (88.5) | 4-2-3-1 B (90.3) | Calodat 2', Ekitiké 69' | Lewandowski 5', Pulisic 16', Kudus 86' | 17th |
 | 7 | 13 Dec | HSV v AS Monaco | 4-0 W | 4-2-3-1 B (88.4) | 4-2-3-1 B (88.8) | Gallagher 4', Jauregizar 26', Tadić 41', Drăgușin 74' | | 14th |
