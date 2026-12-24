@@ -103,6 +103,7 @@ Average age of the four Udinese arrivals vs the four who left: 26.8 vs 34.0.
 
 | MD | Date | Fixture | Score | HSV formation (XI) | Opp formation (XI) | HSV scorers | Opp scorers | Pos |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| 10 | 24 Dec | Real Madrid v HSV | 2-0 L | 4-2-3-1 B (88.6) | 4-2-3-1 B (88.7) | – | Gündoğan 42', Tarrega 88' | 16th |
 | 9 | 20 Dec | HSV v Sampdoria | 4-2 W | 4-2-3-1 B (88.5) | 4-2-3-1 B (88.8) | Jauregizar 25', Schlager (pen, equaliser for 2-2), Ekitiké 71', Gallagher 78' | Aebischer 29', Alexsandro 62' | 14th |
 | 8 | 17 Dec | Cruzeiro EC v HSV | 3-2 L | 4-2-3-1 B (88.5) | 4-2-3-1 B (90.3) | Calodat 2', Ekitiké 69' | Lewandowski 5', Pulisic 16', Kudus 86' | 17th |
 | 7 | 13 Dec | HSV v AS Monaco | 4-0 W | 4-2-3-1 B (88.4) | 4-2-3-1 B (88.8) | Gallagher 4', Jauregizar 26', Tadić 41', Drăgușin 74' | | 14th |
@@ -112,6 +113,10 @@ Average age of the four Udinese arrivals vs the four who left: 26.8 vs 34.0.
 | 3 | 29 Nov | HSV v SC Internacional | 1-3 L | 4-3-3 A (88.2) | 4-2-3-1 B (89.5) | Onuachu 70' | Szoboszlai 1', Igor Thiago 2 | 20th |
 | 2 | 26 Nov | HSV v West Ham | 1-2 L | 4-2-4 (88.3) | 4-2-3-1 B (89.2) | Calodat 5' | L. Henrique 25', Lo Celso 59' | 19th |
 | 1 | 22 Nov | Flamengo v HSV | 3-2 L | 4-2-4 (88.6) | 4-2-3-1 B (89.4) | Rodon 32', Smit 85' | | |
+
+Real Madrid (MD10): Real sat deep (Defensive, Low line, pressing in own half, shoot on sight, early crosses) after the cup tie. We had 17 shots to 12, 9 on target to 4, and 54% possession, and still lost. Ekitiké and Jauregizar 8. Their keeper De Gea 6. Bidon (now 86) came on.
+
+Away league record after MD10: P5 W0 D1 L4, 6-12. Home: P5 W3 L2, 13-7.
 
 MD1 was with the old squad, before the Udinese and Santos deals.
 
