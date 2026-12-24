@@ -1,6 +1,6 @@
 # Hamburger SV, Season 29 Log (Division 2)
 
-_Running record for the end-of-season review and match-engine notes. Newest entries at the top of each section. Last updated: 21 Dec 2026 (no new matches; Peralta sale back to Cúcuta completed; lost the Buil bidding to Espanyol)._
+_Running record for the end-of-season review and match-engine notes. Newest entries at the top of each section. Last updated: 24 Dec 2026 (no new league match yet, MD10 at Real Madrid still to come; Darko signed; lost the Barde bidding to Santos; Huguinho up to 82)._
 
 ---
 
@@ -9,7 +9,7 @@ _Running record for the end-of-season review and match-engine notes. Newest entr
 | | |
 | --- | --- |
 | League position | 14th, 10 pts (P9 W3 D1 L5, GF 19 GA 17). One point above the bottom four |
-| Table (20 Dec) | Top: Wolfsburg 24, Inter 21, Milan 19. Bottom: Real Madrid 9, Sevilla 9, Sampdoria 7, Zenit 2 |
+| Table (after MD9, unchanged at 23 Dec) | Top: Wolfsburg 24, Inter 21, Milan 19. Bottom: Real Madrid 9, Sevilla 9, Sampdoria 7, Zenit 2 |
 | Preview prediction | 8th |
 | Main formation (S28) | 4-2-3-1 B (24 of 38 starts) |
 | S29 formation so far | 4-2-4 (2): 0 pts; 4-3-3 A (1): 0 pts; 4-2-3-1 B (7): 10 pts |
@@ -24,6 +24,7 @@ _Running record for the end-of-season review and match-engine notes. Newest entr
 
 | Date | Player | Age | Pos | Rtg | From | Paid |
 | --- | --- | --- | --- | --- | --- | --- |
+| 21 Dec | D. Darko | 16 | AM(RLC)/F(RL) | 65 | Free agent | £0.22m |
 | 6 Dec | M. Vušković | 25 | D/DM(C) | 80 | Free agent | £0.7m |
 | 26 Nov | Omar Campos | 24 | LB | 85 | Cruz Azul | £1.4m + Almirón |
 | 25 Nov | Kader Meïté | 19 | F(C) | 80 | Santos | Semedo + Gayà |
@@ -76,6 +77,7 @@ Average age of the four Udinese arrivals vs the four who left: 26.8 vs 34.0.
 | Chelsea (James Mckenzie) | (selling) | Messi, Gabriel, Mac Allister, Leão, Dimarco available, 3 Dec | Open. Leão fits the LW need |
 | Cúcuta Deportivo | J. Peralta (21, F(C), 80) | £2.02m | **Completed** (19 Dec). Second player sold back to the club he came from (after Baker-Whiting) |
 | Free agent | G. Buil (16, M/AM(C), 65) | £1m bid, 19 Dec | **Lost.** Three identical £1m bids (HSV, Espanyol, Hoffenheim); Espanyol (Glen Mullan) got him |
+| Hannover 96 | M. Barde (16, F(C), 70) | £1m bid, 23 Dec | **Lost.** Santos (Paolo Everland) bid the same £1m and got him |
 
 ### Open targets / needs
 
@@ -147,6 +149,11 @@ Napoli: top of D3 (12 pts from 5), top-11 rating 89.5, veteran-heavy (Gnabry, Is
 
 | Player | Notes |
 | --- | --- |
+| Huguinho | +9 rating update, 73 → 82 at 19 (23 Dec) |
+| Smit, Carrascal | 9 each v Real Madrid (Top 100 Cup); Carrascal scored |
+| Obah | 8 v Real Madrid (Top 100 Cup) |
+| Herrington | 7 and a goal v Real Madrid (Top 100 Cup) |
+| Calodat | 5 v Levante (WCC), the only HSV rating below 6 |
 | Meïté | 9, man of the match and the winner (47') in the youth friendly at Olympiacos |
 | Gonçalves, Bidon | 8 each at Olympiacos; Gonçalves set up the goal. Bidon's second 8 in two youth games |
 | Whatmuff | 6 and a clean sheet at Olympiacos, first game since his 70 → 76 rise |
@@ -188,6 +195,8 @@ _Season totals (apps, goals, assists, MOTM, average) to be pulled from the club-
 
 ## 5. Tactics
 
+* WCC v Levante: the usual first XI, but with the defensive line dropped from High to Normal. Everything else as before (Attacking, Fast, Direct, pressing all over, hard tackling, Mixed forwards and wide play). No subs. Levante were also Attacking and in 4-2-3-1 B, with a high line and sweeper keeper.
+* Top 100 Cup v Real Madrid: rotated XI with the high line and usual instructions. Vítek; Gomes, Gadou, Herrington, Campos; Castillo, Bidon; Obah, Smit, Carrascal; Onuachu. Rodon, Drăgușin, Jauregizar, Gallagher and Ekitiké off the bench.
 * Friendly at Olympiacos: the identical youth XI to the Athletic Youth Cup game (Whatmuff; Gadou, Idrissi, Herrington, Simpson-Pusey; Smit, Martínez, Bidon; El-Abdellaoui, Gonçalves; Meïté), with first-team instructions (Attacking, Fast, Direct, pressing all over, high line, hard tackling, Mixed). Drăgușin, Campos, B. Gomes, Schlager, Jauregizar, Carrascal, Onuachu on the bench, unused. Olympiacos started Normal, Disciplined, normal line; at 60' switched to Attacking, high line and sweeper keeper, with two subs.
 * MD8 at Cruzeiro: same XI as Anderlecht and Monaco, same instructions (Attacking, Fast, Direct, pressing all over, high line, hard tackling; forwards and wide play Mixed). Same five subs at 75' with the score 2-2: Campos, Gadou, Bidon, Onuachu, Carrascal for Calodat, Marcandalli, Gallagher, Ekitiké, Jauregizar. Cruzeiro: 4-2-3-1 B, Attacking but Slow tempo, pressing in their own half, normal line, sweeper keeper.
 * WCC MD2 at Anderlecht: unchanged XI and instructions from Monaco (Mixed forwards and wide play). Five subs at 75': Campos, Gadou, Bidon, Onuachu (7), Carrascal. Anderlecht played 4-1-3-2, Defensive mentality, high line, sweeper keeper.
@@ -206,6 +215,7 @@ _Season totals (apps, goals, assists, MOTM, average) to be pulled from the club-
 
 ## 6. Match-engine notes
 
+* **First game with a Normal defensive line (WCC v Levante): lost only 1-2 to an XI rated 3.3 higher (88.6 v 91.9), the biggest gap of the season.** They still had seven shots on target to our four. One friendly, so no verdict on the line yet.
 * **Some goals have no minute in the match data and are listed after every other event**, so the event order can't place them. Penalties are one case (Schlager's pen v Sampdoria was the 2-2 equaliser, per the manager), but not the only one: both Vlahović goals for Levante had no minute and weren't penalties. A missing minute doesn't mean a penalty.
 * **MD9 v Sampdoria: 4-2 from 1-2 down, with the slightly weaker XI (88.5 v 88.8).** Ekitiké 10, the first of the season. Thuram sent off at 83' with the game already won. Since forwards and wide play went to Mixed: 2+ goals in all three league games (10 in total).
 * **Youth friendly at Olympiacos: same XI that lost 0-3 to Athletic, now the stronger side (81.7 v 80.0), won 1-0.** The only change in the XI's rating was Whatmuff's rise (70 → 76); he made three saves. Against Athletic the gap was mostly in goal (70 v 77); here it was down to one point (76 v 77). Ended the run of conceding inside 15 minutes. Two youth games: stronger XI won both, in a 4-2-3-1 B mirror each time.
@@ -405,3 +415,12 @@ _Season totals (apps, goals, assists, MOTM, average) to be pulled from the club-
 >
 > No fitness cost, no harm done, and a useful reminder of the gap between us and the top of D1. Real Madrid away tonight, where the gap is the other way round. Probably.
 
+### Update 18 (24 Dec)
+
+> Christmas shopping update. I've signed Darko, a 16-year-old free agent, for £220k. He's rated 65 and can play anywhere across the attacking midfield, including the left, so technically I've addressed the left-wing problem. Ask me again in 2030.
+>
+> I also bid £1m for Barde, 16, at Hannover. So did Paolo at Santos, and Paolo got him. That's twice in a week I've lost a teenager to an identical bid. I'm starting to think my million has a funny smell.
+>
+> The best present was already in the house. Huguinho, 19, has gone up nine points to 82, without me doing anything at all. There may be a lesson there.
+>
+> Real Madrid next, in the league this time. No penalties, which already improves our chances.
