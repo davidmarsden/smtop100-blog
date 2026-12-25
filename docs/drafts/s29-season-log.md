@@ -1,6 +1,6 @@
 # Hamburger SV, Season 29 Log (Division 2)
 
-_Running record for the end-of-season review and match-engine notes. Newest entries at the top of each section. Last updated: 24 Dec 2026 (no new league match yet, MD10 at Real Madrid still to come; Darko signed; lost the Barde bidding to Santos; Huguinho up to 82)._
+_Running record for the end-of-season review and match-engine notes. Newest entries at the top of each section. Last updated: 25 Dec 2026 (no new matches or transfers since MD10; table and MD10 notes brought up to date)._
 
 ---
 
@@ -8,8 +8,8 @@ _Running record for the end-of-season review and match-engine notes. Newest entr
 
 | | |
 | --- | --- |
-| League position | 14th, 10 pts (P9 W3 D1 L5, GF 19 GA 17). One point above the bottom four |
-| Table (after MD9, unchanged at 23 Dec) | Top: Wolfsburg 24, Inter 21, Milan 19. Bottom: Real Madrid 9, Sevilla 9, Sampdoria 7, Zenit 2 |
+| League position | 16th, 10 pts (P10 W3 D1 L6, GF 19 GA 19). Outside the bottom four on goal difference only, level with Sampdoria and Leverkusen |
+| Table (after MD10, 24 Dec) | Top: Wolfsburg 27, Inter 24, Milan 22. Bottom: Sampdoria 10, Leverkusen 10, West Ham 9, Zenit 2 |
 | Preview prediction | 8th |
 | Main formation (S28) | 4-2-3-1 B (24 of 38 starts) |
 | S29 formation so far | 4-2-4 (2): 0 pts; 4-3-3 A (1): 0 pts; 4-2-3-1 B (7): 10 pts |
@@ -154,6 +154,8 @@ Napoli: top of D3 (12 pts from 5), top-11 rating 89.5, veteran-heavy (Gnabry, Is
 
 | Player | Notes |
 | --- | --- |
+| Ekitiké, Jauregizar | 8 each in the defeat at Real Madrid (MD10); no HSV player below 6 |
+| Bidon | +1 rating update, 85 → 86 (24 Dec) |
 | Huguinho | +9 rating update, 73 → 82 at 19 (23 Dec) |
 | Smit, Carrascal | 9 each v Real Madrid (Top 100 Cup); Carrascal scored |
 | Obah | 8 v Real Madrid (Top 100 Cup) |
@@ -200,6 +202,7 @@ _Season totals (apps, goals, assists, MOTM, average) to be pulled from the club-
 
 ## 5. Tactics
 
+* MD10 at Real Madrid: the usual first XI, starting with the Normal line kept from the Levante game, plus men behind the ball, tight marking and counter-attack. Later switched to a High line and own-half pressing, with those three turned off. Attacking, Fast, Direct, Adventurous, hard tackling and Mixed forwards throughout. Gomes, Smit (7), Bidon, Carrascal and Makama (7) off the bench.
 * WCC v Levante: the usual first XI, but with the defensive line dropped from High to Normal. Everything else as before (Attacking, Fast, Direct, pressing all over, hard tackling, Mixed forwards and wide play). No subs. Levante were also Attacking and in 4-2-3-1 B, with a high line and sweeper keeper.
 * Top 100 Cup v Real Madrid: rotated XI with the high line and usual instructions. Vítek; Gomes, Gadou, Herrington, Campos; Castillo, Bidon; Obah, Smit, Carrascal; Onuachu. Rodon, Drăgușin, Jauregizar, Gallagher and Ekitiké off the bench.
 * Friendly at Olympiacos: the identical youth XI to the Athletic Youth Cup game (Whatmuff; Gadou, Idrissi, Herrington, Simpson-Pusey; Smit, Martínez, Bidon; El-Abdellaoui, Gonçalves; Meïté), with first-team instructions (Attacking, Fast, Direct, pressing all over, high line, hard tackling, Mixed). Drăgușin, Campos, B. Gomes, Schlager, Jauregizar, Carrascal, Onuachu on the bench, unused. Olympiacos started Normal, Disciplined, normal line; at 60' switched to Attacking, high line and sweeper keeper, with two subs.
@@ -220,6 +223,8 @@ _Season totals (apps, goals, assists, MOTM, average) to be pulled from the club-
 
 ## 6. Match-engine notes
 
+* **MD10 at Real Madrid: our biggest XI advantage of the season (88.5 v 86.5) and a 2-0 defeat.** The gap flatters us: it comes from Mena (65, rated 4 on the day); their other ten averaged 88.6. Seventeen shots, nine on target, no goals against a Defensive, Low-line side. First league blank since forwards and wide play went to Mixed.
+* **XI gap v result, league (to MD10):** opponent stronger in 8 of 10 (W2 D1 L5); HSV stronger twice (W1 L1). In 4-2-3-1 B: W3 D1 L3.
 * **First game with a Normal defensive line (WCC v Levante): lost only 1-2 to an XI rated 3.3 higher (88.6 v 91.9), the biggest gap of the season.** They still had seven shots on target to our four. One friendly, so no verdict on the line yet.
 * **Some goals have no minute in the match data and are listed after every other event**, so the event order can't place them. Penalties are one case (Schlager's pen v Sampdoria was the 2-2 equaliser, per the manager), but not the only one: both Vlahović goals for Levante had no minute and weren't penalties. A missing minute doesn't mean a penalty.
 * **MD9 v Sampdoria: 4-2 from 1-2 down, with the slightly weaker XI (88.5 v 88.8).** Ekitiké 10, the first of the season. Thuram sent off at 83' with the game already won. Since forwards and wide play went to Mixed: 2+ goals in all three league games (10 in total).
@@ -430,7 +435,7 @@ _Season totals (apps, goals, assists, MOTM, average) to be pulled from the club-
 >
 > Real Madrid next, in the league this time. No penalties, which already improves our chances.
 
-### Update 18 (24 Dec)
+### Update 19 (24 Dec)
 
 > Real Madrid 2-0 HSV. Merry Christmas.
 >
