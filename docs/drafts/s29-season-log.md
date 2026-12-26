@@ -135,7 +135,7 @@ Cruzeiro (MD8; 5th after the win). We won 5-0 there in a pre-season friendly (21
 | World Club Cup (friendly) | 9 Dec | HSV v Dynamo Moskva | 0-2 L | 4-2-3-1 B (88.4) | 4-2-3-1 B (88.5) | – | Sangaré 14', Ouattara 76' |
 | Top 100 Cup | 8 Dec | Napoli v HSV | 4-3 W | 4-2-3-1 B (85.0, rotated) | 4-2-3-1 B (85.9, rotated) | Schlager 55', Gadou 86', Obah 2 | Ortiz 46', Luković 2 |
 
-Tottenham (friendly): our youth XI against their first team (Wesley, Vušković, Santos, Camara 90). They had 16 shots to our 8 and 62% possession, but only 4 on target; we scored with 2 of our 2. Huguinho scored on his first game since his +9. Huguinho, Smit, Bidon 7; Santos 9 for them. Gonçalves 4.
+Tottenham (friendly): our youth XI against their first team (Wesley, Vušković, Santos, Camara 90). They had 16 shots to our 8 and 62% possession, but only 4 on target; we scored with 2 of our 2. Huguinho scored on his first game since his +9. Huguinho, Smit, Bidon 7; Santos 9 for them. Gonçalves 4, played in central midfield by mistake (selection error in the new UI).
 
 Levante (WCC; 5th in D1): their XI averaged 91.9 (Dembélé 95; De Jong, Guimarães 93). Vlahović 9 and scored both (open play, per the manager; the data has no minutes for either). Shots 13-12, on target 4-7, possession 46%. Our best: Marcandalli, Greenwood, Ekitiké, Tadić 7. Calodat 5. Van Bommel didn't play.
 
@@ -449,3 +449,16 @@ _Season totals (apps, goals, assists, MOTM, average) to be pulled from the club-
 > Five away league games, no wins. Good news: I won't be playing Real away again this season. Bad news: there are still plenty of other away grounds.
 >
 > 16th, level on points with the two teams below us. Youth Cup next, where at least the kids can't do any worse.
+
+### Update 19 (26 Dec)
+
+> Boxing Day friendly: HSV kids 2-1 Tottenham's first team.
+>
+> I sent out a youth XI averaging 84. Spurs sent out Wesley, Vušković, Santos, Camara and friends, averaging 89. They had 62% of the ball and twice as many shots. We had Huguinho and Smit, and two shots on target, both of which went in. Efficiency, they call it.
+>
+> Huguinho, fresh from a +9 this week, opened the scoring, so he's clearly decided ratings are for other people.
+>
+> A word for Gonçalves, a winger I somehow picked in central midfield thanks to the new team-selection screen. He got a 4, which is harsh: that's on me and the UI, not him.
+>
+> Man City at home tomorrow. The first team have been told the kids have set the bar.
+
