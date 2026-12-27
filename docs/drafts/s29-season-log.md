@@ -117,6 +117,8 @@ Average age of the four Udinese arrivals vs the four who left: 26.8 vs 34.0.
 
 Real Madrid (MD10): Real sat deep (Defensive, Low line, pressing in own half, shoot on sight, early crosses) after the cup tie. We had 17 shots to 12, 9 on target to 4, and 54% possession, and still lost. Ekitiké and Jauregizar 8. Their keeper De Gea 6. Bidon (now 86) came on.
 
+Manager's verdict after MD11: repeating last season's mistake by tinkering with selection and tactics game to game. Resolution: settle on one XI and one setup and stick with it.
+
 Man City (MD11): City played Defensive throughout and scored 3 from 4 shots on target. We had 14 shots to 9, 7 on target, 54% possession. Ekitiké, Greenwood, Tadić and Carrascal (sub) 8; Campos 5. Down to 19th, two points from safety.
 
 Away league record after MD10: P5 W0 D1 L4, 6-12. Home: P5 W3 L2, 13-7.
@@ -466,3 +468,15 @@ _Season totals (apps, goals, assists, MOTM, average) to be pulled from the club-
 >
 > Man City at home tomorrow. The first team have been told the kids have set the bar.
 
+
+### Update 20 (27 Dec)
+
+> HSV 2-3 Man City. 19th.
+>
+> Tadić scored after three minutes. City equalised after four. That just about sums up our season: every time we get something right, we undo it before anyone's had a chance to enjoy it.
+>
+> We had more shots, more on target and more of the ball, again. City had four shots on target and scored with three of them. Manchester City are a defensive side. They don't score many goals, except, it turns out, against us.
+>
+> The honest diagnosis is that I'm making the same mistake as last season: tinkering. A new left-back here, a different defensive line there, a fresh idea for every opponent. Some teams settle on a system. I settle on a system for about 90 minutes.
+>
+> So, a New Year's resolution, a few days early: pick a team and a tactic, and leave them alone. Bayern away in the Shield next, where nobody will notice, then the games that matter.
