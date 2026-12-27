@@ -103,6 +103,7 @@ Average age of the four Udinese arrivals vs the four who left: 26.8 vs 34.0.
 
 | MD | Date | Fixture | Score | HSV formation (XI) | Opp formation (XI) | HSV scorers | Opp scorers | Pos |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| 11 | 27 Dec | HSV v Manchester City | 2-3 L | 4-2-3-1 B (88.5) | 4-2-3-1 B (89.0) | Tadić 3', Greenwood 61' | Kessié 4', Doumbia 52', Milinković-Savić 71' | 19th |
 | 10 | 24 Dec | Real Madrid v HSV | 2-0 L | 4-2-3-1 B (88.5) | 4-2-3-1 B (86.5, incl. Mena 65) | – | Gündoğan 42', Tarrega 88' | 16th |
 | 9 | 20 Dec | HSV v Sampdoria | 4-2 W | 4-2-3-1 B (88.5) | 4-2-3-1 B (88.8) | Jauregizar 25', Schlager (pen, equaliser for 2-2), Ekitiké 71', Gallagher 78' | Aebischer 29', Alexsandro 62' | 14th |
 | 8 | 17 Dec | Cruzeiro EC v HSV | 3-2 L | 4-2-3-1 B (88.5) | 4-2-3-1 B (90.3) | Calodat 2', Ekitiké 69' | Lewandowski 5', Pulisic 16', Kudus 86' | 17th |
@@ -115,6 +116,8 @@ Average age of the four Udinese arrivals vs the four who left: 26.8 vs 34.0.
 | 1 | 22 Nov | Flamengo v HSV | 3-2 L | 4-2-4 (88.6) | 4-2-3-1 B (89.4) | Rodon 32', Smit 85' | | |
 
 Real Madrid (MD10): Real sat deep (Defensive, Low line, pressing in own half, shoot on sight, early crosses) after the cup tie. We had 17 shots to 12, 9 on target to 4, and 54% possession, and still lost. Ekitiké and Jauregizar 8. Their keeper De Gea 6. Bidon (now 86) came on.
+
+Man City (MD11): City played Defensive throughout and scored 3 from 4 shots on target. We had 14 shots to 9, 7 on target, 54% possession. Ekitiké, Greenwood, Tadić and Carrascal (sub) 8; Campos 5. Down to 19th, two points from safety.
 
 Away league record after MD10: P5 W0 D1 L4, 6-12. Home: P5 W3 L2, 13-7.
 
