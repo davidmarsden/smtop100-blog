@@ -1,6 +1,6 @@
 # Hamburger SV, Season 29 Log (Division 2)
 
-_Running record for the end-of-season review and match-engine notes. Newest entries at the top of each section. Last updated: 25 Dec 2026 (no new matches or transfers since MD10; table and MD10 notes brought up to date)._
+_Running record for the end-of-season review and match-engine notes. Newest entries at the top of each section. Last updated: 27 Dec 2026 (no new matches or transfers since the Tottenham friendly; Carrascal's rating rise added, Tottenham XI figures corrected)._
 
 ---
 
@@ -126,7 +126,7 @@ Cruzeiro (MD8; 5th after the win). We won 5-0 there in a pre-season friendly (21
 
 | Round | Date | Fixture | Score | HSV formation (XI) | Opp formation (XI) | HSV scorers | Opp scorers |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| Friendly (HSV youth XI v Spurs first team) | 26 Dec | HSV v Tottenham Hotspur | 2-1 W | 4-2-3-1 B (83.8) | (89.1) | Huguinho 43', Smit 58' | Camara 67' |
+| Friendly (HSV youth XI v Spurs first team) | 26 Dec | HSV v Tottenham Hotspur | 2-1 W | 4-2-3-1 B (82.0) | 4-2-3-1 B (89.1) | Huguinho 43', Smit 58' | Camara 67' |
 | World Club Cup (friendly) | 23 Dec | HSV v Levante | 1-2 L | 4-2-3-1 B (88.6) | 4-2-3-1 B (91.9) | Drăgușin 55' | Vlahović 2 |
 | Top 100 Cup | 22 Dec | HSV v Real Madrid | 2-2, lost on pens | 4-2-3-1 B (84.5, rotated) | 4-2-3-1 B (86.3) | Carrascal 14', Herrington 31' | Sangante 55', Macedo 72' (ex-HSV) |
 | Friendly (youth XIs) | 19 Dec | Olympiacos v HSV | 0-1 W | 4-2-3-1 B (81.7) | 4-2-3-1 B (80.0) | Meïté 47' | |
@@ -135,7 +135,7 @@ Cruzeiro (MD8; 5th after the win). We won 5-0 there in a pre-season friendly (21
 | World Club Cup (friendly) | 9 Dec | HSV v Dynamo Moskva | 0-2 L | 4-2-3-1 B (88.4) | 4-2-3-1 B (88.5) | – | Sangaré 14', Ouattara 76' |
 | Top 100 Cup | 8 Dec | Napoli v HSV | 4-3 W | 4-2-3-1 B (85.0, rotated) | 4-2-3-1 B (85.9, rotated) | Schlager 55', Gadou 86', Obah 2 | Ortiz 46', Luković 2 |
 
-Tottenham (friendly): our youth XI against their first team (Wesley, Vušković, Santos, Camara 90). They had 16 shots to our 8 and 62% possession, but only 4 on target; we scored with 2 of our 2. Huguinho scored on his first game since his +9. Huguinho, Smit, Bidon 7; Santos 9 for them. Gonçalves 4, played in central midfield by mistake (selection error in the new UI).
+Tottenham (friendly): our youth XI against their first team (Wesley, Vušković, Santos, Camara 90). They had 16 shots to our 8 and 62% possession, but only 4 on target; we scored with 2 of our 2. Huguinho scored on his first game since his +9. Huguinho, Smit, Bidon 7; Santos 9 for them. Whatmuff and all four defenders 5. Gonçalves 4, played in central midfield by mistake (selection error in the new UI).
 
 Levante (WCC; 5th in D1): their XI averaged 91.9 (Dembélé 95; De Jong, Guimarães 93). Vlahović 9 and scored both (open play, per the manager; the data has no minutes for either). Shots 13-12, on target 4-7, possession 46%. Our best: Marcandalli, Greenwood, Ekitiké, Tadić 7. Calodat 5. Van Bommel didn't play.
 
@@ -158,6 +158,7 @@ Napoli: top of D3 (12 pts from 5), top-11 rating 89.5, veteran-heavy (Gnabry, Is
 | Player | Notes |
 | --- | --- |
 | Ekitiké, Jauregizar | 8 each in the defeat at Real Madrid (MD10); no HSV player below 6 |
+| Carrascal | +2 rating update, 86 → 88 (25 Dec) |
 | Bidon | +1 rating update, 85 → 86 (24 Dec) |
 | Huguinho | +9 rating update, 73 → 82 at 19 (23 Dec) |
 | Smit, Carrascal | 9 each v Real Madrid (Top 100 Cup); Carrascal scored |
@@ -450,11 +451,11 @@ _Season totals (apps, goals, assists, MOTM, average) to be pulled from the club-
 >
 > 16th, level on points with the two teams below us. Youth Cup next, where at least the kids can't do any worse.
 
-### Update 19 (26 Dec)
+### Update 20 (26 Dec)
 
 > Boxing Day friendly: HSV kids 2-1 Tottenham's first team.
 >
-> I sent out a youth XI averaging 84. Spurs sent out Wesley, Vušković, Santos, Camara and friends, averaging 89. They had 62% of the ball and twice as many shots. We had Huguinho and Smit, and two shots on target, both of which went in. Efficiency, they call it.
+> I sent out a youth XI averaging 82. Spurs sent out Wesley, Vušković, Santos, Camara and friends, averaging 89. They had 62% of the ball and twice as many shots. We had Huguinho and Smit, and two shots on target, both of which went in. Efficiency, they call it.
 >
 > Huguinho, fresh from a +9 this week, opened the scoring, so he's clearly decided ratings are for other people.
 >
