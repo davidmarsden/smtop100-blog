@@ -1,6 +1,6 @@
 # Hamburger SV, Season 29 Log (Division 2)
 
-_Running record for the end-of-season review and match-engine notes. Newest entries at the top of each section. Last updated: 27 Dec 2026 (no new matches or transfers since the Tottenham friendly; Carrascal's rating rise added, Tottenham XI figures corrected)._
+_Running record for the end-of-season review and match-engine notes. Newest entries at the top of each section. Last updated: 28 Dec 2026 (after MD11; no new matches or transfers since Man City. Snapshot, performances, tactics and engine notes brought up to MD11)._
 
 ---
 
@@ -8,11 +8,11 @@ _Running record for the end-of-season review and match-engine notes. Newest entr
 
 | | |
 | --- | --- |
-| League position | 16th, 10 pts (P10 W3 D1 L6, GF 19 GA 19). Outside the bottom four on goal difference only, level with Sampdoria and Leverkusen |
-| Table (after MD10, 24 Dec) | Top: Wolfsburg 27, Inter 24, Milan 22. Bottom: Sampdoria 10, Leverkusen 10, West Ham 9, Zenit 2 |
+| League position | 19th, 10 pts (P11 W3 D1 L7, GF 21 GA 22). Two points behind West Ham (16th, 12) |
+| Table (after MD11, 27 Dec) | Top: Wolfsburg 27, Inter 27, Milan 23. Bottom: Monaco 12, Leverkusen 11, HSV 10, Zenit 5 |
 | Preview prediction | 8th |
 | Main formation (S28) | 4-2-3-1 B (24 of 38 starts) |
-| S29 formation so far | 4-2-4 (2): 0 pts; 4-3-3 A (1): 0 pts; 4-2-3-1 B (7): 10 pts |
+| S29 formation so far | 4-2-4 (2): 0 pts; 4-3-3 A (1): 0 pts; 4-2-3-1 B (8): 10 pts |
 | Best XI (optimised 4-2-3-1 B) | 88.3 |
 | Squad rule | Don't sell a rising youngster unless an 88+ under 25 comes back, or for a big, worthwhile upgrade |
 
@@ -121,7 +121,7 @@ Manager's verdict after MD11: repeating last season's mistake by tinkering with 
 
 Man City (MD11): City played Defensive throughout and scored 3 from 4 shots on target. We had 14 shots to 9, 7 on target, 54% possession. Ekitiké, Greenwood, Tadić and Carrascal (sub) 8; Campos 5. Down to 19th, two points from safety.
 
-Away league record after MD10: P5 W0 D1 L4, 6-12. Home: P5 W3 L2, 13-7.
+League record after MD11: away P5 W0 D1 L4, 6-12; home P6 W3 L3, 15-10.
 
 MD1 was with the old squad, before the Udinese and Santos deals.
 
@@ -162,6 +162,11 @@ Napoli: top of D3 (12 pts from 5), top-11 rating 89.5, veteran-heavy (Gnabry, Is
 
 | Player | Notes |
 | --- | --- |
+| Greenwood | 8, a goal and man of the match in the defeat to Man City (MD11) |
+| Tadić, Ekitiké | 8 each v Man City; Tadić scored after 3 minutes, set up by Ekitiké. Tadić off at 60' |
+| Carrascal | 8 off the bench v Man City; set up Greenwood's goal a minute after coming on |
+| Campos | 5 v Man City, the only HSV rating below 6; off at 75' |
+| Opponents for Man City | Milinković-Savić and Doumbia 8, a goal each |
 | Ekitiké, Jauregizar | 8 each in the defeat at Real Madrid (MD10); no HSV player below 6 |
 | Carrascal | +2 rating update, 86 → 88 (25 Dec) |
 | Bidon | +1 rating update, 85 → 86 (24 Dec) |
@@ -211,6 +216,7 @@ _Season totals (apps, goals, assists, MOTM, average) to be pulled from the club-
 
 ## 5. Tactics
 
+* MD11 v Man City: one change, Campos in at left-back for Calodat. Normal line, men behind the ball, tight marking and counter-attack to start, as at Real Madrid; still Attacking, Fast, Direct, pressing all over, hard tackling, Mixed forwards. Carrascal for Tadić at 60'; Calodat, Gadou and Onuachu for Campos, Marcandalli and Ekitiké at 75', 3-2 down. The three cautious settings were switched off late on; the line stayed Normal. City: Defensive, Fast, Direct, Normal line, pressing all over, shoot on sight, early crosses, no subs.
 * MD10 at Real Madrid: the usual first XI, starting with the Normal line kept from the Levante game, plus men behind the ball, tight marking and counter-attack. Later switched to a High line and own-half pressing, with those three turned off. Attacking, Fast, Direct, Adventurous, hard tackling and Mixed forwards throughout. Gomes, Smit (7), Bidon, Carrascal and Makama (7) off the bench.
 * WCC v Levante: the usual first XI, but with the defensive line dropped from High to Normal. Everything else as before (Attacking, Fast, Direct, pressing all over, hard tackling, Mixed forwards and wide play). No subs. Levante were also Attacking and in 4-2-3-1 B, with a high line and sweeper keeper.
 * Top 100 Cup v Real Madrid: rotated XI with the high line and usual instructions. Vítek; Gomes, Gadou, Herrington, Campos; Castillo, Bidon; Obah, Smit, Carrascal; Onuachu. Rodon, Drăgușin, Jauregizar, Gallagher and Ekitiké off the bench.
@@ -232,6 +238,8 @@ _Season totals (apps, goals, assists, MOTM, average) to be pulled from the club-
 
 ## 6. Match-engine notes
 
+* **Defensive sides are beating us (MD10–11).** Real Madrid and Man City both played Defensive in 4-2-3-1 B with shoot on sight, early crosses and counter-attack. Combined: we had 31 shots to 21 and 16 on target to 8, and lost 5-2 on aggregate. Two games, but both came when we started with men behind the ball, tight marking and counter-attack ourselves.
+* **XI gap v result, league (to MD11):** opponent stronger in 9 of 11 (W2 D1 L6); HSV stronger twice (W1 L1). In 4-2-3-1 B: W3 D1 L4. City's XI was +0.5 (89.0 v 88.5).
 * **MD10 at Real Madrid: our biggest XI advantage of the season (88.5 v 86.5) and a 2-0 defeat.** The gap flatters us: it comes from Mena (65, rated 4 on the day); their other ten averaged 88.6. Seventeen shots, nine on target, no goals against a Defensive, Low-line side. First league blank since forwards and wide play went to Mixed.
 * **XI gap v result, league (to MD10):** opponent stronger in 8 of 10 (W2 D1 L5); HSV stronger twice (W1 L1). In 4-2-3-1 B: W3 D1 L3.
 * **First game with a Normal defensive line (WCC v Levante): lost only 1-2 to an XI rated 3.3 higher (88.6 v 91.9), the biggest gap of the season.** They still had seven shots on target to our four. One friendly, so no verdict on the line yet.
@@ -469,7 +477,7 @@ _Season totals (apps, goals, assists, MOTM, average) to be pulled from the club-
 > Man City at home tomorrow. The first team have been told the kids have set the bar.
 
 
-### Update 20 (27 Dec)
+### Update 21 (27 Dec)
 
 > HSV 2-3 Man City. 19th.
 >
