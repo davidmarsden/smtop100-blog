@@ -31,6 +31,7 @@ from pathlib import Path
 
 MICROPUB_ENDPOINT = "https://micro.blog/micropub"
 MICROPUB_DESTINATION = "https://smtop100.micro.blog/"
+BLOG_HOSTS = {"smtop100.blog", "smtop100.micro.blog"}
 DEFAULT_CATEGORY = "Back Pages"
 
 
@@ -61,11 +62,11 @@ def headers(json_body: bool = False) -> dict[str, str]:
     return h
 
 
-def call(url: str, data: dict | None = None) -> tuple[int, dict, str]:
+def call(url: str, data: dict | None = None, form: bytes | None = None) -> tuple[int, dict, str]:
     req = urllib.request.Request(
         url,
-        data=None if data is None else json.dumps(data).encode("utf-8"),
-        method="GET" if data is None else "POST",
+        data=form if data is None else json.dumps(data).encode("utf-8"),
+        method="GET" if data is None and form is None else "POST",
         headers=headers(json_body=data is not None),
     )
     try:
@@ -123,20 +124,28 @@ def main() -> int:
         print(f"Updated Micro.blog draft: {existing['url']}")
         return 0
 
-    status, res_headers, _ = call(
-        MICROPUB_ENDPOINT,
+    # Form-encoded, with the destination in the query string too: a JSON create with
+    # mp-destination inside "properties" went to the account's default blog instead.
+    form = urllib.parse.urlencode(
         {
-            "type": ["h-entry"],
-            "properties": {
-                "name": [title],
-                "content": [content],
-                "category": [args.category],
-                "post-status": ["draft"],
-                "mp-destination": [MICROPUB_DESTINATION],
-            },
-        },
+            "h": "entry",
+            "name": title,
+            "content": content,
+            "category[]": args.category,
+            "post-status": "draft",
+            "mp-destination": MICROPUB_DESTINATION,
+        }
+    ).encode("utf-8")
+    status, res_headers, _ = call(
+        f"{MICROPUB_ENDPOINT}?" + urllib.parse.urlencode({"mp-destination": MICROPUB_DESTINATION}),
+        form=form,
     )
-    print(f"Created Micro.blog draft (HTTP {status}): {res_headers.get('Location', '(no location returned)')}")
+    location = res_headers.get("Location", "")
+    host = urllib.parse.urlparse(location).hostname
+    if host not in BLOG_HOSTS:
+        print(f"Draft created (HTTP {status}) but NOT on smtop100.blog: {location or '(no location returned)'}")
+        return 1
+    print(f"Created Micro.blog draft (HTTP {status}): {location}")
     return 0
 
 
