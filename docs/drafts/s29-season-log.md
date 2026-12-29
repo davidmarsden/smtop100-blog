@@ -491,3 +491,15 @@ _Season totals (apps, goals, assists, MOTM, average) to be pulled from the club-
 > The honest diagnosis is that I'm making the same mistake as last season: tinkering. A new left-back here, a different defensive line there, a fresh idea for every opponent. Some teams settle on a system. I settle on a system for about 90 minutes.
 >
 > So, a New Year's resolution, a few days early: pick a team and a tactic, and leave them alone. Bayern away in the Shield next, where nobody will notice, then the games that matter.
+
+### Update 21 (29 Dec)
+
+> Top 100 Shield: Bayern 5-1 HSV. We're out.
+>
+> In fairness, this was the one I'd picked to lose. Gallagher's injured, Wolfsburg away is on Thursday, so I sent out the rotation squad, and Bayern sent out De Bruyne. When they wanted to freshen things up, on came Doku, Neves, Griezmann and Gakpo. Our bench had a slightly different feel.
+>
+> One shot on target all night, and Herrington scored with it. The 19-year-old centre-back is now our most reliable finisher, which tells you everything.
+>
+> Ngumoha got a 10 and scored twice. I'd quite like to have a word with whoever let him.
+>
+> So that's two cups gone in a week, and nothing left to distract us from the league. Wolfsburg are top. We're 19th. What could go wrong?
