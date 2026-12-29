@@ -131,6 +131,7 @@ Cruzeiro (MD8; 5th after the win). We won 5-0 there in a pre-season friendly (21
 
 | Round | Date | Fixture | Score | HSV formation (XI) | Opp formation (XI) | HSV scorers | Opp scorers |
 | --- | --- | --- | --- | --- | --- | --- | --- |
+| Top 100 Shield | 29 Dec | Bayern München v HSV | 5-1 L | 4-2-3-1 B (84.5, rotated) | 4-2-3-1 B (88.9) | Herrington 73' | Mikautadze 39', Forbs 49', Williams 78', Ngumoha 2 |
 | Friendly (HSV youth XI v Spurs first team) | 26 Dec | HSV v Tottenham Hotspur | 2-1 W | 4-2-3-1 B (82.0) | 4-2-3-1 B (89.1) | Huguinho 43', Smit 58' | Camara 67' |
 | World Club Cup (friendly) | 23 Dec | HSV v Levante | 1-2 L | 4-2-3-1 B (88.6) | 4-2-3-1 B (91.9) | Drăgușin 55' | Vlahović 2 |
 | Top 100 Cup | 22 Dec | HSV v Real Madrid | 2-2, lost on pens | 4-2-3-1 B (84.5, rotated) | 4-2-3-1 B (86.3) | Carrascal 14', Herrington 31' | Sangante 55', Macedo 72' (ex-HSV) |
@@ -139,6 +140,8 @@ Cruzeiro (MD8; 5th after the win). We won 5-0 there in a pre-season friendly (21
 | Youth Cup | 12 Dec | HSV v Athletic Club | 0-3 L | 4-2-3-1 B (81.0) | 4-2-3-1 B (82.8) | – | Dibling 7', Ahanor 61', Onyeka 77' |
 | World Club Cup (friendly) | 9 Dec | HSV v Dynamo Moskva | 0-2 L | 4-2-3-1 B (88.4) | 4-2-3-1 B (88.5) | – | Sangaré 14', Ouattara 76' |
 | Top 100 Cup | 8 Dec | Napoli v HSV | 4-3 W | 4-2-3-1 B (85.0, rotated) | 4-2-3-1 B (85.9, rotated) | Schlager 55', Gadou 86', Obah 2 | Ortiz 46', Luković 2 |
+
+Bayern (Shield): rotated XI with Gallagher injured (out about six days). Bayern brought on Doku, Neves, Griezmann and Gakpo; we brought on Schlager, Smit, Greenwood, Tadić and Ekitiké, two days before Wolfsburg away. Shots 11-17, on target 1-7. Ngumoha 10, Forbs and Mikautadze 9. Vítek, Gomes, Calodat, Castillo 5.
 
 Tottenham (friendly): our youth XI against their first team (Wesley, Vušković, Santos, Camara 90). They had 16 shots to our 8 and 62% possession, but only 4 on target; we scored with 2 of our 2. Huguinho scored on his first game since his +9. Huguinho, Smit, Bidon 7; Santos 9 for them. Whatmuff and all four defenders 5. Gonçalves 4, played in central midfield by mistake (selection error in the new UI).
 
