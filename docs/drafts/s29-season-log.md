@@ -502,4 +502,4 @@ _Season totals (apps, goals, assists, MOTM, average) to be pulled from the club-
 >
 > Ngumoha got a 10 and scored twice. I'd quite like to have a word with whoever let him.
 >
-> So that's two cups gone in a week, and nothing left to distract us from the league. Wolfsburg are top. We're 19th. What could go wrong?
+> So that's two cups gone in a week. The World Club Cup and the Youth Cup carry on, but the league is what matters now. Man City again tomorrow, in the WCC this time, then Wolfsburg away. They're top. We're 19th. What could go wrong?
