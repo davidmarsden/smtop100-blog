@@ -1,6 +1,6 @@
 # Hamburger SV, Season 29 Log (Division 2)
 
-_Running record for the end-of-season review and match-engine notes. Newest entries at the top of each section. Last updated: 28 Dec 2026 (after MD11; no new matches or transfers since Man City. Snapshot, performances, tactics and engine notes brought up to MD11)._
+_Running record for the end-of-season review and match-engine notes. Newest entries at the top of each section. Last updated: 30 Dec 2026 (after MD11 and the Shield exit at Bayern; Barboza in, Báez out. No new matches since Bayern)._
 
 ---
 
@@ -24,6 +24,7 @@ _Running record for the end-of-season review and match-engine notes. Newest entr
 
 | Date | Player | Age | Pos | Rtg | From | Paid |
 | --- | --- | --- | --- | --- | --- | --- |
+| 29 Dec | B. Barboza | 18 | D(RC)/DM(R) | 73 | Deportivo Toluca | £0.3m + Báez |
 | 21 Dec | D. Darko | 16 | AM(RLC)/F(RL) | 65 | Free agent | £0.22m |
 | 6 Dec | M. Vušković | 25 | D/DM(C) | 80 | Free agent | £0.7m |
 | 26 Nov | Omar Campos | 24 | LB | 85 | Cruz Azul | £1.4m + Almirón |
@@ -41,6 +42,7 @@ Udinese swap pairing in the record: Kelleher ← Martínez + Marušić; Orbán �
 
 | Date | Player | Age | Rtg | To | Received |
 | --- | --- | --- | --- | --- | --- |
+| 29 Dec | E. Báez | 22 | 82 | Deportivo Toluca | Part of Barboza deal (bought from Atlanta United for £2m + Borgersen on 9 Nov; one appearance on record, a 5 in the Fiorentina friendly) |
 | 19 Dec | J. Peralta | 21 | 80 | Cúcuta Deportivo | £2.02m (bought from Cúcuta for £2m on 19 Nov; no appearances) |
 | 8 Dec | R. Baker-Whiting | 21 | 77 | Nashville SC | £2.4m (bought from Nashville for £0.8m on 7 Nov: £1.6m profit) |
 | 26 Nov | Miguel Almirón | 32 | 87 | Cruz Azul | Part of Campos deal |
@@ -165,6 +167,11 @@ Napoli: top of D3 (12 pts from 5), top-11 rating 89.5, veteran-heavy (Gnabry, Is
 
 | Player | Notes |
 | --- | --- |
+| Herrington | 6 and our only goal at Bayern (Shield); second cup goal in a week from centre-back |
+| Onuachu, Carrascal, Schlager, Greenwood, Tadić, Ekitiké | 7 each at Bayern (Shield), our best; nobody reached 8 |
+| Vítek, Gomes, Calodat, Castillo | 5 each at Bayern (Shield). Calodat's second 5 in a week, after Levante |
+| Opponents at Bayern | Ngumoha 10 at 18, two goals; Forbs and Mikautadze 9; De Bruyne 8 |
+| Barboza | On the bench at Bayern on the day he signed, unused. +3 rating update on 7 Nov (now 73) |
 | Greenwood | 8, a goal and man of the match in the defeat to Man City (MD11) |
 | Tadić, Ekitiké | 8 each v Man City; Tadić scored after 3 minutes, set up by Ekitiké. Tadić off at 60' |
 | Carrascal | 8 off the bench v Man City; set up Greenwood's goal a minute after coming on |
@@ -219,6 +226,7 @@ _Season totals (apps, goals, assists, MOTM, average) to be pulled from the club-
 
 ## 5. Tactics
 
+* Shield at Bayern: rotated XI, 4-2-3-1 B, same starting instructions as v Man City (Attacking, Fast, Direct, Normal line, pressing all over, hard tackling, Mixed forwards, plus men behind the ball, tight marking and counter-attack), unchanged throughout. Vítek; Gomes, Gadou, Herrington, Calodat; Castillo, Bidon; Obah, Carrascal, El-Abdellaoui; Onuachu. Bayern set up much the same way, but with shoot on sight, and eased off the hard tackling and tight marking later on.
 * MD11 v Man City: one change, Campos in at left-back for Calodat. Normal line, men behind the ball, tight marking and counter-attack to start, as at Real Madrid; still Attacking, Fast, Direct, pressing all over, hard tackling, Mixed forwards. Carrascal for Tadić at 60'; Calodat, Gadou and Onuachu for Campos, Marcandalli and Ekitiké at 75', 3-2 down. The three cautious settings were switched off late on; the line stayed Normal. City: Defensive, Fast, Direct, Normal line, pressing all over, shoot on sight, early crosses, no subs.
 * MD10 at Real Madrid: the usual first XI, starting with the Normal line kept from the Levante game, plus men behind the ball, tight marking and counter-attack. Later switched to a High line and own-half pressing, with those three turned off. Attacking, Fast, Direct, Adventurous, hard tackling and Mixed forwards throughout. Gomes, Smit (7), Bidon, Carrascal and Makama (7) off the bench.
 * WCC v Levante: the usual first XI, but with the defensive line dropped from High to Normal. Everything else as before (Attacking, Fast, Direct, pressing all over, hard tackling, Mixed forwards and wide play). No subs. Levante were also Attacking and in 4-2-3-1 B, with a high line and sweeper keeper.
@@ -241,6 +249,7 @@ _Season totals (apps, goals, assists, MOTM, average) to be pulled from the club-
 
 ## 6. Match-engine notes
 
+* **Three games starting with men behind the ball, tight marking and counter-attack on a Normal line (Real Madrid, Man City, Bayern): three defeats, 3-10 on aggregate.** Not a fair test: Bayern was a rotated XI rated 4.4 lower (84.5 v 88.9), and the first two were narrower. But Bayern attacked, so the extra caution hasn't worked against either type of side yet.
 * **Defensive sides are beating us (MD10–11).** Real Madrid and Man City both played Defensive in 4-2-3-1 B with shoot on sight, early crosses and counter-attack. Combined: we had 31 shots to 21 and 16 on target to 8, and lost 5-2 on aggregate. Two games, but both came when we started with men behind the ball, tight marking and counter-attack ourselves.
 * **XI gap v result, league (to MD11):** opponent stronger in 9 of 11 (W2 D1 L6); HSV stronger twice (W1 L1). In 4-2-3-1 B: W3 D1 L4. City's XI was +0.5 (89.0 v 88.5).
 * **MD10 at Real Madrid: our biggest XI advantage of the season (88.5 v 86.5) and a 2-0 defeat.** The gap flatters us: it comes from Mena (65, rated 4 on the day); their other ten averaged 88.6. Seventeen shots, nine on target, no goals against a Defensive, Low-line side. First league blank since forwards and wide play went to Mixed.
@@ -503,3 +512,15 @@ _Season totals (apps, goals, assists, MOTM, average) to be pulled from the club-
 > Ngumoha got a 10 and scored twice. I'd quite like to have a word with whoever let him.
 >
 > So that's two cups gone in a week. The World Club Cup and the Youth Cup carry on, but the league is what matters now. Man City again tomorrow, in the WCC this time, then Wolfsburg away. They're top. We're 19th. What could go wrong?
+
+### Update 22 (30 Dec)
+
+> Transfer news, because the football isn't helping.
+>
+> Barboza, 18, a right-back who can also play in the middle, has joined from Toluca for £300k plus Báez.
+>
+> Báez arrived in November to play at left-back. He got one friendly and a 5, and before the month was out I'd bought two more left-backs. So he's off to Mexico, where I hope someone actually picks him.
+>
+> On paper I've swapped an 82 for a 73, which is an unusual way to climb a table. But he's 18, he's going up, and at this club the teenagers are the ones scoring the goals.
+>
+> He signed yesterday and was on the bench at Bayern the same evening. He watched us lose 5-1 and hasn't asked to leave. That's the sort of character we need.
