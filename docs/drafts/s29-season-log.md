@@ -42,7 +42,7 @@ Udinese swap pairing in the record: Kelleher ← Martínez + Marušić; Orbán �
 
 | Date | Player | Age | Rtg | To | Received |
 | --- | --- | --- | --- | --- | --- |
-| 29 Dec | E. Báez | 22 | 82 | Deportivo Toluca | Part of Barboza deal (bought from Atlanta United for £2m + Borgersen on 9 Nov; one appearance on record, a 5 in the Fiorentina friendly) |
+| 29 Dec | E. Báez | 22 | 82 | Deportivo Toluca | Part of Barboza deal (bought from Atlanta United for £2m + Borgersen on 9 Nov; one appearance on record, a 5 in the Fiorentina friendly). Not close to the first-team bench at 82 and, per the manager, unlikely to rise |
 | 19 Dec | J. Peralta | 21 | 80 | Cúcuta Deportivo | £2.02m (bought from Cúcuta for £2m on 19 Nov; no appearances) |
 | 8 Dec | R. Baker-Whiting | 21 | 77 | Nashville SC | £2.4m (bought from Nashville for £0.8m on 7 Nov: £1.6m profit) |
 | 26 Nov | Miguel Almirón | 32 | 87 | Cruz Azul | Part of Campos deal |
@@ -171,7 +171,7 @@ Napoli: top of D3 (12 pts from 5), top-11 rating 89.5, veteran-heavy (Gnabry, Is
 | Onuachu, Carrascal, Schlager, Greenwood, Tadić, Ekitiké | 7 each at Bayern (Shield), our best; nobody reached 8 |
 | Vítek, Gomes, Calodat, Castillo | 5 each at Bayern (Shield). Calodat's second 5 in a week, after Levante |
 | Opponents at Bayern | Ngumoha 10 at 18, two goals; Forbs and Mikautadze 9; De Bruyne 8 |
-| Barboza | On the bench at Bayern on the day he signed, unused. +3 rating update on 7 Nov (now 73) |
+| Barboza | Signed 29 Dec as a genuine right-back for the youth side, which didn't have one. Highlighted by the CIES Football Observatory as a potential top young player (per the manager). +3 rating update on 7 Nov (now 73) |
 | Greenwood | 8, a goal and man of the match in the defeat to Man City (MD11) |
 | Tadić, Ekitiké | 8 each v Man City; Tadić scored after 3 minutes, set up by Ekitiké. Tadić off at 60' |
 | Carrascal | 8 off the bench v Man City; set up Greenwood's goal a minute after coming on |
@@ -249,7 +249,7 @@ _Season totals (apps, goals, assists, MOTM, average) to be pulled from the club-
 
 ## 6. Match-engine notes
 
-* **Three games starting with men behind the ball, tight marking and counter-attack on a Normal line (Real Madrid, Man City, Bayern): three defeats, 3-10 on aggregate.** Not a fair test: Bayern was a rotated XI rated 4.4 lower (84.5 v 88.9), and the first two were narrower. But Bayern attacked, so the extra caution hasn't worked against either type of side yet.
+* **Three games starting with men behind the ball, tight marking and counter-attack on a Normal line (Real Madrid, Man City, Bayern): three defeats, 3-10 on aggregate.** Not a fair test: Bayern was a rotated XI rated 4.4 lower (84.5 v 88.9), and the first two were narrower. But Bayern attacked, so the extra caution hasn't worked against either type of side yet. The manager had spotted the same pattern and changed tactics for the WCC game v Man City (30 Dec); compare once the result is in.
 * **Defensive sides are beating us (MD10–11).** Real Madrid and Man City both played Defensive in 4-2-3-1 B with shoot on sight, early crosses and counter-attack. Combined: we had 31 shots to 21 and 16 on target to 8, and lost 5-2 on aggregate. Two games, but both came when we started with men behind the ball, tight marking and counter-attack ourselves.
 * **XI gap v result, league (to MD11):** opponent stronger in 9 of 11 (W2 D1 L6); HSV stronger twice (W1 L1). In 4-2-3-1 B: W3 D1 L4. City's XI was +0.5 (89.0 v 88.5).
 * **MD10 at Real Madrid: our biggest XI advantage of the season (88.5 v 86.5) and a 2-0 defeat.** The gap flatters us: it comes from Mena (65, rated 4 on the day); their other ten averaged 88.6. Seventeen shots, nine on target, no goals against a Defensive, Low-line side. First league blank since forwards and wide play went to Mixed.
@@ -517,10 +517,10 @@ _Season totals (apps, goals, assists, MOTM, average) to be pulled from the club-
 
 > Transfer news, because the football isn't helping.
 >
-> Barboza, 18, a right-back who can also play in the middle, has joined from Toluca for £300k plus Báez.
+> Barboza, 18, has joined from Toluca for £300k plus Báez. He's a right-back. An actual one. The youth side didn't have any, which may explain a few things.
 >
-> Báez arrived in November to play at left-back. He got one friendly and a 5, and before the month was out I'd bought two more left-backs. So he's off to Mexico, where I hope someone actually picks him.
+> On paper I've swapped an 82 for a 73, which is an unusual way to climb a table. But Báez wasn't getting near the bench and I couldn't see him rising. Barboza, on the other hand, has been picked out by the CIES Football Observatory as one to watch. They have data, models and researchers. I have a hunch and a league position, so I've gone with them.
 >
-> On paper I've swapped an 82 for a 73, which is an unusual way to climb a table. But he's 18, he's going up, and at this club the teenagers are the ones scoring the goals.
+> If he turns out to be brilliant, I spotted him. If he doesn't, it was the Swiss.
 >
-> He signed yesterday and was on the bench at Bayern the same evening. He watched us lose 5-1 and hasn't asked to leave. That's the sort of character we need.
+> Man City tonight in the World Club Cup. They beat us 3-2 on Sunday, so we know what to expect. Unfortunately, so do they.
