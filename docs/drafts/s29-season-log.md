@@ -144,7 +144,7 @@ Cruzeiro (MD8; 5th after the win). We won 5-0 there in a pre-season friendly (21
 | World Club Cup (friendly) | 9 Dec | HSV v Dynamo Moskva | 0-2 L | 4-2-3-1 B (88.4) | 4-2-3-1 B (88.5) | – | Sangaré 14', Ouattara 76' |
 | Top 100 Cup | 8 Dec | Napoli v HSV | 4-3 W | 4-2-3-1 B (85.0, rotated) | 4-2-3-1 B (85.9, rotated) | Schlager 55', Gadou 86', Obah 2 | Ortiz 46', Luković 2 |
 
-Man City (WCC): first XI, Gallagher included despite the injury. City Defensive again. Shots 9-16, on target 1-5, possession 53%. Greenwood, Ekitiké, Jauregizar, Tadić 7; Drăgușin, Calodat 5. Tomori and Guedes 8.
+Man City (WCC): first XI, Gallagher included (injuries don't apply in friendlies). City Defensive again. Shots 9-16, on target 1-5, possession 53%. Greenwood, Ekitiké, Jauregizar, Tadić 7; Drăgușin, Calodat 5. Tomori and Guedes 8.
 
 Bayern (Shield): rotated XI with Gallagher injured (out about six days). Bayern brought on Doku, Neves, Griezmann and Gakpo; we brought on Schlager, Smit, Greenwood, Tadić and Ekitiké, two days before Wolfsburg away. Shots 11-17, on target 1-7. Ngumoha 10, Forbs and Mikautadze 9. Vítek, Gomes, Calodat, Castillo 5.
 
@@ -258,6 +258,7 @@ _Season totals (apps, goals, assists, MOTM, average) to be pulled from the club-
 * **MD10 at Real Madrid: our biggest XI advantage of the season (88.5 v 86.5) and a 2-0 defeat.** The gap flatters us: it comes from Mena (65, rated 4 on the day); their other ten averaged 88.6. Seventeen shots, nine on target, no goals against a Defensive, Low-line side. First league blank since forwards and wide play went to Mixed.
 * **XI gap v result, league (to MD10):** opponent stronger in 8 of 10 (W2 D1 L5); HSV stronger twice (W1 L1). In 4-2-3-1 B: W3 D1 L3.
 * **First game with a Normal defensive line (WCC v Levante): lost only 1-2 to an XI rated 3.3 higher (88.6 v 91.9), the biggest gap of the season.** They still had seven shots on target to our four. One friendly, so no verdict on the line yet.
+* **Injured players can play in friendlies**: injuries only apply in competitive games. Like fitness, friendlies (WCC included) don't affect them.
 * **Some goals have no minute in the match data and are listed after every other event**, so the event order can't place them. Penalties are one case (Schlager's pen v Sampdoria was the 2-2 equaliser, per the manager), but not the only one: both Vlahović goals for Levante had no minute and weren't penalties. A missing minute doesn't mean a penalty.
 * **MD9 v Sampdoria: 4-2 from 1-2 down, with the slightly weaker XI (88.5 v 88.8).** Ekitiké 10, the first of the season. Thuram sent off at 83' with the game already won. Since forwards and wide play went to Mixed: 2+ goals in all three league games (10 in total).
 * **Youth friendly at Olympiacos: same XI that lost 0-3 to Athletic, now the stronger side (81.7 v 80.0), won 1-0.** The only change in the XI's rating was Whatmuff's rise (70 → 76); he made three saves. Against Athletic the gap was mostly in goal (70 v 77); here it was down to one point (76 v 77). Ended the run of conceding inside 15 minutes. Two youth games: stronger XI won both, in a 4-2-3-1 B mirror each time.
