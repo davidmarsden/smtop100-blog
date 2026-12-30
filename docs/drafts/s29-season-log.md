@@ -528,3 +528,15 @@ _Season totals (apps, goals, assists, MOTM, average) to be pulled from the club-
 > If he turns out to be brilliant, I spotted him. If he doesn't, it was the Swiss.
 >
 > Man City tonight in the World Club Cup. They beat us 3-2 on Sunday, so we know what to expect. Unfortunately, so do they.
+
+### Update 22 (30 Dec)
+
+> World Club Cup: HSV 0-2 Man City.
+>
+> Three days ago City beat us 3-2 in the league. Tonight they came back for a second helping, in a friendly, and won 2-0. I'm starting to think they enjoy it.
+>
+> One shot on target from nine. City sat in, waited, and took their chances, which is apparently a tactic you're allowed to use against us every time.
+>
+> Gallagher played, because injuries don't count in friendlies. Neither, it turns out, do our forwards.
+>
+> No points lost, no fitness lost, only pride, and we're running low on that. Wolfsburg away tomorrow. They're top of the league. Of course they are.
