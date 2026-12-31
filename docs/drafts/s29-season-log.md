@@ -105,7 +105,7 @@ Average age of the four Udinese arrivals vs the four who left: 26.8 vs 34.0.
 
 | MD | Date | Fixture | Score | HSV formation (XI) | Opp formation (XI) | HSV scorers | Opp scorers | Pos |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| 12 | 31 Dec | VfL Wolfsburg v HSV | 1-0 L | 4-2-3-1 B (88.7) | 4-2-3-1 B (89.0) | – | Embolo 86' (sub) | 19th |
+| 12 | 31 Dec | VfL Wolfsburg v HSV | 1-0 L | 4-2-3-1 B (88.7) | 4-2-3-1 B (89.0) | – | Embolo 86' (sub, ex-HSV) | 19th |
 | 11 | 27 Dec | HSV v Manchester City | 2-3 L | 4-2-3-1 B (88.5) | 4-2-3-1 B (89.0) | Tadić 3', Greenwood 61' | Kessié 4', Doumbia 52', Milinković-Savić 71' | 19th |
 | 10 | 24 Dec | Real Madrid v HSV | 2-0 L | 4-2-3-1 B (88.5) | 4-2-3-1 B (86.5, incl. Mena 65) | – | Gündoğan 42', Tarrega 88' | 16th |
 | 9 | 20 Dec | HSV v Sampdoria | 4-2 W | 4-2-3-1 B (88.5) | 4-2-3-1 B (88.8) | Jauregizar 25', Schlager (pen, equaliser for 2-2), Ekitiké 71', Gallagher 78' | Aebischer 29', Alexsandro 62' | 14th |
@@ -548,7 +548,7 @@ _Season totals (apps, goals, assists, MOTM, average) to be pulled from the club-
 
 > Wolfsburg 1-0 HSV. Happy New Year.
 >
-> A better performance, at least. Away to the league leaders, we were level for 85 minutes. Then Wolfsburg brought Embolo off the bench and he scored the winner, because of course he did.
+> A better performance, at least. Away to the league leaders, we were level for 85 minutes. Then Wolfsburg brought Breel Embolo off the bench, formerly of this parish, and he scored the winner. First Macedo, now Embolo. Our old boys are doing better against us than our current ones are for us.
 >
 > So 2026 ends with us 19th, four points from safety, and a defence that has quietly decided it would rather watch. Our front four got 7s. Our back four got 5s. You can probably work out where the problem is.
 >
