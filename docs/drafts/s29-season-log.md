@@ -105,6 +105,7 @@ Average age of the four Udinese arrivals vs the four who left: 26.8 vs 34.0.
 
 | MD | Date | Fixture | Score | HSV formation (XI) | Opp formation (XI) | HSV scorers | Opp scorers | Pos |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| 12 | 31 Dec | VfL Wolfsburg v HSV | 1-0 L | 4-2-3-1 B (88.7) | 4-2-3-1 B (89.0) | – | Embolo 86' (sub) | 19th |
 | 11 | 27 Dec | HSV v Manchester City | 2-3 L | 4-2-3-1 B (88.5) | 4-2-3-1 B (89.0) | Tadić 3', Greenwood 61' | Kessié 4', Doumbia 52', Milinković-Savić 71' | 19th |
 | 10 | 24 Dec | Real Madrid v HSV | 2-0 L | 4-2-3-1 B (88.5) | 4-2-3-1 B (86.5, incl. Mena 65) | – | Gündoğan 42', Tarrega 88' | 16th |
 | 9 | 20 Dec | HSV v Sampdoria | 4-2 W | 4-2-3-1 B (88.5) | 4-2-3-1 B (88.8) | Jauregizar 25', Schlager (pen, equaliser for 2-2), Ekitiké 71', Gallagher 78' | Aebischer 29', Alexsandro 62' | 14th |
@@ -118,6 +119,8 @@ Average age of the four Udinese arrivals vs the four who left: 26.8 vs 34.0.
 | 1 | 22 Nov | Flamengo v HSV | 3-2 L | 4-2-4 (88.6) | 4-2-3-1 B (89.4) | Rodon 32', Smit 85' | | |
 
 Real Madrid (MD10): Real sat deep (Defensive, Low line, pressing in own half, shoot on sight, early crosses) after the cup tie. We had 17 shots to 12, 9 on target to 4, and 54% possession, and still lost. Ekitiké and Jauregizar 8. Their keeper De Gea 6. Bidon (now 86) came on.
+
+Wolfsburg (MD12; leaders): a better performance (manager), settled by a late winner from substitute Embolo. Wolfsburg started Defensive, went Very Attacking late. Shots 12-16, on target 3-8, possession 52%. Greenwood, Ekitiké, Tadić, Carrascal 7; the back four all 5. Gallagher injured; Carrascal started, Smit didn't play. 19th, 4 pts from 16th (Leverkusen, 14).
 
 Manager's verdict after MD11: repeating last season's mistake by tinkering with selection and tactics game to game. Resolution: settle on one XI and one setup and stick with it.
 
