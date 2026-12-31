@@ -548,7 +548,7 @@ _Season totals (apps, goals, assists, MOTM, average) to be pulled from the club-
 
 > Wolfsburg 1-0 HSV. Happy New Year.
 >
-> A better performance, at least. Away to the league leaders, we were level for 85 minutes. Then Wolfsburg brought Embolo off the bench and he scored with his first real chance, because of course he did.
+> A better performance, at least. Away to the league leaders, we were level for 85 minutes. Then Wolfsburg brought Embolo off the bench and he scored the winner, because of course he did.
 >
 > So 2026 ends with us 19th, four points from safety, and a defence that has quietly decided it would rather watch. Our front four got 7s. Our back four got 5s. You can probably work out where the problem is.
 >
