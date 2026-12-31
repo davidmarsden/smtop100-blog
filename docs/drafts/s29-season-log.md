@@ -543,3 +543,15 @@ _Season totals (apps, goals, assists, MOTM, average) to be pulled from the club-
 > Gallagher played, because injuries don't count in friendlies. Neither, it turns out, do our forwards.
 >
 > No points lost, no fitness lost, only pride, and we're running low on that. Wolfsburg away tomorrow. They're top of the league. Of course they are.
+
+### Update 23 (31 Dec)
+
+> Wolfsburg 1-0 HSV. Happy New Year.
+>
+> A better performance, at least. Away to the league leaders, we were level for 85 minutes. Then Wolfsburg brought Embolo off the bench and he scored with his first real chance, because of course he did.
+>
+> So 2026 ends with us 19th, four points from safety, and a defence that has quietly decided it would rather watch. Our front four got 7s. Our back four got 5s. You can probably work out where the problem is.
+>
+> The good news: it can't get much worse. The bad news: I said that last week.
+>
+> Anderlecht at home on Sunday. If we're going to start the escape, that's where it has to begin. Happy New Year, everyone. Mine starts on Sunday.
