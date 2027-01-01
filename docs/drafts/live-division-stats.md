@@ -2,6 +2,8 @@
 
 # The season so far, in numbers
 
+![Biggest overachievers in each division after 12 games, predicted position and position now: Atalanta 20th to 1st, Wolfsburg 18th to 1st, Schalke 18th to 5th, Saint-Etienne 14th to 2nd, Augsburg 17th to 5th, West Bromwich Albion 16th to 10th, CSKA Moskva 19th to 13th](https://smtop100.blog/uploads/2027/season-so-far-s29.png)
+
 Every season, **Mister TRX** does Top 100 a huge favour. Before a ball is kicked he rates every squad, predicts where each club will finish, and at the end of the season reviews who beat the prediction and who fell short.
 
 Those [predictions and reviews](https://smtop100.blog/categories/season-predictions-and-reviews/) are some of the most-read posts we publish. Thanks to Malcolm's dataset, seasons S2 to S28 are already on the Stats Archive: squad strength, predicted finish, actual finish and value added.
@@ -41,6 +43,8 @@ After 12 games, these are the biggest overachievers in each division:
 | 5 | FC Schalke 04 | Tom Lee | 18th | 5th | +13 |
 
 Atalanta were predicted to finish bottom of Division 4 and are top of it. Nobody can add more value than that.
+
+![The live Division 4 stats ranked by value added: Atalanta BC lead on +19 and Borussia Mönchengladbach are last on −13, with the division's awards so far underneath](https://smtop100.blog/uploads/2027/division-4-live-stats.png)
 
 Of the five pre-season favourites, only **Lokomotiv Moskva (Landucci)** in Division 3 are where they were predicted to be. Chelsea are 2nd, Juventus 4th, Swansea City 6th and Santos 8th. Yes, that's Mister TRX's own Juventus.
 
