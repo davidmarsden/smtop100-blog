@@ -46,7 +46,14 @@ Of the five pre-season favourites, only **Lokomotiv Moskva (Landucci)** in Divis
 
 Going the other way, **Borussia Mönchengladbach** have the most ground to make up: predicted 4th in Division 4, they're 17th (−13). Vardan Minasyan, who took over during the season, has 26 games to put that right.
 
-You can also see how much each club's strength has changed since opening day, through transfers, rating changes or both. **RCD Espanyol (Glen Mullan)** are up by 4.1 after signing Guirassy, Benzema, En-Nesyri and Evanilson. **Standard Liège (Raymond red Reddington)** are down by 7.0, the biggest drop in Top 100, after selling players including Stones, Sané, De Arrascaeta and Kubo.
+You can also see how much each club's strength has changed since opening day, through transfers, rating changes or position changes. The formula only counts a club's best two forwards and best four defenders, so filling one weak spot makes a big difference:
+
+- **PSV (Anton I)** are the most improved squad in Top 100, up 5.0. Their second-best forward on opening day was rated 73. Now it's Davis, an 87 signed from Juventus in December.
+- **Chelsea (James Mckenzie)** are up 4.6, but mostly without signing anyone: Raphinha's main position changed from attacking midfielder to forward, so he now counts alongside Messi up front.
+- **FC Porto (André Guerra)** are up 4.4 after swapping Simons for Kiwior and Cardoso this week.
+- **RCD Espanyol (Glen Mullan)** are up 4.1 after signing Guirassy, Benzema, En-Nesyri and Evanilson.
+
+**Standard Liège (Raymond red Reddington)** are down 7.0, the biggest drop in Top 100, after selling players including Stones, Sané, De Arrascaeta and Kubo.
 
 ## Most for the money
 
