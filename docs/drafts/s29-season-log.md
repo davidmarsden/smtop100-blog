@@ -1,6 +1,6 @@
 # Hamburger SV, Season 29 Log (Division 2)
 
-_Running record for the end-of-season review and match-engine notes. Newest entries at the top of each section. Last updated: 30 Dec 2026 (after MD11 and the Shield exit at Bayern; Barboza in, Báez out. No new matches since Bayern)._
+_Running record for the end-of-season review and match-engine notes. Newest entries at the top of each section. Last updated: 1 Jan 2027 (after MD12 at Wolfsburg)._
 
 ---
 
@@ -8,11 +8,11 @@ _Running record for the end-of-season review and match-engine notes. Newest entr
 
 | | |
 | --- | --- |
-| League position | 19th, 10 pts (P11 W3 D1 L7, GF 21 GA 22). Two points behind West Ham (16th, 12) |
-| Table (after MD11, 27 Dec) | Top: Wolfsburg 27, Inter 27, Milan 23. Bottom: Monaco 12, Leverkusen 11, HSV 10, Zenit 5 |
+| League position | 19th, 10 pts (P12 W3 D1 L8, GF 21 GA 23). Four points behind Leverkusen (16th, 14) |
+| Table (after MD12, 31 Dec) | Top: Wolfsburg 30, Inter 27, Milan 24. Bottom: West Ham 13, HSV 10, Zenit 5 |
 | Preview prediction | 8th |
 | Main formation (S28) | 4-2-3-1 B (24 of 38 starts) |
-| S29 formation so far | 4-2-4 (2): 0 pts; 4-3-3 A (1): 0 pts; 4-2-3-1 B (8): 10 pts |
+| S29 formation so far | 4-2-4 (2): 0 pts; 4-3-3 A (1): 0 pts; 4-2-3-1 B (9): 10 pts |
 | Best XI (optimised 4-2-3-1 B) | 88.3 |
 | Squad rule | Don't sell a rising youngster unless an 88+ under 25 comes back, or for a big, worthwhile upgrade |
 
@@ -105,7 +105,7 @@ Average age of the four Udinese arrivals vs the four who left: 26.8 vs 34.0.
 
 | MD | Date | Fixture | Score | HSV formation (XI) | Opp formation (XI) | HSV scorers | Opp scorers | Pos |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| 12 | 31 Dec | VfL Wolfsburg v HSV | 1-0 L | 4-2-3-1 B (88.7) | 4-2-3-1 B (89.0) | – | Embolo 86' (sub, ex-HSV) | 19th |
+| 12 | 31 Dec | VfL Wolfsburg v HSV | 1-0 L | 4-2-3-1 B (88.4) | 4-2-3-1 B (89.0) | – | Embolo 86' (sub, ex-HSV) | 19th |
 | 11 | 27 Dec | HSV v Manchester City | 2-3 L | 4-2-3-1 B (88.5) | 4-2-3-1 B (89.0) | Tadić 3', Greenwood 61' | Kessié 4', Doumbia 52', Milinković-Savić 71' | 19th |
 | 10 | 24 Dec | Real Madrid v HSV | 2-0 L | 4-2-3-1 B (88.5) | 4-2-3-1 B (86.5, incl. Mena 65) | – | Gündoğan 42', Tarrega 88' | 16th |
 | 9 | 20 Dec | HSV v Sampdoria | 4-2 W | 4-2-3-1 B (88.5) | 4-2-3-1 B (88.8) | Jauregizar 25', Schlager (pen, equaliser for 2-2), Ekitiké 71', Gallagher 78' | Aebischer 29', Alexsandro 62' | 14th |
@@ -126,7 +126,7 @@ Manager's verdict after MD11: repeating last season's mistake by tinkering with 
 
 Man City (MD11): City played Defensive throughout and scored 3 from 4 shots on target. We had 14 shots to 9, 7 on target, 54% possession. Ekitiké, Greenwood, Tadić and Carrascal (sub) 8; Campos 5. Down to 19th, two points from safety.
 
-League record after MD11: away P5 W0 D1 L4, 6-12; home P6 W3 L3, 15-10.
+League record after MD12: away P6 W0 D1 L5, 6-13; home P6 W3 L3, 15-10.
 
 MD1 was with the old squad, before the Udinese and Santos deals.
 
@@ -173,6 +173,9 @@ Napoli: top of D3 (12 pts from 5), top-11 rating 89.5, veteran-heavy (Gnabry, Is
 
 | Player | Notes |
 | --- | --- |
+| Greenwood, Ekitiké, Tadić, Carrascal | 7 each at Wolfsburg (MD12), our best; nobody reached 8 |
+| Drăgușin, Calodat, Marcandalli, Rodon | 5 each at Wolfsburg (MD12), the whole back four. Rodon booked at 85' |
+| Opponents at Wolfsburg | Burkardt 8; Embolo 7 and the winner, 11 minutes after coming on, set up by Ndoye |
 | Herrington | 6 and our only goal at Bayern (Shield); second cup goal in a week from centre-back |
 | Onuachu, Carrascal, Schlager, Greenwood, Tadić, Ekitiké | 7 each at Bayern (Shield), our best; nobody reached 8 |
 | Vítek, Gomes, Calodat, Castillo | 5 each at Bayern (Shield). Calodat's second 5 in a week, after Levante |
@@ -232,6 +235,7 @@ _Season totals (apps, goals, assists, MOTM, average) to be pulled from the club-
 
 ## 5. Tactics
 
+* MD12 at Wolfsburg: one change from MD11's usual first XI, Carrascal in for the injured Gallagher, with Calodat back at left-back. Same instructions as the WCC game v Man City the night before: High line and sweeper keeper, no men behind the ball or tight marking, counter-attack on; Attacking, Fast, Direct, pressing all over, hard tackling, Mixed forwards. No subs, no changes. Wolfsburg started Defensive, Normal tempo, pressing in their own half, then finished Very Attacking in a 4-2-4, Fast and pressing all over. Subs at 60' and 75' (Embolo).
 * Shield at Bayern: rotated XI, 4-2-3-1 B, same starting instructions as v Man City (Attacking, Fast, Direct, Normal line, pressing all over, hard tackling, Mixed forwards, plus men behind the ball, tight marking and counter-attack), unchanged throughout. Vítek; Gomes, Gadou, Herrington, Calodat; Castillo, Bidon; Obah, Carrascal, El-Abdellaoui; Onuachu. Bayern set up much the same way, but with shoot on sight, and eased off the hard tackling and tight marking later on.
 * MD11 v Man City: one change, Campos in at left-back for Calodat. Normal line, men behind the ball, tight marking and counter-attack to start, as at Real Madrid; still Attacking, Fast, Direct, pressing all over, hard tackling, Mixed forwards. Carrascal for Tadić at 60'; Calodat, Gadou and Onuachu for Campos, Marcandalli and Ekitiké at 75', 3-2 down. The three cautious settings were switched off late on; the line stayed Normal. City: Defensive, Fast, Direct, Normal line, pressing all over, shoot on sight, early crosses, no subs.
 * MD10 at Real Madrid: the usual first XI, starting with the Normal line kept from the Levante game, plus men behind the ball, tight marking and counter-attack. Later switched to a High line and own-half pressing, with those three turned off. Attacking, Fast, Direct, Adventurous, hard tackling and Mixed forwards throughout. Gomes, Smit (7), Bidon, Carrascal and Makama (7) off the bench.
@@ -255,6 +259,9 @@ _Season totals (apps, goals, assists, MOTM, average) to be pulled from the club-
 
 ## 6. Match-engine notes
 
+* **Dropping the cautious settings hasn't helped yet (WCC Man City, MD12 Wolfsburg): two defeats, 0-3 on aggregate.** High line, no men behind the ball, no tight marking. Four shots on target across the two games, to 13 against. Fewer goals conceded per game than with the cautious set-up, but none scored. Both against sides starting Defensive, so that's now four defeats out of four to Defensive 4-2-3-1 B sides since MD10, with either approach.
+* **MD12 at Wolfsburg: level for 85 minutes, then lost to a substitute.** Wolfsburg changed shape and mentality and used their bench; we made no changes. One game, and the five-man change at Cruzeiro didn't work either.
+* **XI gap v result, league (to MD12):** opponent stronger in 10 of 12 (W2 D1 L7); HSV stronger twice (W1 L1). In 4-2-3-1 B: W3 D1 L5. Wolfsburg's XI was +0.6 (89.0 v 88.4).
 * **Three games starting with men behind the ball, tight marking and counter-attack on a Normal line (Real Madrid, Man City, Bayern): three defeats, 3-10 on aggregate.** Not a fair test: Bayern was a rotated XI rated 4.4 lower (84.5 v 88.9), and the first two were narrower. But Bayern attacked, so the extra caution hasn't worked against either type of side yet. The manager had spotted the same pattern and changed tactics for the WCC game v Man City (30 Dec); compare once the result is in.
 * **Defensive sides are beating us (MD10–11).** Real Madrid and Man City both played Defensive in 4-2-3-1 B with shoot on sight, early crosses and counter-attack. Combined: we had 31 shots to 21 and 16 on target to 8, and lost 5-2 on aggregate. Two games, but both came when we started with men behind the ball, tight marking and counter-attack ourselves.
 * **XI gap v result, league (to MD11):** opponent stronger in 9 of 11 (W2 D1 L6); HSV stronger twice (W1 L1). In 4-2-3-1 B: W3 D1 L4. City's XI was +0.5 (89.0 v 88.5).
